@@ -1,0 +1,2989 @@
+﻿Date_reported,Country_code,Country,WHO_region,New_cases,Cumulative_cases,New_deaths,Cumulative_deaths
+2020-01-04,AF,Afghanistan,EMR,,0,,0
+2020-01-04,DZ,Algeria,AFR,,0,,0
+2020-01-04,AL,Albania,EUR,,0,,0
+2020-01-04,AI,Anguilla,AMR,,0,,0
+2020-01-04,AS,American Samoa,WPR,0,0,0,0
+2020-01-04,AM,Armenia,EUR,,0,,0
+2020-01-04,AG,Antigua and Barbuda,AMR,,0,,0
+2020-01-04,AZ,Azerbaijan,EUR,,0,,0
+2020-01-04,AD,Andorra,EUR,,0,,0
+2020-01-04,AT,Austria,EUR,,0,,0
+2020-01-04,AW,Aruba,AMR,,0,,0
+2020-01-04,BS,Bahamas,AMR,,0,,0
+2020-01-04,AO,Angola,AFR,,0,,0
+2020-01-04,BE,Belgium,EUR,,0,,0
+2020-01-04,BT,Bhutan,SEAR,0,0,0,0
+2020-01-04,BH,Bahrain,EMR,,0,,0
+2020-01-04,AR,Argentina,AMR,,0,,0
+2020-01-04,BM,Bermuda,AMR,,0,,0
+2020-01-04,BA,Bosnia and Herzegovina,EUR,,0,,0
+2020-01-04,BD,Bangladesh,SEAR,0,0,0,0
+2020-01-04,AU,Australia,WPR,0,0,0,0
+2020-01-04,BQ,"Bonaire, Sint Eustatius and Saba",AMR,,0,,0
+2020-01-04,VG,British Virgin Islands,AMR,,0,,0
+2020-01-04,BB,Barbados,AMR,,0,,0
+2020-01-04,BY,Belarus,EUR,,0,,0
+2020-01-04,BN,Brunei Darussalam,WPR,0,0,0,0
+2020-01-04,CM,Cameroon,AFR,,0,,0
+2020-01-04,BR,Brazil,AMR,,0,,0
+2020-01-04,BZ,Belize,AMR,,0,,0
+2020-01-04,BG,Bulgaria,EUR,,0,,0
+2020-01-04,XG,International conveyance (Solomon Islands),OTHER,,0,,0
+2020-01-04,CA,Canada,AMR,,0,,0
+2020-01-04,BJ,Benin,AFR,,0,,0
+2020-01-04,BF,Burkina Faso,AFR,,0,,0
+2020-01-04,CL,Chile,AMR,,0,,0
+2020-01-04,KY,Cayman Islands,AMR,,0,,0
+2020-01-04,BO,Bolivia (Plurinational State of),AMR,,0,,0
+2020-01-04,BI,Burundi,AFR,,0,,0
+2020-01-04,CN,China,WPR,1,1,0,0
+2020-01-04,XL,International commercial vessel,OTHER,,0,,0
+2020-01-04,BW,Botswana,AFR,,0,,0
+2020-01-04,KH,Cambodia,WPR,0,0,0,0
+2020-01-04,CI,Côte d’Ivoire,AFR,,0,,0
+2020-01-04,CO,Colombia,AMR,,0,,0
+2020-01-04,CV,Cabo Verde,AFR,,0,,0
+2020-01-04,TD,Chad,AFR,,0,,0
+2020-01-04,CU,Cuba,AMR,,0,,0
+2020-01-04,KM,Comoros,AFR,,0,,0
+2020-01-04,CF,Central African Republic,AFR,,0,,0
+2020-01-04,KP,Democratic People's Republic of Korea,SEAR,0,0,0,0
+2020-01-04,XJ,International conveyance (Diamond Princess),OTHER,,0,,0
+2020-01-04,CK,Cook Islands,WPR,0,0,0,0
+2020-01-04,CG,Congo,AFR,,0,,0
+2020-01-04,CD,Democratic Republic of the Congo,AFR,,0,,0
+2020-01-04,EC,Ecuador,AMR,,0,,0
+2020-01-04,CR,Costa Rica,AMR,,0,,0
+2020-01-04,CY,Cyprus,EUR,,0,,0
+2020-01-04,DK,Denmark,EUR,,0,,0
+2020-01-04,EG,Egypt,EMR,,0,,0
+2020-01-04,HR,Croatia,EUR,,0,,0
+2020-01-04,CZ,Czechia,EUR,,0,,0
+2020-01-04,DJ,Djibouti,EMR,,0,,0
+2020-01-04,GQ,Equatorial Guinea,AFR,,0,,0
+2020-01-04,CW,Cura�ao,AMR,,0,,0
+2020-01-04,SV,El Salvador,AMR,,0,,0
+2020-01-04,SZ,Eswatini,AFR,,0,,0
+2020-01-04,EE,Estonia,EUR,,0,,0
+2020-01-04,DM,Dominica,AMR,,0,,0
+2020-01-04,ER,Eritrea,AFR,,0,,0
+2020-01-04,FR,France,EUR,,0,,0
+2020-01-04,FO,Faroe Islands,EUR,,0,,0
+2020-01-04,DO,Dominican Republic,AMR,,0,,0
+2020-01-04,FI,Finland,EUR,1,1,,0
+2020-01-04,GF,French Guiana,AMR,,0,,0
+2020-01-04,XF,International conveyance (American Samoa),OTHER,,0,,0
+2020-01-04,ET,Ethiopia,AFR,,0,,0
+2020-01-04,GM,Gambia,AFR,,0,,0
+2020-01-04,PF,French Polynesia,WPR,0,0,0,0
+2020-01-04,FJ,Fiji,WPR,0,0,0,0
+2020-01-04,FK,Falkland Islands (Malvinas),AMR,,0,,0
+2020-01-04,GH,Ghana,AFR,,0,,0
+2020-01-04,GR,Greece,EUR,,0,,0
+2020-01-04,GE,Georgia,EUR,,0,,0
+2020-01-04,GA,Gabon,AFR,,0,,0
+2020-01-04,GI,Gibraltar,EUR,,0,,0
+2020-01-04,GD,Grenada,AMR,,0,,0
+2020-01-04,GT,Guatemala,AMR,,0,,0
+2020-01-04,DE,Germany,EUR,1,1,,0
+2020-01-04,GG,Guernsey,EUR,,0,,0
+2020-01-04,GU,Guam,WPR,0,0,0,0
+2020-01-04,GN,Guinea,AFR,,0,,0
+2020-01-04,GL,Greenland,EUR,,0,,0
+2020-01-04,GY,Guyana,AMR,,0,,0
+2020-01-04,IL,Israel,EUR,,0,,0
+2020-01-04,HT,Haiti,AMR,,0,,0
+2020-01-04,GP,Guadeloupe,AMR,,0,,0
+2020-01-04,VA,Holy See,EUR,,0,,0
+2020-01-04,JP,Japan,WPR,0,0,0,0
+2020-01-04,XH,International conveyance (Vanuatu),OTHER,,0,,0
+2020-01-04,GW,Guinea-Bissau,AFR,,0,,0
+2020-01-04,HU,Hungary,EUR,,0,,0
+2020-01-04,JE,Jersey,EUR,,0,,0
+2020-01-04,JM,Jamaica,AMR,,0,,0
+2020-01-04,HN,Honduras,AMR,,0,,0
+2020-01-04,IS,Iceland,EUR,,0,,0
+2020-01-04,KW,Kuwait,EMR,,0,,0
+2020-01-04,KI,Kiribati,WPR,0,0,0,0
+2020-01-04,XI,International conveyance (Kiribati),OTHER,,0,,0
+2020-01-04,ID,Indonesia,WPR,0,0,0,0
+2020-01-04,MG,Madagascar,AFR,,0,,0
+2020-01-04,XK,Kosovo (in accordance with UN Security Council Resolution 1244 (1999)),EUR,,0,,0
+2020-01-04,IN,India,SEAR,0,0,0,0
+2020-01-04,IT,Italy,EUR,,0,,0
+2020-01-04,MQ,Martinique,AMR,,0,,0
+2020-01-04,LA,Lao People's Democratic Republic,WPR,0,0,0,0
+2020-01-04,IR,Iran (Islamic Republic of),EMR,,0,,0
+2020-01-04,KE,Kenya,AFR,,0,,0
+2020-01-04,FM,Micronesia (Federated States of),WPR,0,0,0,0
+2020-01-04,LR,Liberia,AFR,,0,,0
+2020-01-04,IQ,Iraq,EMR,,0,,0
+2020-01-04,LI,Liechtenstein,EUR,,0,,0
+2020-01-04,MC,Monaco,EUR,,0,,0
+2020-01-04,LY,Libya,EMR,,0,,0
+2020-01-04,IE,Ireland,EUR,,0,,0
+2020-01-04,MV,Maldives,SEAR,0,0,0,0
+2020-01-04,MA,Morocco,EMR,,0,,0
+2020-01-04,MU,Mauritius,AFR,,0,,0
+2020-01-04,IM,Isle of Man,EUR,,0,,0
+2020-01-04,ML,Mali,AFR,,0,,0
+2020-01-04,NZ,New Zealand,WPR,0,0,0,0
+2020-01-04,YT,Mayotte,AFR,,0,,0
+2020-01-04,KZ,Kazakhstan,EUR,,0,,0
+2020-01-04,MT,Malta,EUR,,0,,0
+2020-01-04,NG,Nigeria,AFR,,0,,0
+2020-01-04,MN,Mongolia,WPR,0,0,0,0
+2020-01-04,KG,Kyrgyzstan,EUR,,0,,0
+2020-01-04,MR,Mauritania,AFR,,0,,0
+2020-01-04,PG,Papua New Guinea,WPR,0,0,0,0
+2020-01-04,MS,Montserrat,AMR,,0,,0
+2020-01-04,JO,Jordan,EMR,,0,,0
+2020-01-04,MX,Mexico,AMR,,0,,0
+2020-01-04,PE,Peru,AMR,,0,,0
+2020-01-04,NA,Namibia,AFR,,0,,0
+2020-01-04,LV,Latvia,EUR,,0,,0
+2020-01-04,ME,Montenegro,EUR,,0,,0
+2020-01-04,PL,Poland,EUR,,0,,0
+2020-01-04,NP,Nepal,SEAR,0,0,0,0
+2020-01-04,LB,Lebanon,EMR,,0,,0
+2020-01-04,NC,New Caledonia,WPR,0,0,0,0
+2020-01-04,PT,Portugal,EUR,,0,,0
+2020-01-04,NI,Nicaragua,AMR,,0,,0
+2020-01-04,LS,Lesotho,AFR,,0,,0
+2020-01-04,MM,Myanmar,SEAR,0,0,0,0
+2020-01-04,KR,Republic of Korea,WPR,0,0,0,0
+2020-01-04,MH,Marshall Islands,WPR,0,0,0,0
+2020-01-04,LT,Lithuania,EUR,,0,,0
+2020-01-04,MK,North Macedonia,EUR,,0,,0
+2020-01-04,RE,R�union,AFR,,0,,0
+2020-01-04,NO,Norway,EUR,,0,,0
+2020-01-04,LU,Luxembourg,EUR,,0,,0
+2020-01-04,MP,Northern Mariana Islands,WPR,0,0,0,0
+2020-01-04,RU,Russian Federation,EUR,,0,,0
+2020-01-04,PS,"occupied Palestinian territory, including east Jerusalem",EMR,,0,,0
+2020-01-04,MW,Malawi,AFR,,0,,0
+2020-01-04,PA,Panama,AMR,,0,,0
+2020-01-04,KN,Saint Kitts and Nevis,AMR,,0,,0
+2020-01-04,PK,Pakistan,EMR,,0,,0
+2020-01-04,MY,Malaysia,WPR,0,0,0,0
+2020-01-04,PH,Philippines,WPR,0,0,0,0
+2020-01-04,SC,Seychelles,AFR,,0,,0
+2020-01-04,PW,Palau,WPR,0,0,0,0
+2020-01-04,MZ,Mozambique,AFR,,0,,0
+2020-01-04,WS,Samoa,WPR,0,0,0,0
+2020-01-04,SX,Sint Maarten (Dutch part),AMR,,0,,0
+2020-01-04,BL,Saint Barthelemy,AMR,,0,,0
+2020-01-04,NR,Nauru,WPR,0,0,0,0
+2020-01-04,LC,Saint Lucia,AMR,,0,,0
+2020-01-04,SS,South Sudan,AFR,,0,,0
+2020-01-04,SH,Saint Helena,AFR,,0,,0
+2020-01-04,NL,Netherlands (Kingdom of the),EUR,,0,,0
+2020-01-04,ST,Sao Tome and Principe,AFR,,0,,0
+2020-01-04,TL,Timor-Leste,SEAR,0,0,0,0
+2020-01-04,SM,San Marino,EUR,,0,,0
+2020-01-04,NE,Niger,AFR,,0,,0
+2020-01-04,SO,Somalia,EMR,,0,,0
+2020-01-04,TV,Tuvalu,WPR,0,0,0,0
+2020-01-04,SL,Sierra Leone,AFR,,0,,0
+2020-01-04,NU,Niue,WPR,0,0,0,0
+2020-01-04,SD,Sudan,EMR,,0,,0
+2020-01-04,US,United States of America,AMR,,0,,0
+2020-01-04,SK,Slovakia,EUR,,0,,0
+2020-01-04,OM,Oman,EMR,,0,,0
+2020-01-04,TO,Tonga,WPR,0,0,0,0
+2020-01-04,PY,Paraguay,AMR,,0,,0
+2020-01-04,SI,Slovenia,EUR,,0,,0
+2020-01-04,PN,Pitcairn,WPR,0,0,0,0
+2020-01-04,TT,Trinidad and Tobago,AMR,,0,,0
+2020-01-04,PR,Puerto Rico,AMR,,0,,0
+2020-01-04,ZA,South Africa,AFR,,0,,0
+2020-01-04,QA,Qatar,EMR,,0,,0
+2020-01-04,TN,Tunisia,EMR,,0,,0
+2020-01-04,MD,Republic of Moldova,EUR,,0,,0
+2020-01-04,SR,Suriname,AMR,,0,,0
+2020-01-04,RO,Romania,EUR,,0,,0
+2020-01-04,TM,Turkmenistan,EUR,,0,,0
+2020-01-04,RW,Rwanda,AFR,,0,,0
+2020-01-04,SE,Sweden,EUR,,0,,0
+2020-01-04,MF,Saint Martin (French part),AMR,,0,,0
+2020-01-04,UA,Ukraine,EUR,,0,,0
+2020-01-04,PM,Saint Pierre and Miquelon,AMR,,0,,0
+2020-01-04,CH,Switzerland,EUR,,0,,0
+2020-01-04,VC,Saint Vincent and the Grenadines,AMR,,0,,0
+2020-01-04,UY,Uruguay,AMR,,0,,0
+2020-01-04,SA,Saudi Arabia,EMR,,0,,0
+2020-01-04,GB,United Kingdom of Great Britain and Northern Ireland,EUR,,0,,0
+2020-01-04,SN,Senegal,AFR,,0,,0
+2020-01-04,VN,Viet Nam,WPR,0,0,0,0
+2020-01-04,RS,Serbia,EUR,,0,,0
+2020-01-04,TG,Togo,AFR,,0,,0
+2020-01-04,SG,Singapore,WPR,0,0,0,0
+2020-01-04,YE,Yemen,EMR,,0,,0
+2020-01-04,SB,Solomon Islands,WPR,0,0,0,0
+2020-01-04,TR,Türkiye,EUR,,0,,0
+2020-01-04,ES,Spain,EUR,,0,,0
+2020-01-04,ZW,Zimbabwe,AFR,,0,,0
+2020-01-04,LK,Sri Lanka,SEAR,0,0,0,0
+2020-01-04,TC,Turks and Caicos Islands,AMR,,0,,0
+2020-01-04,SY,Syrian Arab Republic,EMR,,0,,0
+2020-01-04,UG,Uganda,AFR,,0,,0
+2020-01-04,TJ,Tajikistan,EUR,,0,,0
+2020-01-04,UZ,Uzbekistan,EUR,,0,,0
+2020-01-04,TH,Thailand,SEAR,0,0,0,0
+2020-01-04,VU,Vanuatu,WPR,0,0,0,0
+2020-01-04,TK,Tokelau,WPR,0,0,0,0
+2020-01-04,WF,Wallis and Futuna,WPR,0,0,0,0
+2020-01-04,AE,United Arab Emirates,EMR,,0,,0
+2020-01-04,ZM,Zambia,AFR,,0,,0
+2020-01-04,TZ,United Republic of Tanzania,AFR,,0,,0
+2020-01-04,VI,United States Virgin Islands,AMR,,0,,0
+2020-01-04,VE,Venezuela (Bolivarian Republic of),AMR,,0,,0
+2020-01-05,YE,Yemen,EMR,,0,,0
+2020-01-05,TL,Timor-Leste,SEAR,0,0,0,0
+2020-01-05,ZM,Zambia,AFR,,0,,0
+2020-01-05,VE,Venezuela (Bolivarian Republic of),AMR,,0,,0
+2020-01-05,ZW,Zimbabwe,AFR,,0,,0
+2020-01-05,US,United States of America,AMR,,0,,0
+2020-01-05,VU,Vanuatu,WPR,0,0,0,0
+2020-01-05,ES,Spain,EUR,,0,,0
+2020-01-05,VN,Viet Nam,WPR,0,0,0,0
+2020-01-05,TV,Tuvalu,WPR,0,0,0,0
+2020-01-05,WF,Wallis and Futuna,WPR,0,0,0,0
+2020-01-05,VI,United States Virgin Islands,AMR,,0,,0
+2020-01-05,UY,Uruguay,AMR,,0,,0
+2020-01-05,SS,South Sudan,AFR,,0,,0
+2020-01-05,UZ,Uzbekistan,EUR,,0,,0
+2020-01-05,TZ,United Republic of Tanzania,AFR,,0,,0
+2020-01-05,TM,Turkmenistan,EUR,,0,,0
+2020-01-05,SX,Sint Maarten (Dutch part),AMR,,0,,0
+2020-01-05,UG,Uganda,AFR,,0,,0
+2020-01-05,AE,United Arab Emirates,EMR,,0,,0
+2020-01-05,TN,Tunisia,EMR,,0,,0
+2020-01-05,SC,Seychelles,AFR,,0,,0
+2020-01-05,TC,Turks and Caicos Islands,AMR,,0,,0
+2020-01-05,TK,Tokelau,WPR,0,0,0,0
+2020-01-05,UA,Ukraine,EUR,,0,,0
+2020-01-05,KN,Saint Kitts and Nevis,AMR,,0,,0
+2020-01-05,TR,Türkiye,EUR,,0,,0
+2020-01-05,TJ,Tajikistan,EUR,,0,,0
+2020-01-05,TT,Trinidad and Tobago,AMR,,0,,0
+2020-01-05,RU,Russian Federation,EUR,,0,,0
+2020-01-05,TG,Togo,AFR,,0,,0
+2020-01-05,TH,Thailand,SEAR,0,0,0,0
+2020-01-05,TO,Tonga,WPR,0,0,0,0
+2020-01-05,RE,R�union,AFR,,0,,0
+2020-01-05,SI,Slovenia,EUR,,0,,0
+2020-01-05,LK,Sri Lanka,SEAR,0,0,0,0
+2020-01-05,SD,Sudan,EMR,,0,,0
+2020-01-05,KR,Republic of Korea,WPR,0,0,0,0
+2020-01-05,GB,United Kingdom of Great Britain and Northern Ireland,EUR,,0,,0
+2020-01-05,SY,Syrian Arab Republic,EMR,,0,,0
+2020-01-05,SO,Somalia,EMR,,0,,0
+2020-01-05,PL,Poland,EUR,,0,,0
+2020-01-05,CH,Switzerland,EUR,,0,,0
+2020-01-05,PY,Paraguay,AMR,,0,,0
+2020-01-05,ST,Sao Tome and Principe,AFR,,0,,0
+2020-01-05,PT,Portugal,EUR,,0,,0
+2020-01-05,SE,Sweden,EUR,,0,,0
+2020-01-05,SG,Singapore,WPR,0,0,0,0
+2020-01-05,WS,Samoa,WPR,0,0,0,0
+2020-01-05,PE,Peru,AMR,,0,,0
+2020-01-05,SR,Suriname,AMR,,0,,0
+2020-01-05,SB,Solomon Islands,WPR,0,0,0,0
+2020-01-05,PH,Philippines,WPR,0,0,0,0
+2020-01-05,NG,Nigeria,AFR,,0,,0
+2020-01-05,ZA,South Africa,AFR,,0,,0
+2020-01-05,RS,Serbia,EUR,,0,,0
+2020-01-05,LC,Saint Lucia,AMR,,0,,0
+2020-01-05,PG,Papua New Guinea,WPR,0,0,0,0
+2020-01-05,SK,Slovakia,EUR,,0,,0
+2020-01-05,SN,Senegal,AFR,,0,,0
+2020-01-05,PA,Panama,AMR,,0,,0
+2020-01-05,NZ,New Zealand,WPR,0,0,0,0
+2020-01-05,SL,Sierra Leone,AFR,,0,,0
+2020-01-05,SA,Saudi Arabia,EMR,,0,,0
+2020-01-05,MP,Northern Mariana Islands,WPR,0,0,0,0
+2020-01-05,MA,Morocco,EMR,,0,,0
+2020-01-05,SM,San Marino,EUR,,0,,0
+2020-01-05,VC,Saint Vincent and the Grenadines,AMR,,0,,0
+2020-01-05,MK,North Macedonia,EUR,,0,,0
+2020-01-05,FM,Micronesia (Federated States of),WPR,0,0,0,0
+2020-01-05,SH,Saint Helena,AFR,,0,,0
+2020-01-05,PM,Saint Pierre and Miquelon,AMR,,0,,0
+2020-01-05,ME,Montenegro,EUR,,0,,0
+2020-01-05,MC,Monaco,EUR,,0,,0
+2020-01-05,BL,Saint Barthelemy,AMR,,0,,0
+2020-01-05,MF,Saint Martin (French part),AMR,,0,,0
+2020-01-05,MM,Myanmar,SEAR,0,0,0,0
+2020-01-05,MQ,Martinique,AMR,,0,,0
+2020-01-05,PW,Palau,WPR,0,0,0,0
+2020-01-05,RW,Rwanda,AFR,,0,,0
+2020-01-05,MX,Mexico,AMR,,0,,0
+2020-01-05,MG,Madagascar,AFR,,0,,0
+2020-01-05,PK,Pakistan,EMR,,0,,0
+2020-01-05,RO,Romania,EUR,,0,,0
+2020-01-05,NC,New Caledonia,WPR,0,0,0,0
+2020-01-05,JP,Japan,WPR,0,0,0,0
+2020-01-05,PS,"occupied Palestinian territory, including east Jerusalem",EMR,,0,,0
+2020-01-05,QA,Qatar,EMR,,0,,0
+2020-01-05,MR,Mauritania,AFR,,0,,0
+2020-01-05,KW,Kuwait,EMR,,0,,0
+2020-01-05,NO,Norway,EUR,,0,,0
+2020-01-05,MD,Republic of Moldova,EUR,,0,,0
+2020-01-05,MT,Malta,EUR,,0,,0
+2020-01-05,JE,Jersey,EUR,,0,,0
+2020-01-05,NI,Nicaragua,AMR,,0,,0
+2020-01-05,PR,Puerto Rico,AMR,,0,,0
+2020-01-05,ML,Mali,AFR,,0,,0
+2020-01-05,IL,Israel,EUR,,0,,0
+2020-01-05,NP,Nepal,SEAR,0,0,0,0
+2020-01-05,PN,Pitcairn,WPR,0,0,0,0
+2020-01-05,MV,Maldives,SEAR,0,0,0,0
+2020-01-05,GD,Grenada,AMR,,0,,0
+2020-01-05,NA,Namibia,AFR,,0,,0
+2020-01-05,OM,Oman,EMR,,0,,0
+2020-01-05,LI,Liechtenstein,EUR,,0,,0
+2020-01-05,GU,Guam,WPR,0,0,0,0
+2020-01-05,MS,Montserrat,AMR,,0,,0
+2020-01-05,NU,Niue,WPR,0,0,0,0
+2020-01-05,KE,Kenya,AFR,,0,,0
+2020-01-05,GR,Greece,EUR,,0,,0
+2020-01-05,YT,Mayotte,AFR,,0,,0
+2020-01-05,NL,Netherlands (Kingdom of the),EUR,,0,,0
+2020-01-05,IT,Italy,EUR,,0,,0
+2020-01-05,GF,French Guiana,AMR,,0,,0
+2020-01-05,MN,Mongolia,WPR,0,0,0,0
+2020-01-05,NE,Niger,AFR,,0,,0
+2020-01-05,ID,Indonesia,WPR,0,0,0,0
+2020-01-05,PF,French Polynesia,WPR,0,0,0,0
+2020-01-05,MU,Mauritius,AFR,,0,,0
+2020-01-05,MZ,Mozambique,AFR,,0,,0
+2020-01-05,IS,Iceland,EUR,,0,,0
+2020-01-05,FR,France,EUR,,0,,0
+2020-01-05,MH,Marshall Islands,WPR,0,0,0,0
+2020-01-05,NR,Nauru,WPR,0,0,0,0
+2020-01-05,HU,Hungary,EUR,,0,,0
+2020-01-05,DJ,Djibouti,EMR,,0,,0
+2020-01-05,LR,Liberia,AFR,,0,,0
+2020-01-05,MY,Malaysia,WPR,0,0,0,0
+2020-01-05,VA,Holy See,EUR,,0,,0
+2020-01-05,SZ,Eswatini,AFR,,0,,0
+2020-01-05,LY,Libya,EMR,,0,,0
+2020-01-05,LT,Lithuania,EUR,,0,,0
+2020-01-05,GY,Guyana,AMR,,0,,0
+2020-01-05,DK,Denmark,EUR,,0,,0
+2020-01-05,LA,Lao People's Democratic Republic,WPR,0,0,0,0
+2020-01-05,LU,Luxembourg,EUR,,0,,0
+2020-01-05,GG,Guernsey,EUR,,0,,0
+2020-01-05,CD,Democratic Republic of the Congo,AFR,,0,,0
+2020-01-05,XK,Kosovo (in accordance with UN Security Council Resolution 1244 (1999)),EUR,,0,,0
+2020-01-05,MW,Malawi,AFR,,0,,0
+2020-01-05,GH,Ghana,AFR,,0,,0
+2020-01-05,KP,Democratic People's Republic of Korea,SEAR,0,0,0,0
+2020-01-05,KI,Kiribati,WPR,0,0,0,0
+2020-01-05,LB,Lebanon,EMR,,0,,0
+2020-01-05,CZ,Czechia,EUR,,0,,0
+2020-01-05,TD,Chad,AFR,,0,,0
+2020-01-05,XH,International conveyance (Vanuatu),OTHER,,0,,0
+2020-01-05,LS,Lesotho,AFR,,0,,0
+2020-01-05,GI,Gibraltar,EUR,,0,,0
+2020-01-05,KH,Cambodia,WPR,0,0,0,0
+2020-01-05,JM,Jamaica,AMR,,0,,0
+2020-01-05,LV,Latvia,EUR,,0,,0
+2020-01-05,GM,Gambia,AFR,,0,,0
+2020-01-05,BI,Burundi,AFR,,0,,0
+2020-01-05,HT,Haiti,AMR,,0,,0
+2020-01-05,KG,Kyrgyzstan,EUR,,0,,0
+2020-01-05,FI,Finland,EUR,-1,0,,0
+2020-01-05,BG,Bulgaria,EUR,,0,,0
+2020-01-05,GN,Guinea,AFR,,0,,0
+2020-01-05,KZ,Kazakhstan,EUR,,0,,0
+2020-01-05,ER,Eritrea,AFR,,0,,0
+2020-01-05,BF,Burkina Faso,AFR,,0,,0
+2020-01-05,GT,Guatemala,AMR,,0,,0
+2020-01-05,JO,Jordan,EMR,,0,,0
+2020-01-05,SV,El Salvador,AMR,,0,,0
+2020-01-05,BN,Brunei Darussalam,WPR,0,0,0,0
+2020-01-05,GE,Georgia,EUR,,0,,0
+2020-01-05,IM,Isle of Man,EUR,,0,,0
+2020-01-05,CY,Cyprus,EUR,,0,,0
+2020-01-05,BQ,"Bonaire, Sint Eustatius and Saba",AMR,,0,,0
+2020-01-05,FJ,Fiji,WPR,0,0,0,0
+2020-01-05,GP,Guadeloupe,AMR,,0,,0
+2020-01-05,CG,Congo,AFR,,0,,0
+2020-01-05,BE,Belgium,EUR,,0,,0
+2020-01-05,XF,International conveyance (American Samoa),OTHER,,0,,0
+2020-01-05,IQ,Iraq,EMR,,0,,0
+2020-01-05,CF,Central African Republic,AFR,,0,,0
+2020-01-05,BM,Bermuda,AMR,,0,,0
+2020-01-05,FO,Faroe Islands,EUR,,0,,0
+2020-01-05,IE,Ireland,EUR,,0,,0
+2020-01-05,BW,Botswana,AFR,,0,,0
+2020-01-05,AT,Austria,EUR,,0,,0
+2020-01-05,EE,Estonia,EUR,,0,,0
+2020-01-05,IR,Iran (Islamic Republic of),EMR,,0,,0
+2020-01-05,CV,Cabo Verde,AFR,,0,,0
+2020-01-05,DZ,Algeria,AFR,,0,,0
+2020-01-05,GQ,Equatorial Guinea,AFR,,0,,0
+2020-01-05,IN,India,SEAR,0,0,0,0
+2020-01-05,BO,Bolivia (Plurinational State of),AMR,,0,,0
+2020-01-05,AM,Armenia,EUR,,0,,0
+2020-01-05,EG,Egypt,EMR,,0,,0
+2020-01-05,XI,International conveyance (Kiribati),OTHER,,0,,0
+2020-01-05,BJ,Benin,AFR,,0,,0
+2020-01-05,HN,Honduras,AMR,,0,,0
+2020-01-05,EC,Ecuador,AMR,,0,,0
+2020-01-05,GW,Guinea-Bissau,AFR,,0,,0
+2020-01-05,BZ,Belize,AMR,,0,,0
+2020-01-05,DE,Germany,EUR,,1,3,3
+2020-01-05,XJ,International conveyance (Diamond Princess),OTHER,,0,,0
+2020-01-05,GL,Greenland,EUR,,0,,0
+2020-01-05,BY,Belarus,EUR,,0,,0
+2020-01-05,GA,Gabon,AFR,,0,,0
+2020-01-05,CU,Cuba,AMR,,0,,0
+2020-01-05,FK,Falkland Islands (Malvinas),AMR,,0,,0
+2020-01-05,AU,Australia,WPR,0,0,0,0
+2020-01-05,ET,Ethiopia,AFR,,0,,0
+2020-01-05,CI,Côte d’Ivoire,AFR,,0,,0
+2020-01-05,DO,Dominican Republic,AMR,,0,,0
+2020-01-05,AR,Argentina,AMR,,0,,0
+2020-01-05,DM,Dominica,AMR,,0,,0
+2020-01-05,CN,China,WPR,0,1,0,0
+2020-01-05,CW,Cura�ao,AMR,,0,,0
+2020-01-05,AO,Angola,AFR,,0,,0
+2020-01-05,HR,Croatia,EUR,,0,,0
+2020-01-05,CL,Chile,AMR,,0,,0
+2020-01-05,CR,Costa Rica,AMR,,0,,0
+2020-01-05,AD,Andorra,EUR,,0,,0
+2020-01-05,CK,Cook Islands,WPR,0,0,0,0
+2020-01-05,XG,International conveyance (Solomon Islands),OTHER,,0,,0
+2020-01-05,CO,Colombia,AMR,,0,,0
+2020-01-05,AS,American Samoa,WPR,0,0,0,0
+2020-01-05,KM,Comoros,AFR,,0,,0
+2020-01-05,VG,British Virgin Islands,AMR,,0,,0
+2020-01-05,KY,Cayman Islands,AMR,,0,,0
+2020-01-05,AF,Afghanistan,EMR,,0,,0
+2020-01-05,XL,International commercial vessel,OTHER,,0,,0
+2020-01-05,CM,Cameroon,AFR,,0,,0
+2020-01-05,CA,Canada,AMR,,0,,0
+2020-01-05,BA,Bosnia and Herzegovina,EUR,,0,,0
+2020-01-05,BR,Brazil,AMR,,0,,0
+2020-01-05,BT,Bhutan,SEAR,0,0,0,0
+2020-01-05,BH,Bahrain,EMR,,0,,0
+2020-01-05,AW,Aruba,AMR,,0,,0
+2020-01-05,BD,Bangladesh,SEAR,0,0,0,0
+2020-01-05,AG,Antigua and Barbuda,AMR,,0,,0
+2020-01-05,BB,Barbados,AMR,,0,,0
+2020-01-05,AL,Albania,EUR,,0,,0
+2020-01-05,BS,Bahamas,AMR,,0,,0
+2020-01-05,AI,Anguilla,AMR,,0,,0
+2020-01-05,AZ,Azerbaijan,EUR,,0,,0
+2020-01-06,AF,Afghanistan,EMR,,0,,0
+2020-01-06,AM,Armenia,EUR,,0,,0
+2020-01-06,AL,Albania,EUR,,0,,0
+2020-01-06,AZ,Azerbaijan,EUR,,0,,0
+2020-01-06,AS,American Samoa,WPR,0,0,0,0
+2020-01-06,DZ,Algeria,AFR,,0,,0
+2020-01-06,AG,Antigua and Barbuda,AMR,,0,,0
+2020-01-06,AI,Anguilla,AMR,,0,,0
+2020-01-06,AD,Andorra,EUR,,0,,0
+2020-01-06,AT,Austria,EUR,,0,,0
+2020-01-06,AW,Aruba,AMR,,0,,0
+2020-01-06,BS,Bahamas,AMR,,0,,0
+2020-01-06,AO,Angola,AFR,,0,,0
+2020-01-06,BM,Bermuda,AMR,,0,,0
+2020-01-06,BT,Bhutan,SEAR,0,0,0,0
+2020-01-06,BB,Barbados,AMR,,0,,0
+2020-01-06,AR,Argentina,AMR,,0,,0
+2020-01-06,BE,Belgium,EUR,,0,,0
+2020-01-06,BA,Bosnia and Herzegovina,EUR,,0,,0
+2020-01-06,BD,Bangladesh,SEAR,0,0,0,0
+2020-01-06,AU,Australia,WPR,0,0,0,0
+2020-01-06,BQ,"Bonaire, Sint Eustatius and Saba",AMR,,0,,0
+2020-01-06,CM,Cameroon,AFR,,0,,0
+2020-01-06,BH,Bahrain,EMR,,0,,0
+2020-01-06,BY,Belarus,EUR,,0,,0
+2020-01-06,BN,Brunei Darussalam,WPR,0,0,0,0
+2020-01-06,VG,British Virgin Islands,AMR,,0,,0
+2020-01-06,BR,Brazil,AMR,,0,,0
+2020-01-06,BZ,Belize,AMR,,0,,0
+2020-01-06,BF,Burkina Faso,AFR,,0,,0
+2020-01-06,XG,International conveyance (Solomon Islands),OTHER,,0,,0
+2020-01-06,CA,Canada,AMR,,0,,0
+2020-01-06,BJ,Benin,AFR,,0,,0
+2020-01-06,BG,Bulgaria,EUR,,0,,0
+2020-01-06,CL,Chile,AMR,,0,,0
+2020-01-06,XL,International commercial vessel,OTHER,,0,,0
+2020-01-06,BO,Bolivia (Plurinational State of),AMR,,0,,0
+2020-01-06,BI,Burundi,AFR,,0,,0
+2020-01-06,CN,China,WPR,3,4,0,0
+2020-01-06,KY,Cayman Islands,AMR,,0,,0
+2020-01-06,CV,Cabo Verde,AFR,,0,,0
+2020-01-06,KH,Cambodia,WPR,0,0,0,0
+2020-01-06,CI,Côte d’Ivoire,AFR,,0,,0
+2020-01-06,KM,Comoros,AFR,,0,,0
+2020-01-06,BW,Botswana,AFR,,0,,0
+2020-01-06,TD,Chad,AFR,,0,,0
+2020-01-06,CU,Cuba,AMR,,0,,0
+2020-01-06,CO,Colombia,AMR,,0,,0
+2020-01-06,CF,Central African Republic,AFR,,0,,0
+2020-01-06,KP,Democratic People's Republic of Korea,SEAR,0,0,0,0
+2020-01-06,XJ,International conveyance (Diamond Princess),OTHER,,0,,0
+2020-01-06,CK,Cook Islands,WPR,0,0,0,0
+2020-01-06,CG,Congo,AFR,,0,,0
+2020-01-06,CD,Democratic Republic of the Congo,AFR,,0,,0
+2020-01-06,EC,Ecuador,AMR,,0,,0
+2020-01-06,CR,Costa Rica,AMR,,0,,0
+2020-01-06,CY,Cyprus,EUR,,0,,0
+2020-01-06,DK,Denmark,EUR,,0,,0
+2020-01-06,EG,Egypt,EMR,,0,,0
+2020-01-06,HR,Croatia,EUR,,0,,0
+2020-01-06,SV,El Salvador,AMR,,0,,0
+2020-01-06,SZ,Eswatini,AFR,,0,,0
+2020-01-06,GQ,Equatorial Guinea,AFR,,0,,0
+2020-01-06,CW,Cura�ao,AMR,,0,,0
+2020-01-06,ER,Eritrea,AFR,,0,,0
+2020-01-06,DJ,Djibouti,EMR,,0,,0
+2020-01-06,EE,Estonia,EUR,,0,,0
+2020-01-06,DM,Dominica,AMR,,0,,0
+2020-01-06,FI,Finland,EUR,,0,,0
+2020-01-06,FR,France,EUR,,0,,0
+2020-01-06,FO,Faroe Islands,EUR,,0,,0
+2020-01-06,DO,Dominican Republic,AMR,,0,,0
+2020-01-06,GM,Gambia,AFR,,0,,0
+2020-01-06,PF,French Polynesia,WPR,0,0,0,0
+2020-01-06,XF,International conveyance (American Samoa),OTHER,,0,,0
+2020-01-06,ET,Ethiopia,AFR,,0,,0
+2020-01-06,GI,Gibraltar,EUR,,0,,0
+2020-01-06,GF,French Guiana,AMR,,0,,0
+2020-01-06,FJ,Fiji,WPR,0,0,0,0
+2020-01-06,FK,Falkland Islands (Malvinas),AMR,,0,,0
+2020-01-06,CZ,Czechia,EUR,,0,,0
+2020-01-06,GR,Greece,EUR,,0,,0
+2020-01-06,GE,Georgia,EUR,,0,,0
+2020-01-06,GA,Gabon,AFR,,0,,0
+2020-01-06,GH,Ghana,AFR,,0,,0
+2020-01-06,GU,Guam,WPR,0,0,0,0
+2020-01-06,GT,Guatemala,AMR,,0,,0
+2020-01-06,GL,Greenland,EUR,,0,,0
+2020-01-06,GG,Guernsey,EUR,,0,,0
+2020-01-06,GD,Grenada,AMR,,0,,0
+2020-01-06,GN,Guinea,AFR,,0,,0
+2020-01-06,DE,Germany,EUR,,1,,3
+2020-01-06,GY,Guyana,AMR,,0,,0
+2020-01-06,IL,Israel,EUR,,0,,0
+2020-01-06,HT,Haiti,AMR,,0,,0
+2020-01-06,GW,Guinea-Bissau,AFR,,0,,0
+2020-01-06,VA,Holy See,EUR,,0,,0
+2020-01-06,JE,Jersey,EUR,,0,,0
+2020-01-06,JM,Jamaica,AMR,,0,,0
+2020-01-06,HN,Honduras,AMR,,0,,0
+2020-01-06,HU,Hungary,EUR,,0,,0
+2020-01-06,KW,Kuwait,EMR,,0,,0
+2020-01-06,XH,International conveyance (Vanuatu),OTHER,,0,,0
+2020-01-06,XI,International conveyance (Kiribati),OTHER,,0,,0
+2020-01-06,IS,Iceland,EUR,,0,,0
+2020-01-06,JP,Japan,WPR,0,0,0,0
+2020-01-06,KI,Kiribati,WPR,0,0,0,0
+2020-01-06,IN,India,SEAR,0,0,0,0
+2020-01-06,ID,Indonesia,WPR,0,0,0,0
+2020-01-06,MG,Madagascar,AFR,,0,,0
+2020-01-06,XK,Kosovo (in accordance with UN Security Council Resolution 1244 (1999)),EUR,,0,,0
+2020-01-06,IR,Iran (Islamic Republic of),EMR,,0,,0
+2020-01-06,IT,Italy,EUR,,0,,0
+2020-01-06,MQ,Martinique,AMR,,0,,0
+2020-01-06,LA,Lao People's Democratic Republic,WPR,0,0,0,0
+2020-01-06,IE,Ireland,EUR,,0,,0
+2020-01-06,KE,Kenya,AFR,,0,,0
+2020-01-06,MC,Monaco,EUR,,0,,0
+2020-01-06,LY,Libya,EMR,,0,,0
+2020-01-06,IQ,Iraq,EMR,,0,,0
+2020-01-06,LI,Liechtenstein,EUR,,0,,0
+2020-01-06,FM,Micronesia (Federated States of),WPR,0,0,0,0
+2020-01-06,LR,Liberia,AFR,,0,,0
+2020-01-06,GP,Guadeloupe,AMR,,0,,0
+2020-01-06,MV,Maldives,SEAR,0,0,0,0
+2020-01-06,MA,Morocco,EMR,,0,,0
+2020-01-06,MH,Marshall Islands,WPR,0,0,0,0
+2020-01-06,IM,Isle of Man,EUR,,0,,0
+2020-01-06,ML,Mali,AFR,,0,,0
+2020-01-06,NZ,New Zealand,WPR,0,0,0,0
+2020-01-06,MU,Mauritius,AFR,,0,,0
+2020-01-06,JO,Jordan,EMR,,0,,0
+2020-01-06,MT,Malta,EUR,,0,,0
+2020-01-06,PG,Papua New Guinea,WPR,0,0,0,0
+2020-01-06,MN,Mongolia,WPR,0,0,0,0
+2020-01-06,KZ,Kazakhstan,EUR,,0,,0
+2020-01-06,MR,Mauritania,AFR,,0,,0
+2020-01-06,NG,Nigeria,AFR,,0,,0
+2020-01-06,YT,Mayotte,AFR,,0,,0
+2020-01-06,KG,Kyrgyzstan,EUR,,0,,0
+2020-01-06,NC,New Caledonia,WPR,0,0,0,0
+2020-01-06,PE,Peru,AMR,,0,,0
+2020-01-06,MS,Montserrat,AMR,,0,,0
+2020-01-06,LV,Latvia,EUR,,0,,0
+2020-01-06,MX,Mexico,AMR,,0,,0
+2020-01-06,PT,Portugal,EUR,,0,,0
+2020-01-06,NA,Namibia,AFR,,0,,0
+2020-01-06,LS,Lesotho,AFR,,0,,0
+2020-01-06,MM,Myanmar,SEAR,0,0,0,0
+2020-01-06,PL,Poland,EUR,,0,,0
+2020-01-06,NP,Nepal,SEAR,0,0,0,0
+2020-01-06,LB,Lebanon,EMR,,0,,0
+2020-01-06,ME,Montenegro,EUR,,0,,0
+2020-01-06,KR,Republic of Korea,WPR,0,0,0,0
+2020-01-06,NI,Nicaragua,AMR,,0,,0
+2020-01-06,MW,Malawi,AFR,,0,,0
+2020-01-06,MK,North Macedonia,EUR,,0,,0
+2020-01-06,RE,R�union,AFR,,0,,0
+2020-01-06,NO,Norway,EUR,,0,,0
+2020-01-06,LU,Luxembourg,EUR,,0,,0
+2020-01-06,MP,Northern Mariana Islands,WPR,0,0,0,0
+2020-01-06,RU,Russian Federation,EUR,,0,,0
+2020-01-06,PS,"occupied Palestinian territory, including east Jerusalem",EMR,,0,,0
+2020-01-06,LT,Lithuania,EUR,,0,,0
+2020-01-06,PA,Panama,AMR,,0,,0
+2020-01-06,KN,Saint Kitts and Nevis,AMR,,0,,0
+2020-01-06,PK,Pakistan,EMR,,0,,0
+2020-01-06,MY,Malaysia,WPR,0,0,0,0
+2020-01-06,LC,Saint Lucia,AMR,,0,,0
+2020-01-06,SC,Seychelles,AFR,,0,,0
+2020-01-06,PW,Palau,WPR,0,0,0,0
+2020-01-06,NR,Nauru,WPR,0,0,0,0
+2020-01-06,PH,Philippines,WPR,0,0,0,0
+2020-01-06,SX,Sint Maarten (Dutch part),AMR,,0,,0
+2020-01-06,BL,Saint Barthelemy,AMR,,0,,0
+2020-01-06,MZ,Mozambique,AFR,,0,,0
+2020-01-06,WS,Samoa,WPR,0,0,0,0
+2020-01-06,SS,South Sudan,AFR,,0,,0
+2020-01-06,SH,Saint Helena,AFR,,0,,0
+2020-01-06,NE,Niger,AFR,,0,,0
+2020-01-06,ST,Sao Tome and Principe,AFR,,0,,0
+2020-01-06,TV,Tuvalu,WPR,0,0,0,0
+2020-01-06,SM,San Marino,EUR,,0,,0
+2020-01-06,NL,Netherlands (Kingdom of the),EUR,,0,,0
+2020-01-06,SO,Somalia,EMR,,0,,0
+2020-01-06,US,United States of America,AMR,,0,,0
+2020-01-06,SL,Sierra Leone,AFR,,0,,0
+2020-01-06,NU,Niue,WPR,0,0,0,0
+2020-01-06,SD,Sudan,EMR,,0,,0
+2020-01-06,TL,Timor-Leste,SEAR,0,0,0,0
+2020-01-06,SK,Slovakia,EUR,,0,,0
+2020-01-06,OM,Oman,EMR,,0,,0
+2020-01-06,TO,Tonga,WPR,0,0,0,0
+2020-01-06,PN,Pitcairn,WPR,0,0,0,0
+2020-01-06,ZA,South Africa,AFR,,0,,0
+2020-01-06,PR,Puerto Rico,AMR,,0,,0
+2020-01-06,TT,Trinidad and Tobago,AMR,,0,,0
+2020-01-06,MD,Republic of Moldova,EUR,,0,,0
+2020-01-06,SR,Suriname,AMR,,0,,0
+2020-01-06,QA,Qatar,EMR,,0,,0
+2020-01-06,UA,Ukraine,EUR,,0,,0
+2020-01-06,RO,Romania,EUR,,0,,0
+2020-01-06,SE,Sweden,EUR,,0,,0
+2020-01-06,RW,Rwanda,AFR,,0,,0
+2020-01-06,TN,Tunisia,EMR,,0,,0
+2020-01-06,MF,Saint Martin (French part),AMR,,0,,0
+2020-01-06,CH,Switzerland,EUR,,0,,0
+2020-01-06,PM,Saint Pierre and Miquelon,AMR,,0,,0
+2020-01-06,TM,Turkmenistan,EUR,,0,,0
+2020-01-06,VC,Saint Vincent and the Grenadines,AMR,,0,,0
+2020-01-06,GB,United Kingdom of Great Britain and Northern Ireland,EUR,,0,,0
+2020-01-06,SA,Saudi Arabia,EMR,,0,,0
+2020-01-06,UY,Uruguay,AMR,,0,,0
+2020-01-06,SN,Senegal,AFR,,0,,0
+2020-01-06,SI,Slovenia,EUR,,0,,0
+2020-01-06,RS,Serbia,EUR,,0,,0
+2020-01-06,VN,Viet Nam,WPR,0,0,0,0
+2020-01-06,SB,Solomon Islands,WPR,0,0,0,0
+2020-01-06,TG,Togo,AFR,,0,,0
+2020-01-06,SG,Singapore,WPR,0,0,0,0
+2020-01-06,ZW,Zimbabwe,AFR,,0,,0
+2020-01-06,PY,Paraguay,AMR,,0,,0
+2020-01-06,TR,Türkiye,EUR,,0,,0
+2020-01-06,SY,Syrian Arab Republic,EMR,,0,,0
+2020-01-06,YE,Yemen,EMR,,0,,0
+2020-01-06,LK,Sri Lanka,SEAR,0,0,0,0
+2020-01-06,TC,Turks and Caicos Islands,AMR,,0,,0
+2020-01-06,TH,Thailand,SEAR,0,0,0,0
+2020-01-06,UG,Uganda,AFR,,0,,0
+2020-01-06,TJ,Tajikistan,EUR,,0,,0
+2020-01-06,UZ,Uzbekistan,EUR,,0,,0
+2020-01-06,TK,Tokelau,WPR,0,0,0,0
+2020-01-06,WF,Wallis and Futuna,WPR,0,0,0,0
+2020-01-06,AE,United Arab Emirates,EMR,,0,,0
+2020-01-06,VU,Vanuatu,WPR,0,0,0,0
+2020-01-06,TZ,United Republic of Tanzania,AFR,,0,,0
+2020-01-06,ZM,Zambia,AFR,,0,,0
+2020-01-06,VI,United States Virgin Islands,AMR,,0,,0
+2020-01-06,ES,Spain,EUR,,0,,0
+2020-01-06,VE,Venezuela (Bolivarian Republic of),AMR,,0,,0
+2020-01-07,YE,Yemen,EMR,,0,,0
+2020-01-07,TL,Timor-Leste,SEAR,0,0,0,0
+2020-01-07,ZM,Zambia,AFR,,0,,0
+2020-01-07,VE,Venezuela (Bolivarian Republic of),AMR,,0,,0
+2020-01-07,ZW,Zimbabwe,AFR,,0,,0
+2020-01-07,US,United States of America,AMR,,0,,0
+2020-01-07,VU,Vanuatu,WPR,0,0,0,0
+2020-01-07,ES,Spain,EUR,,0,,0
+2020-01-07,VN,Viet Nam,WPR,0,0,0,0
+2020-01-07,TV,Tuvalu,WPR,0,0,0,0
+2020-01-07,WF,Wallis and Futuna,WPR,0,0,0,0
+2020-01-07,VI,United States Virgin Islands,AMR,,0,,0
+2020-01-07,UY,Uruguay,AMR,,0,,0
+2020-01-07,SS,South Sudan,AFR,,0,,0
+2020-01-07,UZ,Uzbekistan,EUR,,0,,0
+2020-01-07,TZ,United Republic of Tanzania,AFR,,0,,0
+2020-01-07,TM,Turkmenistan,EUR,,0,,0
+2020-01-07,SX,Sint Maarten (Dutch part),AMR,,0,,0
+2020-01-07,UG,Uganda,AFR,,0,,0
+2020-01-07,AE,United Arab Emirates,EMR,,0,,0
+2020-01-07,TN,Tunisia,EMR,,0,,0
+2020-01-07,SC,Seychelles,AFR,,0,,0
+2020-01-07,TC,Turks and Caicos Islands,AMR,,0,,0
+2020-01-07,TK,Tokelau,WPR,0,0,0,0
+2020-01-07,UA,Ukraine,EUR,,0,,0
+2020-01-07,KN,Saint Kitts and Nevis,AMR,,0,,0
+2020-01-07,TR,Türkiye,EUR,,0,,0
+2020-01-07,TJ,Tajikistan,EUR,,0,,0
+2020-01-07,TT,Trinidad and Tobago,AMR,,0,,0
+2020-01-07,RU,Russian Federation,EUR,,0,,0
+2020-01-07,TG,Togo,AFR,,0,,0
+2020-01-07,TH,Thailand,SEAR,0,0,0,0
+2020-01-07,TO,Tonga,WPR,0,0,0,0
+2020-01-07,RE,R�union,AFR,,0,,0
+2020-01-07,SI,Slovenia,EUR,,0,,0
+2020-01-07,LK,Sri Lanka,SEAR,0,0,0,0
+2020-01-07,SD,Sudan,EMR,,0,,0
+2020-01-07,KR,Republic of Korea,WPR,0,0,0,0
+2020-01-07,GB,United Kingdom of Great Britain and Northern Ireland,EUR,,0,,0
+2020-01-07,SY,Syrian Arab Republic,EMR,,0,,0
+2020-01-07,SO,Somalia,EMR,,0,,0
+2020-01-07,PL,Poland,EUR,,0,,0
+2020-01-07,CH,Switzerland,EUR,,0,,0
+2020-01-07,PY,Paraguay,AMR,,0,,0
+2020-01-07,ST,Sao Tome and Principe,AFR,,0,,0
+2020-01-07,PT,Portugal,EUR,,0,,0
+2020-01-07,SE,Sweden,EUR,,0,,0
+2020-01-07,SG,Singapore,WPR,0,0,0,0
+2020-01-07,WS,Samoa,WPR,0,0,0,0
+2020-01-07,PE,Peru,AMR,,0,,0
+2020-01-07,SR,Suriname,AMR,,0,,0
+2020-01-07,SB,Solomon Islands,WPR,0,0,0,0
+2020-01-07,PH,Philippines,WPR,0,0,0,0
+2020-01-07,NG,Nigeria,AFR,,0,,0
+2020-01-07,ZA,South Africa,AFR,,0,,0
+2020-01-07,RS,Serbia,EUR,,0,,0
+2020-01-07,LC,Saint Lucia,AMR,,0,,0
+2020-01-07,PG,Papua New Guinea,WPR,0,0,0,0
+2020-01-07,SK,Slovakia,EUR,,0,,0
+2020-01-07,SN,Senegal,AFR,,0,,0
+2020-01-07,PA,Panama,AMR,,0,,0
+2020-01-07,NZ,New Zealand,WPR,0,0,0,0
+2020-01-07,SL,Sierra Leone,AFR,,0,,0
+2020-01-07,SA,Saudi Arabia,EMR,,0,,0
+2020-01-07,MP,Northern Mariana Islands,WPR,0,0,0,0
+2020-01-07,MA,Morocco,EMR,,0,,0
+2020-01-07,SM,San Marino,EUR,,0,,0
+2020-01-07,VC,Saint Vincent and the Grenadines,AMR,,0,,0
+2020-01-07,MK,North Macedonia,EUR,,0,,0
+2020-01-07,FM,Micronesia (Federated States of),WPR,0,0,0,0
+2020-01-07,SH,Saint Helena,AFR,,0,,0
+2020-01-07,PM,Saint Pierre and Miquelon,AMR,,0,,0
+2020-01-07,ME,Montenegro,EUR,,0,,0
+2020-01-07,MC,Monaco,EUR,,0,,0
+2020-01-07,BL,Saint Barthelemy,AMR,,0,,0
+2020-01-07,MF,Saint Martin (French part),AMR,,0,,0
+2020-01-07,MM,Myanmar,SEAR,0,0,0,0
+2020-01-07,MQ,Martinique,AMR,,0,,0
+2020-01-07,PW,Palau,WPR,0,0,0,0
+2020-01-07,RW,Rwanda,AFR,,0,,0
+2020-01-07,MX,Mexico,AMR,,0,,0
+2020-01-07,MG,Madagascar,AFR,,0,,0
+2020-01-07,PK,Pakistan,EMR,,0,,0
+2020-01-07,RO,Romania,EUR,,0,,0
+2020-01-07,NC,New Caledonia,WPR,0,0,0,0
+2020-01-07,JP,Japan,WPR,0,0,0,0
+2020-01-07,PS,"occupied Palestinian territory, including east Jerusalem",EMR,,0,,0
+2020-01-07,QA,Qatar,EMR,,0,,0
+2020-01-07,MR,Mauritania,AFR,,0,,0
+2020-01-07,KW,Kuwait,EMR,,0,,0
+2020-01-07,NO,Norway,EUR,,0,,0
+2020-01-07,MD,Republic of Moldova,EUR,,0,,0
+2020-01-07,MT,Malta,EUR,,0,,0
+2020-01-07,JE,Jersey,EUR,,0,,0
+2020-01-07,NI,Nicaragua,AMR,,0,,0
+2020-01-07,PR,Puerto Rico,AMR,,0,,0
+2020-01-07,ML,Mali,AFR,,0,,0
+2020-01-07,IL,Israel,EUR,,0,,0
+2020-01-07,NP,Nepal,SEAR,0,0,0,0
+2020-01-07,PN,Pitcairn,WPR,0,0,0,0
+2020-01-07,MV,Maldives,SEAR,0,0,0,0
+2020-01-07,GD,Grenada,AMR,,0,,0
+2020-01-07,NA,Namibia,AFR,,0,,0
+2020-01-07,OM,Oman,EMR,,0,,0
+2020-01-07,LI,Liechtenstein,EUR,,0,,0
+2020-01-07,GU,Guam,WPR,0,0,0,0
+2020-01-07,MS,Montserrat,AMR,,0,,0
+2020-01-07,NU,Niue,WPR,0,0,0,0
+2020-01-07,KE,Kenya,AFR,,0,,0
+2020-01-07,GR,Greece,EUR,,0,,0
+2020-01-07,YT,Mayotte,AFR,,0,,0
+2020-01-07,NL,Netherlands (Kingdom of the),EUR,,0,,0
+2020-01-07,IT,Italy,EUR,,0,,0
+2020-01-07,GF,French Guiana,AMR,,0,,0
+2020-01-07,MN,Mongolia,WPR,0,0,0,0
+2020-01-07,NE,Niger,AFR,,0,,0
+2020-01-07,ID,Indonesia,WPR,0,0,0,0
+2020-01-07,PF,French Polynesia,WPR,0,0,0,0
+2020-01-07,MU,Mauritius,AFR,,0,,0
+2020-01-07,MZ,Mozambique,AFR,,0,,0
+2020-01-07,IS,Iceland,EUR,,0,,0
+2020-01-07,FR,France,EUR,,0,,0
+2020-01-07,MH,Marshall Islands,WPR,0,0,0,0
+2020-01-07,NR,Nauru,WPR,0,0,0,0
+2020-01-07,HU,Hungary,EUR,,0,,0
+2020-01-07,DJ,Djibouti,EMR,,0,,0
+2020-01-07,LR,Liberia,AFR,,0,,0
+2020-01-07,MY,Malaysia,WPR,0,0,0,0
+2020-01-07,VA,Holy See,EUR,,0,,0
+2020-01-07,SZ,Eswatini,AFR,,0,,0
+2020-01-07,LY,Libya,EMR,,0,,0
+2020-01-07,LT,Lithuania,EUR,,0,,0
+2020-01-07,GY,Guyana,AMR,,0,,0
+2020-01-07,DK,Denmark,EUR,,0,,0
+2020-01-07,LA,Lao People's Democratic Republic,WPR,0,0,0,0
+2020-01-07,LU,Luxembourg,EUR,,0,,0
+2020-01-07,GG,Guernsey,EUR,,0,,0
+2020-01-07,CD,Democratic Republic of the Congo,AFR,,0,,0
+2020-01-07,XK,Kosovo (in accordance with UN Security Council Resolution 1244 (1999)),EUR,,0,,0
+2020-01-07,MW,Malawi,AFR,,0,,0
+2020-01-07,GH,Ghana,AFR,,0,,0
+2020-01-07,KP,Democratic People's Republic of Korea,SEAR,0,0,0,0
+2020-01-07,KI,Kiribati,WPR,0,0,0,0
+2020-01-07,LB,Lebanon,EMR,,0,,0
+2020-01-07,CZ,Czechia,EUR,,0,,0
+2020-01-07,TD,Chad,AFR,,0,,0
+2020-01-07,XH,International conveyance (Vanuatu),OTHER,,0,,0
+2020-01-07,LS,Lesotho,AFR,,0,,0
+2020-01-07,GI,Gibraltar,EUR,,0,,0
+2020-01-07,KH,Cambodia,WPR,0,0,0,0
+2020-01-07,JM,Jamaica,AMR,,0,,0
+2020-01-07,LV,Latvia,EUR,,0,,0
+2020-01-07,GM,Gambia,AFR,,0,,0
+2020-01-07,BI,Burundi,AFR,,0,,0
+2020-01-07,HT,Haiti,AMR,,0,,0
+2020-01-07,KG,Kyrgyzstan,EUR,,0,,0
+2020-01-07,FI,Finland,EUR,,0,,0
+2020-01-07,BG,Bulgaria,EUR,,0,,0
+2020-01-07,GN,Guinea,AFR,,0,,0
+2020-01-07,KZ,Kazakhstan,EUR,,0,,0
+2020-01-07,ER,Eritrea,AFR,,0,,0
+2020-01-07,BF,Burkina Faso,AFR,,0,,0
+2020-01-07,GT,Guatemala,AMR,,0,,0
+2020-01-07,JO,Jordan,EMR,,0,,0
+2020-01-07,SV,El Salvador,AMR,,0,,0
+2020-01-07,BN,Brunei Darussalam,WPR,0,0,0,0
+2020-01-07,GE,Georgia,EUR,,0,,0
+2020-01-07,IM,Isle of Man,EUR,,0,,0
+2020-01-07,CY,Cyprus,EUR,,0,,0
+2020-01-07,BQ,"Bonaire, Sint Eustatius and Saba",AMR,,0,,0
+2020-01-07,FJ,Fiji,WPR,0,0,0,0
+2020-01-07,GP,Guadeloupe,AMR,,0,,0
+2020-01-07,CG,Congo,AFR,,0,,0
+2020-01-07,BE,Belgium,EUR,,0,,0
+2020-01-07,XF,International conveyance (American Samoa),OTHER,,0,,0
+2020-01-07,IQ,Iraq,EMR,,0,,0
+2020-01-07,CF,Central African Republic,AFR,,0,,0
+2020-01-07,BM,Bermuda,AMR,,0,,0
+2020-01-07,FO,Faroe Islands,EUR,,0,,0
+2020-01-07,IE,Ireland,EUR,,0,,0
+2020-01-07,BW,Botswana,AFR,,0,,0
+2020-01-07,AT,Austria,EUR,,0,,0
+2020-01-07,EE,Estonia,EUR,,0,,0
+2020-01-07,IR,Iran (Islamic Republic of),EMR,,0,,0
+2020-01-07,CV,Cabo Verde,AFR,,0,,0
+2020-01-07,DZ,Algeria,AFR,,0,,0
+2020-01-07,GQ,Equatorial Guinea,AFR,,0,,0
+2020-01-07,IN,India,SEAR,0,0,0,0
+2020-01-07,BO,Bolivia (Plurinational State of),AMR,,0,,0
+2020-01-07,AM,Armenia,EUR,,0,,0
+2020-01-07,EG,Egypt,EMR,,0,,0
+2020-01-07,XI,International conveyance (Kiribati),OTHER,,0,,0
+2020-01-07,BJ,Benin,AFR,,0,,0
+2020-01-07,HN,Honduras,AMR,,0,,0
+2020-01-07,EC,Ecuador,AMR,,0,,0
+2020-01-07,GW,Guinea-Bissau,AFR,,0,,0
+2020-01-07,BZ,Belize,AMR,,0,,0
+2020-01-07,DE,Germany,EUR,,1,,3
+2020-01-07,XJ,International conveyance (Diamond Princess),OTHER,,0,,0
+2020-01-07,GL,Greenland,EUR,,0,,0
+2020-01-07,BY,Belarus,EUR,,0,,0
+2020-01-07,GA,Gabon,AFR,,0,,0
+2020-01-07,CU,Cuba,AMR,,0,,0
+2020-01-07,FK,Falkland Islands (Malvinas),AMR,,0,,0
+2020-01-07,AU,Australia,WPR,0,0,0,0
+2020-01-07,ET,Ethiopia,AFR,,0,,0
+2020-01-07,CI,Côte d’Ivoire,AFR,,0,,0
+2020-01-07,DO,Dominican Republic,AMR,,0,,0
+2020-01-07,AR,Argentina,AMR,,0,,0
+2020-01-07,DM,Dominica,AMR,,0,,0
+2020-01-07,CN,China,WPR,0,4,0,0
+2020-01-07,CW,Cura�ao,AMR,,0,,0
+2020-01-07,AO,Angola,AFR,,0,,0
+2020-01-07,HR,Croatia,EUR,,0,,0
+2020-01-07,CL,Chile,AMR,,0,,0
+2020-01-07,CR,Costa Rica,AMR,,0,,0
+2020-01-07,AD,Andorra,EUR,,0,,0
+2020-01-07,CK,Cook Islands,WPR,0,0,0,0
+2020-01-07,XG,International conveyance (Solomon Islands),OTHER,,0,,0
+2020-01-07,CO,Colombia,AMR,,0,,0
+2020-01-07,AS,American Samoa,WPR,0,0,0,0
+2020-01-07,KM,Comoros,AFR,,0,,0
+2020-01-07,VG,British Virgin Islands,AMR,,0,,0
+2020-01-07,KY,Cayman Islands,AMR,,0,,0
+2020-01-07,AF,Afghanistan,EMR,,0,,0
+2020-01-07,XL,International commercial vessel,OTHER,,0,,0
+2020-01-07,CM,Cameroon,AFR,,0,,0
+2020-01-07,CA,Canada,AMR,,0,,0
+2020-01-07,BA,Bosnia and Herzegovina,EUR,,0,,0
+2020-01-07,BR,Brazil,AMR,,0,,0
+2020-01-07,BT,Bhutan,SEAR,0,0,0,0
+2020-01-07,BH,Bahrain,EMR,,0,,0
+2020-01-07,AW,Aruba,AMR,,0,,0
+2020-01-07,BD,Bangladesh,SEAR,0,0,0,0
+2020-01-07,AG,Antigua and Barbuda,AMR,,0,,0
+2020-01-07,BB,Barbados,AMR,,0,,0
+2020-01-07,AL,Albania,EUR,,0,,0
+2020-01-07,BS,Bahamas,AMR,,0,,0
+2020-01-07,AI,Anguilla,AMR,,0,,0
+2020-01-07,AZ,Azerbaijan,EUR,,0,,0
+2020-01-08,AF,Afghanistan,EMR,,0,,0
+2020-01-08,AM,Armenia,EUR,,0,,0
+2020-01-08,AL,Albania,EUR,,0,,0
+2020-01-08,AZ,Azerbaijan,EUR,,0,,0
+2020-01-08,AS,American Samoa,WPR,0,0,0,0
+2020-01-08,DZ,Algeria,AFR,,0,,0
+2020-01-08,AG,Antigua and Barbuda,AMR,,0,,0
+2020-01-08,AI,Anguilla,AMR,,0,,0
+2020-01-08,AD,Andorra,EUR,,0,,0
+2020-01-08,AT,Austria,EUR,,0,,0
+2020-01-08,AW,Aruba,AMR,,0,,0
+2020-01-08,BS,Bahamas,AMR,,0,,0
+2020-01-08,AO,Angola,AFR,,0,,0
+2020-01-08,BM,Bermuda,AMR,,0,,0
+2020-01-08,BT,Bhutan,SEAR,0,0,0,0
+2020-01-08,BB,Barbados,AMR,,0,,0
+2020-01-08,AR,Argentina,AMR,,0,,0
+2020-01-08,BE,Belgium,EUR,,0,,0
+2020-01-08,BA,Bosnia and Herzegovina,EUR,,0,,0
+2020-01-08,BD,Bangladesh,SEAR,0,0,0,0
+2020-01-08,AU,Australia,WPR,0,0,0,0
+2020-01-08,BQ,"Bonaire, Sint Eustatius and Saba",AMR,,0,,0
+2020-01-08,CM,Cameroon,AFR,,0,,0
+2020-01-08,BH,Bahrain,EMR,,0,,0
+2020-01-08,BY,Belarus,EUR,,0,,0
+2020-01-08,BN,Brunei Darussalam,WPR,0,0,0,0
+2020-01-08,VG,British Virgin Islands,AMR,,0,,0
+2020-01-08,BR,Brazil,AMR,,0,,0
+2020-01-08,BZ,Belize,AMR,,0,,0
+2020-01-08,BF,Burkina Faso,AFR,,0,,0
+2020-01-08,XG,International conveyance (Solomon Islands),OTHER,,0,,0
+2020-01-08,CA,Canada,AMR,,0,,0
+2020-01-08,BJ,Benin,AFR,,0,,0
+2020-01-08,BG,Bulgaria,EUR,,0,,0
+2020-01-08,CL,Chile,AMR,,0,,0
+2020-01-08,XL,International commercial vessel,OTHER,,0,,0
+2020-01-08,BO,Bolivia (Plurinational State of),AMR,,0,,0
+2020-01-08,BI,Burundi,AFR,,0,,0
+2020-01-08,CN,China,WPR,0,4,0,0
+2020-01-08,KY,Cayman Islands,AMR,,0,,0
+2020-01-08,CV,Cabo Verde,AFR,,0,,0
+2020-01-08,KH,Cambodia,WPR,0,0,0,0
+2020-01-08,CI,Côte d’Ivoire,AFR,,0,,0
+2020-01-08,KM,Comoros,AFR,,0,,0
+2020-01-08,BW,Botswana,AFR,,0,,0
+2020-01-08,TD,Chad,AFR,,0,,0
+2020-01-08,CU,Cuba,AMR,,0,,0
+2020-01-08,CO,Colombia,AMR,,0,,0
+2020-01-08,CF,Central African Republic,AFR,,0,,0
+2020-01-08,KP,Democratic People's Republic of Korea,SEAR,0,0,0,0
+2020-01-08,XJ,International conveyance (Diamond Princess),OTHER,,0,,0
+2020-01-08,CK,Cook Islands,WPR,0,0,0,0
+2020-01-08,CG,Congo,AFR,,0,,0
+2020-01-08,CD,Democratic Republic of the Congo,AFR,,0,,0
+2020-01-08,EC,Ecuador,AMR,,0,,0
+2020-01-08,CR,Costa Rica,AMR,,0,,0
+2020-01-08,CY,Cyprus,EUR,,0,,0
+2020-01-08,DK,Denmark,EUR,,0,,0
+2020-01-08,EG,Egypt,EMR,,0,,0
+2020-01-08,HR,Croatia,EUR,,0,,0
+2020-01-08,SV,El Salvador,AMR,,0,,0
+2020-01-08,SZ,Eswatini,AFR,,0,,0
+2020-01-08,GQ,Equatorial Guinea,AFR,,0,,0
+2020-01-08,CW,Cura�ao,AMR,,0,,0
+2020-01-08,ER,Eritrea,AFR,,0,,0
+2020-01-08,DJ,Djibouti,EMR,,0,,0
+2020-01-08,EE,Estonia,EUR,,0,,0
+2020-01-08,DM,Dominica,AMR,,0,,0
+2020-01-08,FI,Finland,EUR,,0,,0
+2020-01-08,FR,France,EUR,,0,,0
+2020-01-08,FO,Faroe Islands,EUR,,0,,0
+2020-01-08,DO,Dominican Republic,AMR,,0,,0
+2020-01-08,GM,Gambia,AFR,,0,,0
+2020-01-08,PF,French Polynesia,WPR,0,0,0,0
+2020-01-08,XF,International conveyance (American Samoa),OTHER,,0,,0
+2020-01-08,ET,Ethiopia,AFR,,0,,0
+2020-01-08,GI,Gibraltar,EUR,,0,,0
+2020-01-08,GF,French Guiana,AMR,,0,,0
+2020-01-08,FJ,Fiji,WPR,0,0,0,0
+2020-01-08,FK,Falkland Islands (Malvinas),AMR,,0,,0
+2020-01-08,CZ,Czechia,EUR,,0,,0
+2020-01-08,GR,Greece,EUR,,0,,0
+2020-01-08,GE,Georgia,EUR,,0,,0
+2020-01-08,GA,Gabon,AFR,,0,,0
+2020-01-08,GH,Ghana,AFR,,0,,0
+2020-01-08,GU,Guam,WPR,0,0,0,0
+2020-01-08,GT,Guatemala,AMR,,0,,0
+2020-01-08,GL,Greenland,EUR,,0,,0
+2020-01-08,GG,Guernsey,EUR,,0,,0
+2020-01-08,GD,Grenada,AMR,,0,,0
+2020-01-08,GN,Guinea,AFR,,0,,0
+2020-01-08,DE,Germany,EUR,,1,,3
+2020-01-08,GY,Guyana,AMR,,0,,0
+2020-01-08,IL,Israel,EUR,,0,,0
+2020-01-08,HT,Haiti,AMR,,0,,0
+2020-01-08,GW,Guinea-Bissau,AFR,,0,,0
+2020-01-08,VA,Holy See,EUR,,0,,0
+2020-01-08,JE,Jersey,EUR,,0,,0
+2020-01-08,JM,Jamaica,AMR,,0,,0
+2020-01-08,HN,Honduras,AMR,,0,,0
+2020-01-08,HU,Hungary,EUR,,0,,0
+2020-01-08,KW,Kuwait,EMR,,0,,0
+2020-01-08,XH,International conveyance (Vanuatu),OTHER,,0,,0
+2020-01-08,XI,International conveyance (Kiribati),OTHER,,0,,0
+2020-01-08,IS,Iceland,EUR,,0,,0
+2020-01-08,JP,Japan,WPR,0,0,0,0
+2020-01-08,KI,Kiribati,WPR,0,0,0,0
+2020-01-08,IN,India,SEAR,0,0,0,0
+2020-01-08,ID,Indonesia,WPR,0,0,0,0
+2020-01-08,MG,Madagascar,AFR,,0,,0
+2020-01-08,XK,Kosovo (in accordance with UN Security Council Resolution 1244 (1999)),EUR,,0,,0
+2020-01-08,IR,Iran (Islamic Republic of),EMR,,0,,0
+2020-01-08,IT,Italy,EUR,,0,,0
+2020-01-08,MQ,Martinique,AMR,,0,,0
+2020-01-08,LA,Lao People's Democratic Republic,WPR,0,0,0,0
+2020-01-08,IE,Ireland,EUR,,0,,0
+2020-01-08,KE,Kenya,AFR,,0,,0
+2020-01-08,MC,Monaco,EUR,1,1,,0
+2020-01-08,LY,Libya,EMR,,0,,0
+2020-01-08,IQ,Iraq,EMR,,0,,0
+2020-01-08,LI,Liechtenstein,EUR,,0,,0
+2020-01-08,FM,Micronesia (Federated States of),WPR,0,0,0,0
+2020-01-08,LR,Liberia,AFR,,0,,0
+2020-01-08,GP,Guadeloupe,AMR,,0,,0
+2020-01-08,MV,Maldives,SEAR,0,0,0,0
+2020-01-08,MA,Morocco,EMR,,0,,0
+2020-01-08,MH,Marshall Islands,WPR,0,0,0,0
+2020-01-08,IM,Isle of Man,EUR,,0,,0
+2020-01-08,ML,Mali,AFR,,0,,0
+2020-01-08,NZ,New Zealand,WPR,0,0,0,0
+2020-01-08,MU,Mauritius,AFR,,0,,0
+2020-01-08,JO,Jordan,EMR,,0,,0
+2020-01-08,MT,Malta,EUR,,0,,0
+2020-01-08,PG,Papua New Guinea,WPR,0,0,0,0
+2020-01-08,MN,Mongolia,WPR,0,0,0,0
+2020-01-08,KZ,Kazakhstan,EUR,,0,,0
+2020-01-08,MR,Mauritania,AFR,,0,,0
+2020-01-08,NG,Nigeria,AFR,,0,,0
+2020-01-08,YT,Mayotte,AFR,,0,,0
+2020-01-08,KG,Kyrgyzstan,EUR,,0,,0
+2020-01-08,NC,New Caledonia,WPR,0,0,0,0
+2020-01-08,PE,Peru,AMR,,0,,0
+2020-01-08,MS,Montserrat,AMR,,0,,0
+2020-01-08,LV,Latvia,EUR,,0,,0
+2020-01-08,MX,Mexico,AMR,,0,,0
+2020-01-08,PT,Portugal,EUR,,0,,0
+2020-01-08,NA,Namibia,AFR,,0,,0
+2020-01-08,LS,Lesotho,AFR,,0,,0
+2020-01-08,MM,Myanmar,SEAR,0,0,0,0
+2020-01-08,PL,Poland,EUR,,0,,0
+2020-01-08,NP,Nepal,SEAR,0,0,0,0
+2020-01-08,LB,Lebanon,EMR,,0,,0
+2020-01-08,ME,Montenegro,EUR,,0,,0
+2020-01-08,KR,Republic of Korea,WPR,0,0,0,0
+2020-01-08,NI,Nicaragua,AMR,,0,,0
+2020-01-08,MW,Malawi,AFR,,0,,0
+2020-01-08,MK,North Macedonia,EUR,,0,,0
+2020-01-08,RE,R�union,AFR,,0,,0
+2020-01-08,NO,Norway,EUR,,0,,0
+2020-01-08,LU,Luxembourg,EUR,,0,,0
+2020-01-08,MP,Northern Mariana Islands,WPR,0,0,0,0
+2020-01-08,RU,Russian Federation,EUR,,0,,0
+2020-01-08,PS,"occupied Palestinian territory, including east Jerusalem",EMR,,0,,0
+2020-01-08,LT,Lithuania,EUR,,0,,0
+2020-01-08,PA,Panama,AMR,,0,,0
+2020-01-08,KN,Saint Kitts and Nevis,AMR,,0,,0
+2020-01-08,PK,Pakistan,EMR,,0,,0
+2020-01-08,MY,Malaysia,WPR,0,0,0,0
+2020-01-08,LC,Saint Lucia,AMR,,0,,0
+2020-01-08,SC,Seychelles,AFR,,0,,0
+2020-01-08,PW,Palau,WPR,0,0,0,0
+2020-01-08,NR,Nauru,WPR,0,0,0,0
+2020-01-08,PH,Philippines,WPR,0,0,0,0
+2020-01-08,SX,Sint Maarten (Dutch part),AMR,,0,,0
+2020-01-08,BL,Saint Barthelemy,AMR,,0,,0
+2020-01-08,MZ,Mozambique,AFR,,0,,0
+2020-01-08,WS,Samoa,WPR,0,0,0,0
+2020-01-08,SS,South Sudan,AFR,,0,,0
+2020-01-08,SH,Saint Helena,AFR,,0,,0
+2020-01-08,NE,Niger,AFR,,0,,0
+2020-01-08,ST,Sao Tome and Principe,AFR,,0,,0
+2020-01-08,TV,Tuvalu,WPR,0,0,0,0
+2020-01-08,SM,San Marino,EUR,,0,,0
+2020-01-08,NL,Netherlands (Kingdom of the),EUR,,0,,0
+2020-01-08,SO,Somalia,EMR,,0,,0
+2020-01-08,US,United States of America,AMR,,0,,0
+2020-01-08,SL,Sierra Leone,AFR,,0,,0
+2020-01-08,NU,Niue,WPR,0,0,0,0
+2020-01-08,SD,Sudan,EMR,,0,,0
+2020-01-08,TL,Timor-Leste,SEAR,0,0,0,0
+2020-01-08,SK,Slovakia,EUR,,0,,0
+2020-01-08,OM,Oman,EMR,,0,,0
+2020-01-08,TO,Tonga,WPR,0,0,0,0
+2020-01-08,PN,Pitcairn,WPR,0,0,0,0
+2020-01-08,ZA,South Africa,AFR,,0,,0
+2020-01-08,PR,Puerto Rico,AMR,,0,,0
+2020-01-08,TT,Trinidad and Tobago,AMR,,0,,0
+2020-01-08,MD,Republic of Moldova,EUR,,0,,0
+2020-01-08,SR,Suriname,AMR,,0,,0
+2020-01-08,QA,Qatar,EMR,,0,,0
+2020-01-08,UA,Ukraine,EUR,,0,,0
+2020-01-08,RO,Romania,EUR,,0,,0
+2020-01-08,SE,Sweden,EUR,,0,,0
+2020-01-08,RW,Rwanda,AFR,,0,,0
+2020-01-08,TN,Tunisia,EMR,,0,,0
+2020-01-08,MF,Saint Martin (French part),AMR,,0,,0
+2020-01-08,CH,Switzerland,EUR,,0,,0
+2020-01-08,PM,Saint Pierre and Miquelon,AMR,,0,,0
+2020-01-08,TM,Turkmenistan,EUR,,0,,0
+2020-01-08,VC,Saint Vincent and the Grenadines,AMR,,0,,0
+2020-01-08,GB,United Kingdom of Great Britain and Northern Ireland,EUR,,0,,0
+2020-01-08,SA,Saudi Arabia,EMR,,0,,0
+2020-01-08,UY,Uruguay,AMR,,0,,0
+2020-01-08,SN,Senegal,AFR,,0,,0
+2020-01-08,SI,Slovenia,EUR,,0,,0
+2020-01-08,RS,Serbia,EUR,,0,,0
+2020-01-08,VN,Viet Nam,WPR,0,0,0,0
+2020-01-08,SB,Solomon Islands,WPR,0,0,0,0
+2020-01-08,TG,Togo,AFR,,0,,0
+2020-01-08,SG,Singapore,WPR,0,0,0,0
+2020-01-08,ZW,Zimbabwe,AFR,,0,,0
+2020-01-08,PY,Paraguay,AMR,,0,,0
+2020-01-08,TR,Türkiye,EUR,,0,,0
+2020-01-08,SY,Syrian Arab Republic,EMR,,0,,0
+2020-01-08,YE,Yemen,EMR,,0,,0
+2020-01-08,LK,Sri Lanka,SEAR,0,0,0,0
+2020-01-08,TC,Turks and Caicos Islands,AMR,,0,,0
+2020-01-08,TH,Thailand,SEAR,0,0,0,0
+2020-01-08,UG,Uganda,AFR,,0,,0
+2020-01-08,TJ,Tajikistan,EUR,,0,,0
+2020-01-08,UZ,Uzbekistan,EUR,,0,,0
+2020-01-08,TK,Tokelau,WPR,0,0,0,0
+2020-01-08,WF,Wallis and Futuna,WPR,0,0,0,0
+2020-01-08,AE,United Arab Emirates,EMR,,0,,0
+2020-01-08,VU,Vanuatu,WPR,0,0,0,0
+2020-01-08,TZ,United Republic of Tanzania,AFR,,0,,0
+2020-01-08,ZM,Zambia,AFR,,0,,0
+2020-01-08,VI,United States Virgin Islands,AMR,,0,,0
+2020-01-08,ES,Spain,EUR,,0,,0
+2020-01-08,VE,Venezuela (Bolivarian Republic of),AMR,,0,,0
+2020-01-09,ZW,Zimbabwe,AFR,,0,,0
+2020-01-09,US,United States of America,AMR,,0,,0
+2020-01-09,ZM,Zambia,AFR,,0,,0
+2020-01-09,VE,Venezuela (Bolivarian Republic of),AMR,,0,,0
+2020-01-09,VN,Viet Nam,WPR,0,0,0,0
+2020-01-09,TV,Tuvalu,WPR,0,0,0,0
+2020-01-09,WF,Wallis and Futuna,WPR,0,0,0,0
+2020-01-09,VI,United States Virgin Islands,AMR,,0,,0
+2020-01-09,YE,Yemen,EMR,,0,,0
+2020-01-09,TL,Timor-Leste,SEAR,0,0,0,0
+2020-01-09,UZ,Uzbekistan,EUR,,0,,0
+2020-01-09,TZ,United Republic of Tanzania,AFR,,0,,0
+2020-01-09,UA,Ukraine,EUR,,0,,0
+2020-01-09,SS,South Sudan,AFR,,0,,0
+2020-01-09,VU,Vanuatu,WPR,0,0,0,0
+2020-01-09,AE,United Arab Emirates,EMR,,0,,0
+2020-01-09,UY,Uruguay,AMR,,0,,0
+2020-01-09,SC,Seychelles,AFR,,0,,0
+2020-01-09,UG,Uganda,AFR,,0,,0
+2020-01-09,TK,Tokelau,WPR,0,0,0,0
+2020-01-09,TM,Turkmenistan,EUR,,0,,0
+2020-01-09,SX,Sint Maarten (Dutch part),AMR,,0,,0
+2020-01-09,TC,Turks and Caicos Islands,AMR,,0,,0
+2020-01-09,TH,Thailand,SEAR,0,0,0,0
+2020-01-09,TN,Tunisia,EMR,,0,,0
+2020-01-09,KN,Saint Kitts and Nevis,AMR,,0,,0
+2020-01-09,TR,Türkiye,EUR,,0,,0
+2020-01-09,TJ,Tajikistan,EUR,,0,,0
+2020-01-09,TT,Trinidad and Tobago,AMR,,0,,0
+2020-01-09,RU,Russian Federation,EUR,,0,,0
+2020-01-09,TG,Togo,AFR,,0,,0
+2020-01-09,SY,Syrian Arab Republic,EMR,,0,,0
+2020-01-09,TO,Tonga,WPR,0,0,0,0
+2020-01-09,RE,R�union,AFR,,0,,0
+2020-01-09,GB,United Kingdom of Great Britain and Northern Ireland,EUR,,0,,0
+2020-01-09,LK,Sri Lanka,SEAR,0,0,0,0
+2020-01-09,SD,Sudan,EMR,,0,,0
+2020-01-09,KR,Republic of Korea,WPR,0,0,0,0
+2020-01-09,CH,Switzerland,EUR,,0,,0
+2020-01-09,SB,Solomon Islands,WPR,0,0,0,0
+2020-01-09,SO,Somalia,EMR,,0,,0
+2020-01-09,PT,Portugal,EUR,,0,,0
+2020-01-09,SR,Suriname,AMR,,0,,0
+2020-01-09,ES,Spain,EUR,,0,,0
+2020-01-09,ST,Sao Tome and Principe,AFR,,0,,0
+2020-01-09,PL,Poland,EUR,,0,,0
+2020-01-09,SE,Sweden,EUR,,0,,0
+2020-01-09,SG,Singapore,WPR,0,0,0,0
+2020-01-09,LC,Saint Lucia,AMR,,0,,0
+2020-01-09,PE,Peru,AMR,,0,,0
+2020-01-09,ZA,South Africa,AFR,,0,,0
+2020-01-09,RS,Serbia,EUR,,0,,0
+2020-01-09,WS,Samoa,WPR,0,0,0,0
+2020-01-09,PG,Papua New Guinea,WPR,0,0,0,0
+2020-01-09,SI,Slovenia,EUR,,0,,0
+2020-01-09,SN,Senegal,AFR,,0,,0
+2020-01-09,PH,Philippines,WPR,0,0,0,0
+2020-01-09,NZ,New Zealand,WPR,0,0,0,0
+2020-01-09,SK,Slovakia,EUR,,0,,0
+2020-01-09,SA,Saudi Arabia,EMR,,0,,0
+2020-01-09,PA,Panama,AMR,,0,,0
+2020-01-09,NG,Nigeria,AFR,,0,,0
+2020-01-09,SL,Sierra Leone,AFR,,0,,0
+2020-01-09,VC,Saint Vincent and the Grenadines,AMR,,0,,0
+2020-01-09,MP,Northern Mariana Islands,WPR,0,0,0,0
+2020-01-09,MA,Morocco,EMR,,0,,0
+2020-01-09,SM,San Marino,EUR,,0,,0
+2020-01-09,PM,Saint Pierre and Miquelon,AMR,,0,,0
+2020-01-09,MK,North Macedonia,EUR,,0,,0
+2020-01-09,MC,Monaco,EUR,,1,,0
+2020-01-09,SH,Saint Helena,AFR,,0,,0
+2020-01-09,MF,Saint Martin (French part),AMR,,0,,0
+2020-01-09,MM,Myanmar,SEAR,0,0,0,0
+2020-01-09,FM,Micronesia (Federated States of),WPR,0,0,0,0
+2020-01-09,PW,Palau,WPR,0,0,0,0
+2020-01-09,RW,Rwanda,AFR,,0,,0
+2020-01-09,NC,New Caledonia,WPR,0,0,0,0
+2020-01-09,MQ,Martinique,AMR,,0,,0
+2020-01-09,BL,Saint Barthelemy,AMR,,0,,0
+2020-01-09,RO,Romania,EUR,,0,,0
+2020-01-09,ME,Montenegro,EUR,,0,,0
+2020-01-09,MG,Madagascar,AFR,,0,,0
+2020-01-09,PK,Pakistan,EMR,,0,,0
+2020-01-09,QA,Qatar,EMR,,0,,0
+2020-01-09,MR,Mauritania,AFR,,0,,0
+2020-01-09,KW,Kuwait,EMR,,0,,0
+2020-01-09,PS,"occupied Palestinian territory, including east Jerusalem",EMR,,0,,0
+2020-01-09,MD,Republic of Moldova,EUR,,0,,0
+2020-01-09,MT,Malta,EUR,,0,,0
+2020-01-09,JE,Jersey,EUR,,0,,0
+2020-01-09,NO,Norway,EUR,,0,,0
+2020-01-09,PR,Puerto Rico,AMR,,0,,0
+2020-01-09,MX,Mexico,AMR,,0,,0
+2020-01-09,JP,Japan,WPR,0,0,0,0
+2020-01-09,MH,Marshall Islands,WPR,0,0,0,0
+2020-01-09,PN,Pitcairn,WPR,0,0,0,0
+2020-01-09,ML,Mali,AFR,,0,,0
+2020-01-09,IL,Israel,EUR,,0,,0
+2020-01-09,NI,Nicaragua,AMR,,0,,0
+2020-01-09,PY,Paraguay,AMR,,0,,0
+2020-01-09,MV,Maldives,SEAR,0,0,0,0
+2020-01-09,GU,Guam,WPR,0,0,0,0
+2020-01-09,NP,Nepal,SEAR,0,0,0,0
+2020-01-09,NE,Niger,AFR,,0,,0
+2020-01-09,LI,Liechtenstein,EUR,,0,,0
+2020-01-09,GD,Grenada,AMR,,0,,0
+2020-01-09,NA,Namibia,AFR,,0,,0
+2020-01-09,OM,Oman,EMR,,0,,0
+2020-01-09,KE,Kenya,AFR,,0,,0
+2020-01-09,GR,Greece,EUR,,0,,0
+2020-01-09,MS,Montserrat,AMR,,0,,0
+2020-01-09,NU,Niue,WPR,0,0,0,0
+2020-01-09,IT,Italy,EUR,,0,,0
+2020-01-09,PF,French Polynesia,WPR,0,0,0,0
+2020-01-09,MN,Mongolia,WPR,0,0,0,0
+2020-01-09,NL,Netherlands (Kingdom of the),EUR,,0,,0
+2020-01-09,ID,Indonesia,WPR,0,0,0,0
+2020-01-09,FR,France,EUR,,0,,0
+2020-01-09,YT,Mayotte,AFR,,0,,0
+2020-01-09,NR,Nauru,WPR,0,0,0,0
+2020-01-09,IS,Iceland,EUR,,0,,0
+2020-01-09,GF,French Guiana,AMR,,0,,0
+2020-01-09,MU,Mauritius,AFR,,0,,0
+2020-01-09,MZ,Mozambique,AFR,,0,,0
+2020-01-09,HU,Hungary,EUR,,0,,0
+2020-01-09,SZ,Eswatini,AFR,,0,,0
+2020-01-09,LY,Libya,EMR,,0,,0
+2020-01-09,MY,Malaysia,WPR,0,0,0,0
+2020-01-09,VA,Holy See,EUR,,0,,0
+2020-01-09,DK,Denmark,EUR,,0,,0
+2020-01-09,LR,Liberia,AFR,,0,,0
+2020-01-09,MW,Malawi,AFR,,0,,0
+2020-01-09,GY,Guyana,AMR,,0,,0
+2020-01-09,DJ,Djibouti,EMR,,0,,0
+2020-01-09,LA,Lao People's Democratic Republic,WPR,0,0,0,0
+2020-01-09,LU,Luxembourg,EUR,,0,,0
+2020-01-09,GG,Guernsey,EUR,,0,,0
+2020-01-09,CD,Democratic Republic of the Congo,AFR,,0,,0
+2020-01-09,XK,Kosovo (in accordance with UN Security Council Resolution 1244 (1999)),EUR,,0,,0
+2020-01-09,LT,Lithuania,EUR,,0,,0
+2020-01-09,GI,Gibraltar,EUR,,0,,0
+2020-01-09,KP,Democratic People's Republic of Korea,SEAR,0,0,0,0
+2020-01-09,KI,Kiribati,WPR,0,0,0,0
+2020-01-09,LS,Lesotho,AFR,,0,,0
+2020-01-09,GH,Ghana,AFR,,0,,0
+2020-01-09,KH,Cambodia,WPR,0,0,0,0
+2020-01-09,XH,International conveyance (Vanuatu),OTHER,,0,,0
+2020-01-09,LB,Lebanon,EMR,,0,,0
+2020-01-09,GM,Gambia,AFR,,0,,0
+2020-01-09,TD,Chad,AFR,,0,,0
+2020-01-09,JM,Jamaica,AMR,,0,,0
+2020-01-09,LV,Latvia,EUR,,0,,0
+2020-01-09,FI,Finland,EUR,,0,,0
+2020-01-09,BI,Burundi,AFR,,0,,0
+2020-01-09,GN,Guinea,AFR,,0,,0
+2020-01-09,JO,Jordan,EMR,,0,,0
+2020-01-09,ER,Eritrea,AFR,,0,,0
+2020-01-09,BF,Burkina Faso,AFR,,0,,0
+2020-01-09,HT,Haiti,AMR,,0,,0
+2020-01-09,KG,Kyrgyzstan,EUR,,0,,0
+2020-01-09,SV,El Salvador,AMR,,0,,0
+2020-01-09,BG,Bulgaria,EUR,,0,,0
+2020-01-09,GT,Guatemala,AMR,,0,,0
+2020-01-09,KZ,Kazakhstan,EUR,,0,,0
+2020-01-09,CZ,Czechia,EUR,,0,,0
+2020-01-09,BN,Brunei Darussalam,WPR,0,0,0,0
+2020-01-09,GE,Georgia,EUR,,0,,0
+2020-01-09,IM,Isle of Man,EUR,,0,,0
+2020-01-09,CY,Cyprus,EUR,,0,,0
+2020-01-09,BQ,"Bonaire, Sint Eustatius and Saba",AMR,,0,,0
+2020-01-09,FJ,Fiji,WPR,0,0,0,0
+2020-01-09,IE,Ireland,EUR,,0,,0
+2020-01-09,CG,Congo,AFR,,0,,0
+2020-01-09,BM,Bermuda,AMR,,0,,0
+2020-01-09,XF,International conveyance (American Samoa),OTHER,,0,,0
+2020-01-09,IQ,Iraq,EMR,,0,,0
+2020-01-09,CF,Central African Republic,AFR,,0,,0
+2020-01-09,BE,Belgium,EUR,,0,,0
+2020-01-09,EE,Estonia,EUR,,0,,0
+2020-01-09,IR,Iran (Islamic Republic of),EMR,,0,,0
+2020-01-09,CV,Cabo Verde,AFR,,0,,0
+2020-01-09,AT,Austria,EUR,,0,,0
+2020-01-09,FO,Faroe Islands,EUR,,0,,0
+2020-01-09,IN,India,SEAR,0,0,0,0
+2020-01-09,BW,Botswana,AFR,,0,,0
+2020-01-09,AM,Armenia,EUR,,0,,0
+2020-01-09,GQ,Equatorial Guinea,AFR,,0,,0
+2020-01-09,XI,International conveyance (Kiribati),OTHER,,0,,0
+2020-01-09,BO,Bolivia (Plurinational State of),AMR,,0,,0
+2020-01-09,DZ,Algeria,AFR,,0,,0
+2020-01-09,EG,Egypt,EMR,,0,,0
+2020-01-09,HN,Honduras,AMR,,0,,0
+2020-01-09,BJ,Benin,AFR,,0,,0
+2020-01-09,GW,Guinea-Bissau,AFR,,0,,0
+2020-01-09,EC,Ecuador,AMR,,0,,0
+2020-01-09,GP,Guadeloupe,AMR,,0,,0
+2020-01-09,BZ,Belize,AMR,,0,,0
+2020-01-09,GL,Greenland,EUR,,0,,0
+2020-01-09,XJ,International conveyance (Diamond Princess),OTHER,,0,,0
+2020-01-09,DE,Germany,EUR,,1,,3
+2020-01-09,BY,Belarus,EUR,,0,,0
+2020-01-09,GA,Gabon,AFR,,0,,0
+2020-01-09,CU,Cuba,AMR,,0,,0
+2020-01-09,FK,Falkland Islands (Malvinas),AMR,,0,,0
+2020-01-09,AU,Australia,WPR,0,0,0,0
+2020-01-09,ET,Ethiopia,AFR,,0,,0
+2020-01-09,CI,Côte d’Ivoire,AFR,,0,,0
+2020-01-09,DO,Dominican Republic,AMR,,0,,0
+2020-01-09,AR,Argentina,AMR,,0,,0
+2020-01-09,DM,Dominica,AMR,,0,,0
+2020-01-09,CL,Chile,AMR,,0,,0
+2020-01-09,HR,Croatia,EUR,,0,,0
+2020-01-09,AO,Angola,AFR,,0,,0
+2020-01-09,CW,Cura�ao,AMR,,0,,0
+2020-01-09,CN,China,WPR,0,4,0,0
+2020-01-09,CR,Costa Rica,AMR,,0,,0
+2020-01-09,AD,Andorra,EUR,,0,,0
+2020-01-09,CK,Cook Islands,WPR,0,0,0,0
+2020-01-09,XG,International conveyance (Solomon Islands),OTHER,,0,,0
+2020-01-09,KM,Comoros,AFR,,0,,0
+2020-01-09,AF,Afghanistan,EMR,,0,,0
+2020-01-09,CO,Colombia,AMR,,0,,0
+2020-01-09,CM,Cameroon,AFR,,0,,0
+2020-01-09,KY,Cayman Islands,AMR,,0,,0
+2020-01-09,AS,American Samoa,WPR,0,0,0,0
+2020-01-09,XL,International commercial vessel,OTHER,,0,,0
+2020-01-09,VG,British Virgin Islands,AMR,,0,,0
+2020-01-09,CA,Canada,AMR,,0,,0
+2020-01-09,BA,Bosnia and Herzegovina,EUR,,0,,0
+2020-01-09,BR,Brazil,AMR,,0,,0
+2020-01-09,BT,Bhutan,SEAR,0,0,0,0
+2020-01-09,BB,Barbados,AMR,,0,,0
+2020-01-09,AW,Aruba,AMR,,0,,0
+2020-01-09,BD,Bangladesh,SEAR,0,0,0,0
+2020-01-09,AL,Albania,EUR,,0,,0
+2020-01-09,BH,Bahrain,EMR,,0,,0
+2020-01-09,AG,Antigua and Barbuda,AMR,,0,,0
+2020-01-09,BS,Bahamas,AMR,,0,,0
+2020-01-09,AZ,Azerbaijan,EUR,,0,,0
+2020-01-09,AI,Anguilla,AMR,,0,,0
+2020-01-10,AS,American Samoa,WPR,0,0,0,0
+2020-01-10,DZ,Algeria,AFR,,0,,0
+2020-01-10,AL,Albania,EUR,,0,,0
+2020-01-10,AI,Anguilla,AMR,,0,,0
+2020-01-10,AF,Afghanistan,EMR,,0,,0
+2020-01-10,AM,Armenia,EUR,,0,,0
+2020-01-10,AG,Antigua and Barbuda,AMR,,0,,0
+2020-01-10,AZ,Azerbaijan,EUR,,0,,0
+2020-01-10,AD,Andorra,EUR,,0,,0
+2020-01-10,AT,Austria,EUR,,0,,0
+2020-01-10,AW,Aruba,AMR,,0,,0
+2020-01-10,BS,Bahamas,AMR,,0,,0
+2020-01-10,AO,Angola,AFR,,0,,0
+2020-01-10,BE,Belgium,EUR,,0,,0
+2020-01-10,BT,Bhutan,SEAR,0,0,0,0
+2020-01-10,BD,Bangladesh,SEAR,0,0,0,0
+2020-01-10,AR,Argentina,AMR,,0,,0
+2020-01-10,BM,Bermuda,AMR,,0,,0
+2020-01-10,VG,British Virgin Islands,AMR,,0,,0
+2020-01-10,BH,Bahrain,EMR,,0,,0
+2020-01-10,AU,Australia,WPR,0,0,0,0
+2020-01-10,BQ,"Bonaire, Sint Eustatius and Saba",AMR,,0,,0
+2020-01-10,BA,Bosnia and Herzegovina,EUR,,0,,0
+2020-01-10,BB,Barbados,AMR,,0,,0
+2020-01-10,BY,Belarus,EUR,,0,,0
+2020-01-10,BN,Brunei Darussalam,WPR,0,0,0,0
+2020-01-10,CM,Cameroon,AFR,,0,,0
+2020-01-10,BR,Brazil,AMR,,0,,0
+2020-01-10,BZ,Belize,AMR,,0,,0
+2020-01-10,BG,Bulgaria,EUR,,0,,0
+2020-01-10,XG,International conveyance (Solomon Islands),OTHER,,0,,0
+2020-01-10,KY,Cayman Islands,AMR,,0,,0
+2020-01-10,BJ,Benin,AFR,,0,,0
+2020-01-10,BI,Burundi,AFR,,0,,0
+2020-01-10,CL,Chile,AMR,,0,,0
+2020-01-10,CA,Canada,AMR,,0,,0
+2020-01-10,BO,Bolivia (Plurinational State of),AMR,,0,,0
+2020-01-10,BF,Burkina Faso,AFR,,0,,0
+2020-01-10,CI,Côte d’Ivoire,AFR,,0,,0
+2020-01-10,XL,International commercial vessel,OTHER,,0,,0
+2020-01-10,BW,Botswana,AFR,,0,,0
+2020-01-10,KP,Democratic People's Republic of Korea,SEAR,0,0,0,0
+2020-01-10,CN,China,WPR,0,4,0,0
+2020-01-10,CO,Colombia,AMR,,0,,0
+2020-01-10,CV,Cabo Verde,AFR,,0,,0
+2020-01-10,TD,Chad,AFR,,0,,0
+2020-01-10,CU,Cuba,AMR,,0,,0
+2020-01-10,KM,Comoros,AFR,,0,,0
+2020-01-10,CF,Central African Republic,AFR,,0,,0
+2020-01-10,KH,Cambodia,WPR,0,0,0,0
+2020-01-10,XJ,International conveyance (Diamond Princess),OTHER,,0,,0
+2020-01-10,CK,Cook Islands,WPR,0,0,0,0
+2020-01-10,CG,Congo,AFR,,0,,0
+2020-01-10,CD,Democratic Republic of the Congo,AFR,,0,,0
+2020-01-10,EC,Ecuador,AMR,,0,,0
+2020-01-10,CR,Costa Rica,AMR,,0,,0
+2020-01-10,CY,Cyprus,EUR,,0,,0
+2020-01-10,DK,Denmark,EUR,,0,,0
+2020-01-10,EG,Egypt,EMR,,0,,0
+2020-01-10,CW,Cura�ao,AMR,,0,,0
+2020-01-10,CZ,Czechia,EUR,,0,,0
+2020-01-10,DJ,Djibouti,EMR,,0,,0
+2020-01-10,GQ,Equatorial Guinea,AFR,,0,,0
+2020-01-10,HR,Croatia,EUR,,0,,0
+2020-01-10,SV,El Salvador,AMR,,0,,0
+2020-01-10,SZ,Eswatini,AFR,,0,,0
+2020-01-10,EE,Estonia,EUR,,0,,0
+2020-01-10,DM,Dominica,AMR,,0,,0
+2020-01-10,ER,Eritrea,AFR,,0,,0
+2020-01-10,FR,France,EUR,,0,,0
+2020-01-10,FO,Faroe Islands,EUR,,0,,0
+2020-01-10,DO,Dominican Republic,AMR,,0,,0
+2020-01-10,FI,Finland,EUR,,0,,0
+2020-01-10,GF,French Guiana,AMR,,0,,0
+2020-01-10,GT,Guatemala,AMR,,0,,0
+2020-01-10,ET,Ethiopia,AFR,,0,,0
+2020-01-10,GG,Guernsey,EUR,,0,,0
+2020-01-10,PF,French Polynesia,WPR,0,0,0,0
+2020-01-10,XF,International conveyance (American Samoa),OTHER,,0,,0
+2020-01-10,FK,Falkland Islands (Malvinas),AMR,,0,,0
+2020-01-10,GH,Ghana,AFR,,0,,0
+2020-01-10,GD,Grenada,AMR,,0,,0
+2020-01-10,FJ,Fiji,WPR,0,0,0,0
+2020-01-10,DE,Germany,EUR,,1,,3
+2020-01-10,GI,Gibraltar,EUR,,0,,0
+2020-01-10,GU,Guam,WPR,0,0,0,0
+2020-01-10,GE,Georgia,EUR,,0,,0
+2020-01-10,GA,Gabon,AFR,,0,,0
+2020-01-10,GM,Gambia,AFR,,0,,0
+2020-01-10,GR,Greece,EUR,,0,,0
+2020-01-10,HT,Haiti,AMR,,0,,0
+2020-01-10,GL,Greenland,EUR,,0,,0
+2020-01-10,GY,Guyana,AMR,,0,,0
+2020-01-10,IL,Israel,EUR,,0,,0
+2020-01-10,JM,Jamaica,AMR,,0,,0
+2020-01-10,GP,Guadeloupe,AMR,,0,,0
+2020-01-10,VA,Holy See,EUR,,0,,0
+2020-01-10,JP,Japan,WPR,0,0,0,0
+2020-01-10,XH,International conveyance (Vanuatu),OTHER,,0,,0
+2020-01-10,GW,Guinea-Bissau,AFR,,0,,0
+2020-01-10,HU,Hungary,EUR,,0,,0
+2020-01-10,JE,Jersey,EUR,,0,,0
+2020-01-10,KI,Kiribati,WPR,0,0,0,0
+2020-01-10,HN,Honduras,AMR,,0,,0
+2020-01-10,IS,Iceland,EUR,,0,,0
+2020-01-10,KW,Kuwait,EMR,,0,,0
+2020-01-10,XK,Kosovo (in accordance with UN Security Council Resolution 1244 (1999)),EUR,,0,,0
+2020-01-10,XI,International conveyance (Kiribati),OTHER,,0,,0
+2020-01-10,ID,Indonesia,WPR,0,0,0,0
+2020-01-10,MG,Madagascar,AFR,,0,,0
+2020-01-10,LR,Liberia,AFR,,0,,0
+2020-01-10,IN,India,SEAR,0,0,0,0
+2020-01-10,IT,Italy,EUR,,0,,0
+2020-01-10,MQ,Martinique,AMR,,0,,0
+2020-01-10,LA,Lao People's Democratic Republic,WPR,0,0,0,0
+2020-01-10,IR,Iran (Islamic Republic of),EMR,,0,,0
+2020-01-10,LI,Liechtenstein,EUR,,0,,0
+2020-01-10,FM,Micronesia (Federated States of),WPR,0,0,0,0
+2020-01-10,LY,Libya,EMR,,0,,0
+2020-01-10,IQ,Iraq,EMR,,0,,0
+2020-01-10,KE,Kenya,AFR,,0,,0
+2020-01-10,MC,Monaco,EUR,,1,,0
+2020-01-10,MH,Marshall Islands,WPR,0,0,0,0
+2020-01-10,IE,Ireland,EUR,,0,,0
+2020-01-10,MV,Maldives,SEAR,0,0,0,0
+2020-01-10,MA,Morocco,EMR,,0,,0
+2020-01-10,MU,Mauritius,AFR,,0,,0
+2020-01-10,IM,Isle of Man,EUR,,0,,0
+2020-01-10,ML,Mali,AFR,,0,,0
+2020-01-10,NG,Nigeria,AFR,,0,,0
+2020-01-10,YT,Mayotte,AFR,,0,,0
+2020-01-10,KZ,Kazakhstan,EUR,,0,,0
+2020-01-10,MT,Malta,EUR,,0,,0
+2020-01-10,NZ,New Zealand,WPR,0,0,0,0
+2020-01-10,MN,Mongolia,WPR,0,0,0,0
+2020-01-10,JO,Jordan,EMR,,0,,0
+2020-01-10,MX,Mexico,AMR,,0,,0
+2020-01-10,PG,Papua New Guinea,WPR,0,0,0,0
+2020-01-10,MS,Montserrat,AMR,,0,,0
+2020-01-10,KG,Kyrgyzstan,EUR,,0,,0
+2020-01-10,MR,Mauritania,AFR,,0,,0
+2020-01-10,PE,Peru,AMR,,0,,0
+2020-01-10,NA,Namibia,AFR,,0,,0
+2020-01-10,LV,Latvia,EUR,,0,,0
+2020-01-10,MM,Myanmar,SEAR,0,0,0,0
+2020-01-10,PT,Portugal,EUR,,0,,0
+2020-01-10,NP,Nepal,SEAR,0,0,0,0
+2020-01-10,LB,Lebanon,EMR,,0,,0
+2020-01-10,ME,Montenegro,EUR,,0,,0
+2020-01-10,PL,Poland,EUR,,0,,0
+2020-01-10,NI,Nicaragua,AMR,,0,,0
+2020-01-10,LS,Lesotho,AFR,,0,,0
+2020-01-10,NC,New Caledonia,WPR,0,0,0,0
+2020-01-10,KR,Republic of Korea,WPR,0,0,0,0
+2020-01-10,NO,Norway,EUR,,0,,0
+2020-01-10,LT,Lithuania,EUR,,0,,0
+2020-01-10,MK,North Macedonia,EUR,,0,,0
+2020-01-10,RU,Russian Federation,EUR,,0,,0
+2020-01-10,PS,"occupied Palestinian territory, including east Jerusalem",EMR,,0,,0
+2020-01-10,LU,Luxembourg,EUR,,0,,0
+2020-01-10,MP,Northern Mariana Islands,WPR,0,0,0,0
+2020-01-10,RE,R�union,AFR,,0,,0
+2020-01-10,PK,Pakistan,EMR,,0,,0
+2020-01-10,MW,Malawi,AFR,,0,,0
+2020-01-10,PA,Panama,AMR,,0,,0
+2020-01-10,SX,Sint Maarten (Dutch part),AMR,,0,,0
+2020-01-10,PW,Palau,WPR,0,0,0,0
+2020-01-10,MY,Malaysia,WPR,0,0,0,0
+2020-01-10,PH,Philippines,WPR,0,0,0,0
+2020-01-10,SC,Seychelles,AFR,,0,,0
+2020-01-10,BL,Saint Barthelemy,AMR,,0,,0
+2020-01-10,MZ,Mozambique,AFR,,0,,0
+2020-01-10,LC,Saint Lucia,AMR,,0,,0
+2020-01-10,SS,South Sudan,AFR,,0,,0
+2020-01-10,SH,Saint Helena,AFR,,0,,0
+2020-01-10,NR,Nauru,WPR,0,0,0,0
+2020-01-10,WS,Samoa,WPR,0,0,0,0
+2020-01-10,KN,Saint Kitts and Nevis,AMR,,0,,0
+2020-01-10,SM,San Marino,EUR,,0,,0
+2020-01-10,NL,Netherlands (Kingdom of the),EUR,,0,,0
+2020-01-10,ST,Sao Tome and Principe,AFR,,0,,0
+2020-01-10,TL,Timor-Leste,SEAR,0,0,0,0
+2020-01-10,SL,Sierra Leone,AFR,,0,,0
+2020-01-10,OM,Oman,EMR,,0,,0
+2020-01-10,SO,Somalia,EMR,,0,,0
+2020-01-10,TV,Tuvalu,WPR,0,0,0,0
+2020-01-10,SK,Slovakia,EUR,,0,,0
+2020-01-10,NE,Niger,AFR,,0,,0
+2020-01-10,SD,Sudan,EMR,,0,,0
+2020-01-10,US,United States of America,AMR,,0,,0
+2020-01-10,ZA,South Africa,AFR,,0,,0
+2020-01-10,NU,Niue,WPR,0,0,0,0
+2020-01-10,TO,Tonga,WPR,0,0,0,0
+2020-01-10,PY,Paraguay,AMR,,0,,0
+2020-01-10,SI,Slovenia,EUR,,0,,0
+2020-01-10,PN,Pitcairn,WPR,0,0,0,0
+2020-01-10,TT,Trinidad and Tobago,AMR,,0,,0
+2020-01-10,PR,Puerto Rico,AMR,,0,,0
+2020-01-10,SR,Suriname,AMR,,0,,0
+2020-01-10,QA,Qatar,EMR,,0,,0
+2020-01-10,TM,Turkmenistan,EUR,,0,,0
+2020-01-10,MD,Republic of Moldova,EUR,,0,,0
+2020-01-10,SE,Sweden,EUR,,0,,0
+2020-01-10,RO,Romania,EUR,,0,,0
+2020-01-10,TN,Tunisia,EMR,,0,,0
+2020-01-10,RW,Rwanda,AFR,,0,,0
+2020-01-10,GB,United Kingdom of Great Britain and Northern Ireland,EUR,,0,,0
+2020-01-10,MF,Saint Martin (French part),AMR,,0,,0
+2020-01-10,UA,Ukraine,EUR,,0,,0
+2020-01-10,VC,Saint Vincent and the Grenadines,AMR,,0,,0
+2020-01-10,CH,Switzerland,EUR,,0,,0
+2020-01-10,PM,Saint Pierre and Miquelon,AMR,,0,,0
+2020-01-10,VN,Viet Nam,WPR,0,0,0,0
+2020-01-10,RS,Serbia,EUR,,0,,0
+2020-01-10,TG,Togo,AFR,,0,,0
+2020-01-10,SG,Singapore,WPR,0,0,0,0
+2020-01-10,UY,Uruguay,AMR,,0,,0
+2020-01-10,SN,Senegal,AFR,,0,,0
+2020-01-10,TR,Türkiye,EUR,,0,,0
+2020-01-10,SA,Saudi Arabia,EMR,,0,,0
+2020-01-10,YE,Yemen,EMR,,0,,0
+2020-01-10,SB,Solomon Islands,WPR,0,0,0,0
+2020-01-10,TC,Turks and Caicos Islands,AMR,,0,,0
+2020-01-10,ES,Spain,EUR,,0,,0
+2020-01-10,ZW,Zimbabwe,AFR,,0,,0
+2020-01-10,LK,Sri Lanka,SEAR,0,0,0,0
+2020-01-10,UG,Uganda,AFR,,0,,0
+2020-01-10,SY,Syrian Arab Republic,EMR,,0,,0
+2020-01-10,UZ,Uzbekistan,EUR,,0,,0
+2020-01-10,TJ,Tajikistan,EUR,,0,,0
+2020-01-10,WF,Wallis and Futuna,WPR,0,0,0,0
+2020-01-10,TH,Thailand,SEAR,0,0,0,0
+2020-01-10,VU,Vanuatu,WPR,0,0,0,0
+2020-01-10,TK,Tokelau,WPR,0,0,0,0
+2020-01-10,GN,Guinea,AFR,,0,,0
+2020-01-10,AE,United Arab Emirates,EMR,,0,,0
+2020-01-10,ZM,Zambia,AFR,,0,,0
+2020-01-10,TZ,United Republic of Tanzania,AFR,,0,,0
+2020-01-10,VI,United States Virgin Islands,AMR,,0,,0
+2020-01-10,VE,Venezuela (Bolivarian Republic of),AMR,,0,,0
+2020-01-11,ZW,Zimbabwe,AFR,,0,,0
+2020-01-11,TV,Tuvalu,WPR,0,0,0,0
+2020-01-11,ZM,Zambia,AFR,,0,,0
+2020-01-11,VE,Venezuela (Bolivarian Republic of),AMR,,0,,0
+2020-01-11,YE,Yemen,EMR,,0,,0
+2020-01-11,TL,Timor-Leste,SEAR,0,0,0,0
+2020-01-11,WF,Wallis and Futuna,WPR,0,0,0,0
+2020-01-11,VI,United States Virgin Islands,AMR,,0,,0
+2020-01-11,VN,Viet Nam,WPR,0,0,0,0
+2020-01-11,US,United States of America,AMR,,0,,0
+2020-01-11,UZ,Uzbekistan,EUR,,0,,0
+2020-01-11,TZ,United Republic of Tanzania,AFR,,0,,0
+2020-01-11,UA,Ukraine,EUR,,0,,0
+2020-01-11,SS,South Sudan,AFR,,0,,0
+2020-01-11,VU,Vanuatu,WPR,0,0,0,0
+2020-01-11,AE,United Arab Emirates,EMR,,0,,0
+2020-01-11,UY,Uruguay,AMR,,0,,0
+2020-01-11,SC,Seychelles,AFR,,0,,0
+2020-01-11,UG,Uganda,AFR,,0,,0
+2020-01-11,TK,Tokelau,WPR,0,0,0,0
+2020-01-11,TM,Turkmenistan,EUR,,0,,0
+2020-01-11,SX,Sint Maarten (Dutch part),AMR,,0,,0
+2020-01-11,TC,Turks and Caicos Islands,AMR,,0,,0
+2020-01-11,TJ,Tajikistan,EUR,,0,,0
+2020-01-11,TN,Tunisia,EMR,,0,,0
+2020-01-11,RE,R�union,AFR,,0,,0
+2020-01-11,TR,Türkiye,EUR,,0,,0
+2020-01-11,TH,Thailand,SEAR,0,0,0,0
+2020-01-11,TT,Trinidad and Tobago,AMR,,0,,0
+2020-01-11,RU,Russian Federation,EUR,,0,,0
+2020-01-11,TG,Togo,AFR,,0,,0
+2020-01-11,SY,Syrian Arab Republic,EMR,,0,,0
+2020-01-11,SD,Sudan,EMR,,0,,0
+2020-01-11,KN,Saint Kitts and Nevis,AMR,,0,,0
+2020-01-11,GB,United Kingdom of Great Britain and Northern Ireland,EUR,,0,,0
+2020-01-11,LK,Sri Lanka,SEAR,0,0,0,0
+2020-01-11,TO,Tonga,WPR,0,0,0,0
+2020-01-11,KR,Republic of Korea,WPR,0,0,0,0
+2020-01-11,CH,Switzerland,EUR,,0,,0
+2020-01-11,ES,Spain,EUR,,0,,0
+2020-01-11,SO,Somalia,EMR,,0,,0
+2020-01-11,PT,Portugal,EUR,,0,,0
+2020-01-11,SE,Sweden,EUR,,0,,0
+2020-01-11,SB,Solomon Islands,WPR,0,0,0,0
+2020-01-11,ST,Sao Tome and Principe,AFR,,0,,0
+2020-01-11,PL,Poland,EUR,,0,,0
+2020-01-11,SR,Suriname,AMR,,0,,0
+2020-01-11,SG,Singapore,WPR,0,0,0,0
+2020-01-11,WS,Samoa,WPR,0,0,0,0
+2020-01-11,PE,Peru,AMR,,0,,0
+2020-01-11,ZA,South Africa,AFR,,0,,0
+2020-01-11,RS,Serbia,EUR,,0,,0
+2020-01-11,LC,Saint Lucia,AMR,,0,,0
+2020-01-11,PG,Papua New Guinea,WPR,0,0,0,0
+2020-01-11,SK,Slovakia,EUR,,0,,0
+2020-01-11,SN,Senegal,AFR,,0,,0
+2020-01-11,PH,Philippines,WPR,0,0,0,0
+2020-01-11,NZ,New Zealand,WPR,0,0,0,0
+2020-01-11,SI,Slovenia,EUR,,0,,0
+2020-01-11,PM,Saint Pierre and Miquelon,AMR,,0,,0
+2020-01-11,PA,Panama,AMR,,0,,0
+2020-01-11,NG,Nigeria,AFR,,0,,0
+2020-01-11,SL,Sierra Leone,AFR,,0,,0
+2020-01-11,VC,Saint Vincent and the Grenadines,AMR,,0,,0
+2020-01-11,MP,Northern Mariana Islands,WPR,0,0,0,0
+2020-01-11,MC,Monaco,EUR,,1,,0
+2020-01-11,SM,San Marino,EUR,,0,,0
+2020-01-11,SA,Saudi Arabia,EMR,,0,,0
+2020-01-11,MK,North Macedonia,EUR,,0,,0
+2020-01-11,MA,Morocco,EMR,,0,,0
+2020-01-11,SH,Saint Helena,AFR,,0,,0
+2020-01-11,MF,Saint Martin (French part),AMR,,0,,0
+2020-01-11,NC,New Caledonia,WPR,0,0,0,0
+2020-01-11,FM,Micronesia (Federated States of),WPR,0,0,0,0
+2020-01-11,BL,Saint Barthelemy,AMR,,0,,0
+2020-01-11,RW,Rwanda,AFR,,0,,0
+2020-01-11,MM,Myanmar,SEAR,0,0,0,0
+2020-01-11,MQ,Martinique,AMR,,0,,0
+2020-01-11,PW,Palau,WPR,0,0,0,0
+2020-01-11,RO,Romania,EUR,,0,,0
+2020-01-11,ME,Montenegro,EUR,,0,,0
+2020-01-11,MG,Madagascar,AFR,,0,,0
+2020-01-11,PK,Pakistan,EMR,,0,,0
+2020-01-11,MD,Republic of Moldova,EUR,,0,,0
+2020-01-11,MX,Mexico,AMR,,0,,0
+2020-01-11,JE,Jersey,EUR,,0,,0
+2020-01-11,PS,"occupied Palestinian territory, including east Jerusalem",EMR,,0,,0
+2020-01-11,QA,Qatar,EMR,,0,,0
+2020-01-11,MT,Malta,EUR,,0,,0
+2020-01-11,KW,Kuwait,EMR,,0,,0
+2020-01-11,NO,Norway,EUR,,0,,0
+2020-01-11,PR,Puerto Rico,AMR,,0,,0
+2020-01-11,MR,Mauritania,AFR,,0,,0
+2020-01-11,JP,Japan,WPR,0,0,0,0
+2020-01-11,MH,Marshall Islands,WPR,0,0,0,0
+2020-01-11,PN,Pitcairn,WPR,0,0,0,0
+2020-01-11,ML,Mali,AFR,,0,,0
+2020-01-11,IL,Israel,EUR,,0,,0
+2020-01-11,NP,Nepal,SEAR,0,0,0,0
+2020-01-11,PY,Paraguay,AMR,,0,,0
+2020-01-11,MV,Maldives,SEAR,0,0,0,0
+2020-01-11,GU,Guam,WPR,0,0,0,0
+2020-01-11,NI,Nicaragua,AMR,,0,,0
+2020-01-11,NE,Niger,AFR,,0,,0
+2020-01-11,LI,Liechtenstein,EUR,,0,,0
+2020-01-11,GD,Grenada,AMR,,0,,0
+2020-01-11,NA,Namibia,AFR,,0,,0
+2020-01-11,OM,Oman,EMR,,0,,0
+2020-01-11,KE,Kenya,AFR,,0,,0
+2020-01-11,GR,Greece,EUR,,0,,0
+2020-01-11,MN,Mongolia,WPR,0,0,0,0
+2020-01-11,NU,Niue,WPR,0,0,0,0
+2020-01-11,IT,Italy,EUR,,0,,0
+2020-01-11,PF,French Polynesia,WPR,0,0,0,0
+2020-01-11,MS,Montserrat,AMR,,0,,0
+2020-01-11,NL,Netherlands (Kingdom of the),EUR,,0,,0
+2020-01-11,ID,Indonesia,WPR,0,0,0,0
+2020-01-11,GF,French Guiana,AMR,,0,,0
+2020-01-11,YT,Mayotte,AFR,,0,,0
+2020-01-11,NR,Nauru,WPR,0,0,0,0
+2020-01-11,IS,Iceland,EUR,,0,,0
+2020-01-11,FR,France,EUR,,0,,0
+2020-01-11,MU,Mauritius,AFR,,0,,0
+2020-01-11,MY,Malaysia,WPR,0,0,0,0
+2020-01-11,HU,Hungary,EUR,,0,,0
+2020-01-11,SZ,Eswatini,AFR,,0,,0
+2020-01-11,LY,Libya,EMR,,0,,0
+2020-01-11,MZ,Mozambique,AFR,,0,,0
+2020-01-11,VA,Holy See,EUR,,0,,0
+2020-01-11,DJ,Djibouti,EMR,,0,,0
+2020-01-11,LR,Liberia,AFR,,0,,0
+2020-01-11,MW,Malawi,AFR,,0,,0
+2020-01-11,GY,Guyana,AMR,,0,,0
+2020-01-11,DK,Denmark,EUR,,0,,0
+2020-01-11,XK,Kosovo (in accordance with UN Security Council Resolution 1244 (1999)),EUR,,0,,0
+2020-01-11,LU,Luxembourg,EUR,,0,,0
+2020-01-11,GG,Guernsey,EUR,,0,,0
+2020-01-11,CD,Democratic Republic of the Congo,AFR,,0,,0
+2020-01-11,LA,Lao People's Democratic Republic,WPR,0,0,0,0
+2020-01-11,LT,Lithuania,EUR,,0,,0
+2020-01-11,GH,Ghana,AFR,,0,,0
+2020-01-11,KP,Democratic People's Republic of Korea,SEAR,0,0,0,0
+2020-01-11,KI,Kiribati,WPR,0,0,0,0
+2020-01-11,LS,Lesotho,AFR,,0,,0
+2020-01-11,GI,Gibraltar,EUR,,0,,0
+2020-01-11,BI,Burundi,AFR,,0,,0
+2020-01-11,XH,International conveyance (Vanuatu),OTHER,,0,,0
+2020-01-11,LV,Latvia,EUR,,0,,0
+2020-01-11,FI,Finland,EUR,,0,,0
+2020-01-11,TD,Chad,AFR,,0,,0
+2020-01-11,JM,Jamaica,AMR,,0,,0
+2020-01-11,LB,Lebanon,EMR,,0,,0
+2020-01-11,GM,Gambia,AFR,,0,,0
+2020-01-11,KH,Cambodia,WPR,0,0,0,0
+2020-01-11,HT,Haiti,AMR,,0,,0
+2020-01-11,JO,Jordan,EMR,,0,,0
+2020-01-11,ER,Eritrea,AFR,,0,,0
+2020-01-11,BF,Burkina Faso,AFR,,0,,0
+2020-01-11,GN,Guinea,AFR,,0,,0
+2020-01-11,KG,Kyrgyzstan,EUR,,0,,0
+2020-01-11,SV,El Salvador,AMR,,0,,0
+2020-01-11,BN,Brunei Darussalam,WPR,0,0,0,0
+2020-01-11,GT,Guatemala,AMR,,0,,0
+2020-01-11,KZ,Kazakhstan,EUR,,0,,0
+2020-01-11,CZ,Czechia,EUR,,0,,0
+2020-01-11,BG,Bulgaria,EUR,,0,,0
+2020-01-11,GE,Georgia,EUR,,0,,0
+2020-01-11,IM,Isle of Man,EUR,,0,,0
+2020-01-11,CY,Cyprus,EUR,,0,,0
+2020-01-11,BQ,"Bonaire, Sint Eustatius and Saba",AMR,,0,,0
+2020-01-11,FO,Faroe Islands,EUR,,0,,0
+2020-01-11,IE,Ireland,EUR,,0,,0
+2020-01-11,CG,Congo,AFR,,0,,0
+2020-01-11,BM,Bermuda,AMR,,0,,0
+2020-01-11,EE,Estonia,EUR,,0,,0
+2020-01-11,IR,Iran (Islamic Republic of),EMR,,0,,0
+2020-01-11,CF,Central African Republic,AFR,,0,,0
+2020-01-11,BE,Belgium,EUR,,0,,0
+2020-01-11,XF,International conveyance (American Samoa),OTHER,,0,,0
+2020-01-11,IQ,Iraq,EMR,,0,,0
+2020-01-11,CV,Cabo Verde,AFR,,0,,0
+2020-01-11,AM,Armenia,EUR,,0,,0
+2020-01-11,FJ,Fiji,WPR,0,0,0,0
+2020-01-11,IN,India,SEAR,0,0,0,0
+2020-01-11,BW,Botswana,AFR,,0,,0
+2020-01-11,AT,Austria,EUR,,0,,0
+2020-01-11,GQ,Equatorial Guinea,AFR,,0,,0
+2020-01-11,XI,International conveyance (Kiribati),OTHER,,0,,0
+2020-01-11,BJ,Benin,AFR,,0,,0
+2020-01-11,DZ,Algeria,AFR,,0,,0
+2020-01-11,EG,Egypt,EMR,,0,,0
+2020-01-11,HN,Honduras,AMR,,0,,0
+2020-01-11,BO,Bolivia (Plurinational State of),AMR,,0,,0
+2020-01-11,GW,Guinea-Bissau,AFR,,0,,0
+2020-01-11,EC,Ecuador,AMR,,0,,0
+2020-01-11,GP,Guadeloupe,AMR,,0,,0
+2020-01-11,BZ,Belize,AMR,,0,,0
+2020-01-11,GL,Greenland,EUR,,0,,0
+2020-01-11,XJ,International conveyance (Diamond Princess),OTHER,,0,,0
+2020-01-11,DE,Germany,EUR,,1,,3
+2020-01-11,BY,Belarus,EUR,,0,,0
+2020-01-11,GA,Gabon,AFR,,0,,0
+2020-01-11,CU,Cuba,AMR,,0,,0
+2020-01-11,FK,Falkland Islands (Malvinas),AMR,,0,,0
+2020-01-11,AU,Australia,WPR,0,0,0,0
+2020-01-11,ET,Ethiopia,AFR,,0,,0
+2020-01-11,CI,Côte d’Ivoire,AFR,,0,,0
+2020-01-11,DO,Dominican Republic,AMR,,0,,0
+2020-01-11,AR,Argentina,AMR,,0,,0
+2020-01-11,DM,Dominica,AMR,,0,,0
+2020-01-11,CN,China,WPR,0,4,0,0
+2020-01-11,HR,Croatia,EUR,,0,,0
+2020-01-11,AO,Angola,AFR,,0,,0
+2020-01-11,CW,Cura�ao,AMR,,0,,0
+2020-01-11,CL,Chile,AMR,,0,,0
+2020-01-11,CR,Costa Rica,AMR,,0,,0
+2020-01-11,AD,Andorra,EUR,,0,,0
+2020-01-11,CK,Cook Islands,WPR,0,0,0,0
+2020-01-11,XG,International conveyance (Solomon Islands),OTHER,,0,,0
+2020-01-11,KM,Comoros,AFR,,0,,0
+2020-01-11,AF,Afghanistan,EMR,,0,,0
+2020-01-11,CO,Colombia,AMR,,0,,0
+2020-01-11,CM,Cameroon,AFR,,0,,0
+2020-01-11,XL,International commercial vessel,OTHER,,0,,0
+2020-01-11,AS,American Samoa,WPR,0,0,0,0
+2020-01-11,KY,Cayman Islands,AMR,,0,,0
+2020-01-11,VG,British Virgin Islands,AMR,,0,,0
+2020-01-11,CA,Canada,AMR,,0,,0
+2020-01-11,BA,Bosnia and Herzegovina,EUR,,0,,0
+2020-01-11,BB,Barbados,AMR,,0,,0
+2020-01-11,BT,Bhutan,SEAR,0,0,0,0
+2020-01-11,BR,Brazil,AMR,,0,,0
+2020-01-11,AW,Aruba,AMR,,0,,0
+2020-01-11,BD,Bangladesh,SEAR,0,0,0,0
+2020-01-11,AL,Albania,EUR,,0,,0
+2020-01-11,BH,Bahrain,EMR,,0,,0
+2020-01-11,AG,Antigua and Barbuda,AMR,,0,,0
+2020-01-11,AZ,Azerbaijan,EUR,,0,,0
+2020-01-11,BS,Bahamas,AMR,,0,,0
+2020-01-11,AI,Anguilla,AMR,,0,,0
+2020-01-12,AS,American Samoa,WPR,0,0,0,0
+2020-01-12,DZ,Algeria,AFR,,0,,0
+2020-01-12,AL,Albania,EUR,,0,,0
+2020-01-12,AI,Anguilla,AMR,,0,,0
+2020-01-12,AF,Afghanistan,EMR,,0,,0
+2020-01-12,AM,Armenia,EUR,,0,,0
+2020-01-12,AW,Aruba,AMR,,0,,0
+2020-01-12,AZ,Azerbaijan,EUR,,0,,0
+2020-01-12,AD,Andorra,EUR,,0,,0
+2020-01-12,AT,Austria,EUR,,0,,0
+2020-01-12,AG,Antigua and Barbuda,AMR,,0,,0
+2020-01-12,BS,Bahamas,AMR,,0,,0
+2020-01-12,AO,Angola,AFR,,0,,0
+2020-01-12,BE,Belgium,EUR,,0,,0
+2020-01-12,BT,Bhutan,SEAR,0,0,0,0
+2020-01-12,BD,Bangladesh,SEAR,0,0,0,0
+2020-01-12,AR,Argentina,AMR,,0,,0
+2020-01-12,BM,Bermuda,AMR,,0,,0
+2020-01-12,VG,British Virgin Islands,AMR,,0,,0
+2020-01-12,BH,Bahrain,EMR,,0,,0
+2020-01-12,AU,Australia,WPR,0,0,0,0
+2020-01-12,BQ,"Bonaire, Sint Eustatius and Saba",AMR,,0,,0
+2020-01-12,BA,Bosnia and Herzegovina,EUR,,0,,0
+2020-01-12,BB,Barbados,AMR,,0,,0
+2020-01-12,BY,Belarus,EUR,,0,,0
+2020-01-12,BN,Brunei Darussalam,WPR,0,0,0,0
+2020-01-12,CM,Cameroon,AFR,,0,,0
+2020-01-12,BR,Brazil,AMR,,0,,0
+2020-01-12,BZ,Belize,AMR,,0,,0
+2020-01-12,BG,Bulgaria,EUR,,0,,0
+2020-01-12,XG,International conveyance (Solomon Islands),OTHER,,0,,0
+2020-01-12,KY,Cayman Islands,AMR,,0,,0
+2020-01-12,BJ,Benin,AFR,,0,,0
+2020-01-12,BI,Burundi,AFR,,0,,0
+2020-01-12,CL,Chile,AMR,,0,,0
+2020-01-12,CA,Canada,AMR,,0,,0
+2020-01-12,BO,Bolivia (Plurinational State of),AMR,,0,,0
+2020-01-12,BF,Burkina Faso,AFR,,0,,0
+2020-01-12,CI,Côte d’Ivoire,AFR,,0,,0
+2020-01-12,XL,International commercial vessel,OTHER,,0,,0
+2020-01-12,BW,Botswana,AFR,,0,,0
+2020-01-12,KP,Democratic People's Republic of Korea,SEAR,0,0,0,0
+2020-01-12,CN,China,WPR,41,45,1,1
+2020-01-12,CO,Colombia,AMR,,0,,0
+2020-01-12,CV,Cabo Verde,AFR,,0,,0
+2020-01-12,KH,Cambodia,WPR,0,0,0,0
+2020-01-12,CU,Cuba,AMR,,0,,0
+2020-01-12,KM,Comoros,AFR,,0,,0
+2020-01-12,CF,Central African Republic,AFR,,0,,0
+2020-01-12,TD,Chad,AFR,,0,,0
+2020-01-12,XJ,International conveyance (Diamond Princess),OTHER,,0,,0
+2020-01-12,CK,Cook Islands,WPR,0,0,0,0
+2020-01-12,CG,Congo,AFR,,0,,0
+2020-01-12,DK,Denmark,EUR,,0,,0
+2020-01-12,EC,Ecuador,AMR,,0,,0
+2020-01-12,CR,Costa Rica,AMR,,0,,0
+2020-01-12,CY,Cyprus,EUR,,0,,0
+2020-01-12,CD,Democratic Republic of the Congo,AFR,,0,,0
+2020-01-12,EG,Egypt,EMR,,0,,0
+2020-01-12,CW,Cura�ao,AMR,,0,,0
+2020-01-12,CZ,Czechia,EUR,,0,,0
+2020-01-12,DJ,Djibouti,EMR,,0,,0
+2020-01-12,GQ,Equatorial Guinea,AFR,,0,,0
+2020-01-12,HR,Croatia,EUR,,0,,0
+2020-01-12,SV,El Salvador,AMR,,0,,0
+2020-01-12,SZ,Eswatini,AFR,,0,,0
+2020-01-12,EE,Estonia,EUR,,0,,0
+2020-01-12,DM,Dominica,AMR,,0,,0
+2020-01-12,ER,Eritrea,AFR,,0,,0
+2020-01-12,FR,France,EUR,,0,,0
+2020-01-12,FO,Faroe Islands,EUR,,0,,0
+2020-01-12,DO,Dominican Republic,AMR,,0,,0
+2020-01-12,FI,Finland,EUR,,0,,0
+2020-01-12,GF,French Guiana,AMR,,0,,0
+2020-01-12,GT,Guatemala,AMR,,0,,0
+2020-01-12,ET,Ethiopia,AFR,,0,,0
+2020-01-12,GG,Guernsey,EUR,,0,,0
+2020-01-12,PF,French Polynesia,WPR,0,0,0,0
+2020-01-12,GE,Georgia,EUR,,0,,0
+2020-01-12,FK,Falkland Islands (Malvinas),AMR,,0,,0
+2020-01-12,GM,Gambia,AFR,,0,,0
+2020-01-12,GD,Grenada,AMR,,0,,0
+2020-01-12,FJ,Fiji,WPR,0,0,0,0
+2020-01-12,DE,Germany,EUR,,1,,3
+2020-01-12,GI,Gibraltar,EUR,,0,,0
+2020-01-12,GU,Guam,WPR,0,0,0,0
+2020-01-12,XF,International conveyance (American Samoa),OTHER,,0,,0
+2020-01-12,GL,Greenland,EUR,,0,,0
+2020-01-12,GH,Ghana,AFR,,0,,0
+2020-01-12,GR,Greece,EUR,,0,,0
+2020-01-12,HT,Haiti,AMR,,0,,0
+2020-01-12,GA,Gabon,AFR,,0,,0
+2020-01-12,GY,Guyana,AMR,,0,,0
+2020-01-12,IL,Israel,EUR,,0,,0
+2020-01-12,JM,Jamaica,AMR,,0,,0
+2020-01-12,GP,Guadeloupe,AMR,,0,,0
+2020-01-12,VA,Holy See,EUR,,0,,0
+2020-01-12,JP,Japan,WPR,0,0,0,0
+2020-01-12,XH,International conveyance (Vanuatu),OTHER,,0,,0
+2020-01-12,GW,Guinea-Bissau,AFR,,0,,0
+2020-01-12,HU,Hungary,EUR,,0,,0
+2020-01-12,JE,Jersey,EUR,,0,,0
+2020-01-12,KI,Kiribati,WPR,0,0,0,0
+2020-01-12,HN,Honduras,AMR,,0,,0
+2020-01-12,IS,Iceland,EUR,,0,,0
+2020-01-12,MG,Madagascar,AFR,,0,,0
+2020-01-12,XK,Kosovo (in accordance with UN Security Council Resolution 1244 (1999)),EUR,,0,,0
+2020-01-12,XI,International conveyance (Kiribati),OTHER,,0,,0
+2020-01-12,ID,Indonesia,WPR,0,0,0,0
+2020-01-12,KW,Kuwait,EMR,,0,,0
+2020-01-12,LR,Liberia,AFR,,0,,0
+2020-01-12,IN,India,SEAR,0,0,0,0
+2020-01-12,IT,Italy,EUR,,0,,0
+2020-01-12,MQ,Martinique,AMR,,0,,0
+2020-01-12,LA,Lao People's Democratic Republic,WPR,0,0,0,0
+2020-01-12,IR,Iran (Islamic Republic of),EMR,,0,,0
+2020-01-12,LI,Liechtenstein,EUR,,0,,0
+2020-01-12,FM,Micronesia (Federated States of),WPR,0,0,0,0
+2020-01-12,LY,Libya,EMR,,0,,0
+2020-01-12,IQ,Iraq,EMR,,0,,0
+2020-01-12,KE,Kenya,AFR,,0,,0
+2020-01-12,MC,Monaco,EUR,,1,,0
+2020-01-12,MH,Marshall Islands,WPR,0,0,0,0
+2020-01-12,IE,Ireland,EUR,,0,,0
+2020-01-12,MV,Maldives,SEAR,0,0,0,0
+2020-01-12,MA,Morocco,EMR,,0,,0
+2020-01-12,MU,Mauritius,AFR,,0,,0
+2020-01-12,IM,Isle of Man,EUR,,0,,0
+2020-01-12,ML,Mali,AFR,,0,,0
+2020-01-12,NG,Nigeria,AFR,,0,,0
+2020-01-12,YT,Mayotte,AFR,,0,,0
+2020-01-12,KZ,Kazakhstan,EUR,,0,,0
+2020-01-12,MT,Malta,EUR,,0,,0
+2020-01-12,NZ,New Zealand,WPR,0,0,0,0
+2020-01-12,MN,Mongolia,WPR,0,0,0,0
+2020-01-12,JO,Jordan,EMR,,0,,0
+2020-01-12,MX,Mexico,AMR,,0,,0
+2020-01-12,PG,Papua New Guinea,WPR,0,0,0,0
+2020-01-12,MS,Montserrat,AMR,,0,,0
+2020-01-12,KG,Kyrgyzstan,EUR,,0,,0
+2020-01-12,MR,Mauritania,AFR,,0,,0
+2020-01-12,PE,Peru,AMR,,0,,0
+2020-01-12,NA,Namibia,AFR,,0,,0
+2020-01-12,LB,Lebanon,EMR,,0,,0
+2020-01-12,MM,Myanmar,SEAR,0,0,0,0
+2020-01-12,PT,Portugal,EUR,,0,,0
+2020-01-12,NP,Nepal,SEAR,0,0,0,0
+2020-01-12,LV,Latvia,EUR,,0,,0
+2020-01-12,ME,Montenegro,EUR,,0,,0
+2020-01-12,PL,Poland,EUR,,0,,0
+2020-01-12,NI,Nicaragua,AMR,,0,,0
+2020-01-12,LS,Lesotho,AFR,,0,,0
+2020-01-12,NC,New Caledonia,WPR,0,0,0,0
+2020-01-12,KR,Republic of Korea,WPR,0,0,0,0
+2020-01-12,NO,Norway,EUR,,0,,0
+2020-01-12,LT,Lithuania,EUR,,0,,0
+2020-01-12,MK,North Macedonia,EUR,,0,,0
+2020-01-12,RU,Russian Federation,EUR,,0,,0
+2020-01-12,PS,"occupied Palestinian territory, including east Jerusalem",EMR,,0,,0
+2020-01-12,LU,Luxembourg,EUR,,0,,0
+2020-01-12,MP,Northern Mariana Islands,WPR,0,0,0,0
+2020-01-12,RE,R�union,AFR,,0,,0
+2020-01-12,PK,Pakistan,EMR,,0,,0
+2020-01-12,MW,Malawi,AFR,,0,,0
+2020-01-12,PA,Panama,AMR,,0,,0
+2020-01-12,SX,Sint Maarten (Dutch part),AMR,,0,,0
+2020-01-12,PW,Palau,WPR,0,0,0,0
+2020-01-12,MY,Malaysia,WPR,0,0,0,0
+2020-01-12,PH,Philippines,WPR,0,0,0,0
+2020-01-12,SC,Seychelles,AFR,,0,,0
+2020-01-12,BL,Saint Barthelemy,AMR,,0,,0
+2020-01-12,MZ,Mozambique,AFR,,0,,0
+2020-01-12,LC,Saint Lucia,AMR,,0,,0
+2020-01-12,SS,South Sudan,AFR,,0,,0
+2020-01-12,SH,Saint Helena,AFR,,0,,0
+2020-01-12,NR,Nauru,WPR,0,0,0,0
+2020-01-12,WS,Samoa,WPR,0,0,0,0
+2020-01-12,KN,Saint Kitts and Nevis,AMR,,0,,0
+2020-01-12,SM,San Marino,EUR,,0,,0
+2020-01-12,NL,Netherlands (Kingdom of the),EUR,,0,,0
+2020-01-12,ST,Sao Tome and Principe,AFR,,0,,0
+2020-01-12,TL,Timor-Leste,SEAR,0,0,0,0
+2020-01-12,SL,Sierra Leone,AFR,,0,,0
+2020-01-12,OM,Oman,EMR,,0,,0
+2020-01-12,SO,Somalia,EMR,,0,,0
+2020-01-12,TV,Tuvalu,WPR,0,0,0,0
+2020-01-12,SK,Slovakia,EUR,,0,,0
+2020-01-12,NE,Niger,AFR,,0,,0
+2020-01-12,SD,Sudan,EMR,,0,,0
+2020-01-12,US,United States of America,AMR,,0,,0
+2020-01-12,ZA,South Africa,AFR,,0,,0
+2020-01-12,NU,Niue,WPR,0,0,0,0
+2020-01-12,TT,Trinidad and Tobago,AMR,,0,,0
+2020-01-12,PY,Paraguay,AMR,,0,,0
+2020-01-12,SI,Slovenia,EUR,,0,,0
+2020-01-12,PN,Pitcairn,WPR,0,0,0,0
+2020-01-12,TO,Tonga,WPR,0,0,0,0
+2020-01-12,PR,Puerto Rico,AMR,,0,,0
+2020-01-12,SR,Suriname,AMR,,0,,0
+2020-01-12,QA,Qatar,EMR,,0,,0
+2020-01-12,TM,Turkmenistan,EUR,,0,,0
+2020-01-12,MD,Republic of Moldova,EUR,,0,,0
+2020-01-12,SE,Sweden,EUR,,0,,0
+2020-01-12,RO,Romania,EUR,,0,,0
+2020-01-12,TN,Tunisia,EMR,,0,,0
+2020-01-12,RW,Rwanda,AFR,,0,,0
+2020-01-12,GB,United Kingdom of Great Britain and Northern Ireland,EUR,,0,,0
+2020-01-12,MF,Saint Martin (French part),AMR,,0,,0
+2020-01-12,UA,Ukraine,EUR,,0,,0
+2020-01-12,VC,Saint Vincent and the Grenadines,AMR,,0,,0
+2020-01-12,CH,Switzerland,EUR,,0,,0
+2020-01-12,PM,Saint Pierre and Miquelon,AMR,,0,,0
+2020-01-12,VN,Viet Nam,WPR,0,0,0,0
+2020-01-12,RS,Serbia,EUR,,0,,0
+2020-01-12,TG,Togo,AFR,,0,,0
+2020-01-12,SG,Singapore,WPR,0,0,0,0
+2020-01-12,UY,Uruguay,AMR,,0,,0
+2020-01-12,SA,Saudi Arabia,EMR,,0,,0
+2020-01-12,TR,Türkiye,EUR,,0,,0
+2020-01-12,SN,Senegal,AFR,,0,,0
+2020-01-12,YE,Yemen,EMR,,0,,0
+2020-01-12,ES,Spain,EUR,,0,,0
+2020-01-12,TC,Turks and Caicos Islands,AMR,,0,,0
+2020-01-12,SB,Solomon Islands,WPR,0,0,0,0
+2020-01-12,ZW,Zimbabwe,AFR,,0,,0
+2020-01-12,LK,Sri Lanka,SEAR,0,0,0,0
+2020-01-12,UG,Uganda,AFR,,0,,0
+2020-01-12,SY,Syrian Arab Republic,EMR,,0,,0
+2020-01-12,UZ,Uzbekistan,EUR,,0,,0
+2020-01-12,TJ,Tajikistan,EUR,,0,,0
+2020-01-12,WF,Wallis and Futuna,WPR,0,0,0,0
+2020-01-12,TH,Thailand,SEAR,0,0,0,0
+2020-01-12,VU,Vanuatu,WPR,0,0,0,0
+2020-01-12,TK,Tokelau,WPR,0,0,0,0
+2020-01-12,GN,Guinea,AFR,,0,,0
+2020-01-12,AE,United Arab Emirates,EMR,,0,,0
+2020-01-12,ZM,Zambia,AFR,,0,,0
+2020-01-12,TZ,United Republic of Tanzania,AFR,,0,,0
+2020-01-12,VI,United States Virgin Islands,AMR,,0,,0
+2020-01-12,VE,Venezuela (Bolivarian Republic of),AMR,,0,,0
+2020-01-13,ZW,Zimbabwe,AFR,,0,,0
+2020-01-13,TV,Tuvalu,WPR,0,0,0,0
+2020-01-13,ZM,Zambia,AFR,,0,,0
+2020-01-13,VE,Venezuela (Bolivarian Republic of),AMR,,0,,0
+2020-01-13,YE,Yemen,EMR,,0,,0
+2020-01-13,TL,Timor-Leste,SEAR,0,0,0,0
+2020-01-13,VU,Vanuatu,WPR,0,0,0,0
+2020-01-13,DM,Dominica,AMR,,0,,0
+2020-01-13,UY,Uruguay,AMR,,0,,0
+2020-01-13,SS,South Sudan,AFR,,0,,0
+2020-01-13,WF,Wallis and Futuna,WPR,0,0,0,0
+2020-01-13,VI,United States Virgin Islands,AMR,,0,,0
+2020-01-13,VN,Viet Nam,WPR,0,0,0,0
+2020-01-13,US,United States of America,AMR,,0,,0
+2020-01-13,UZ,Uzbekistan,EUR,,0,,0
+2020-01-13,AE,United Arab Emirates,EMR,,0,,0
+2020-01-13,UA,Ukraine,EUR,,0,,0
+2020-01-13,KN,Saint Kitts and Nevis,AMR,,0,,0
+2020-01-13,GB,United Kingdom of Great Britain and Northern Ireland,EUR,,0,,0
+2020-01-13,TZ,United Republic of Tanzania,AFR,,0,,0
+2020-01-13,TN,Tunisia,EMR,,0,,0
+2020-01-13,SC,Seychelles,AFR,,0,,0
+2020-01-13,UG,Uganda,AFR,,0,,0
+2020-01-13,TK,Tokelau,WPR,0,0,0,0
+2020-01-13,TM,Turkmenistan,EUR,,0,,0
+2020-01-13,SX,Sint Maarten (Dutch part),AMR,,0,,0
+2020-01-13,TC,Turks and Caicos Islands,AMR,,0,,0
+2020-01-13,TH,Thailand,SEAR,1,1,0,0
+2020-01-13,TO,Tonga,WPR,0,0,0,0
+2020-01-13,RE,R�union,AFR,,0,,0
+2020-01-13,TR,Türkiye,EUR,,0,,0
+2020-01-13,TJ,Tajikistan,EUR,,0,,0
+2020-01-13,TT,Trinidad and Tobago,AMR,,0,,0
+2020-01-13,RU,Russian Federation,EUR,,0,,0
+2020-01-13,TG,Togo,AFR,,0,,0
+2020-01-13,SY,Syrian Arab Republic,EMR,,0,,0
+2020-01-13,SD,Sudan,EMR,,0,,0
+2020-01-13,KR,Republic of Korea,WPR,0,0,0,0
+2020-01-13,SR,Suriname,AMR,,0,,0
+2020-01-13,ES,Spain,EUR,,0,,0
+2020-01-13,SO,Somalia,EMR,,0,,0
+2020-01-13,PT,Portugal,EUR,,0,,0
+2020-01-13,SE,Sweden,EUR,,0,,0
+2020-01-13,LK,Sri Lanka,SEAR,0,0,0,0
+2020-01-13,ST,Sao Tome and Principe,AFR,,0,,0
+2020-01-13,PL,Poland,EUR,,0,,0
+2020-01-13,CH,Switzerland,EUR,,0,,0
+2020-01-13,SB,Solomon Islands,WPR,0,0,0,0
+2020-01-13,WS,Samoa,WPR,0,0,0,0
+2020-01-13,PE,Peru,AMR,,0,,0
+2020-01-13,ZA,South Africa,AFR,,0,,0
+2020-01-13,SG,Singapore,WPR,0,0,0,0
+2020-01-13,LC,Saint Lucia,AMR,,0,,0
+2020-01-13,PG,Papua New Guinea,WPR,0,0,0,0
+2020-01-13,SI,Slovenia,EUR,,0,,0
+2020-01-13,RS,Serbia,EUR,,0,,0
+2020-01-13,PH,Philippines,WPR,0,0,0,0
+2020-01-13,NZ,New Zealand,WPR,0,0,0,0
+2020-01-13,SK,Slovakia,EUR,,0,,0
+2020-01-13,SN,Senegal,AFR,,0,,0
+2020-01-13,PA,Panama,AMR,,0,,0
+2020-01-13,NG,Nigeria,AFR,,0,,0
+2020-01-13,SL,Sierra Leone,AFR,,0,,0
+2020-01-13,PM,Saint Pierre and Miquelon,AMR,,0,,0
+2020-01-13,MP,Northern Mariana Islands,WPR,0,0,0,0
+2020-01-13,MA,Morocco,EMR,,0,,0
+2020-01-13,SM,San Marino,EUR,,0,,0
+2020-01-13,SA,Saudi Arabia,EMR,,0,,0
+2020-01-13,MK,North Macedonia,EUR,,0,,0
+2020-01-13,MC,Monaco,EUR,,1,,0
+2020-01-13,SH,Saint Helena,AFR,,0,,0
+2020-01-13,VC,Saint Vincent and the Grenadines,AMR,,0,,0
+2020-01-13,NC,New Caledonia,WPR,0,0,0,0
+2020-01-13,FM,Micronesia (Federated States of),WPR,0,0,0,0
+2020-01-13,BL,Saint Barthelemy,AMR,,0,,0
+2020-01-13,MF,Saint Martin (French part),AMR,,0,,0
+2020-01-13,MM,Myanmar,SEAR,0,0,0,0
+2020-01-13,MQ,Martinique,AMR,,0,,0
+2020-01-13,PW,Palau,WPR,0,0,0,0
+2020-01-13,RO,Romania,EUR,,0,,0
+2020-01-13,ME,Montenegro,EUR,,0,,0
+2020-01-13,MG,Madagascar,AFR,,0,,0
+2020-01-13,PK,Pakistan,EMR,,0,,0
+2020-01-13,RW,Rwanda,AFR,,0,,0
+2020-01-13,MX,Mexico,AMR,,0,,0
+2020-01-13,JE,Jersey,EUR,,0,,0
+2020-01-13,PS,"occupied Palestinian territory, including east Jerusalem",EMR,,0,,0
+2020-01-13,MD,Republic of Moldova,EUR,,0,,0
+2020-01-13,MR,Mauritania,AFR,,0,,0
+2020-01-13,KW,Kuwait,EMR,,0,,0
+2020-01-13,NO,Norway,EUR,,0,,0
+2020-01-13,QA,Qatar,EMR,,0,,0
+2020-01-13,MT,Malta,EUR,,0,,0
+2020-01-13,JP,Japan,WPR,0,0,0,0
+2020-01-13,NA,Namibia,AFR,,0,,0
+2020-01-13,PR,Puerto Rico,AMR,,0,,0
+2020-01-13,ML,Mali,AFR,,0,,0
+2020-01-13,IL,Israel,EUR,,0,,0
+2020-01-13,NP,Nepal,SEAR,0,0,0,0
+2020-01-13,PN,Pitcairn,WPR,0,0,0,0
+2020-01-13,MV,Maldives,SEAR,0,0,0,0
+2020-01-13,GU,Guam,WPR,0,0,0,0
+2020-01-13,NI,Nicaragua,AMR,,0,,0
+2020-01-13,PY,Paraguay,AMR,,0,,0
+2020-01-13,LI,Liechtenstein,EUR,,0,,0
+2020-01-13,GD,Grenada,AMR,,0,,0
+2020-01-13,MS,Montserrat,AMR,,0,,0
+2020-01-13,NU,Niue,WPR,0,0,0,0
+2020-01-13,KE,Kenya,AFR,,0,,0
+2020-01-13,GR,Greece,EUR,,0,,0
+2020-01-13,MN,Mongolia,WPR,0,0,0,0
+2020-01-13,OM,Oman,EMR,,0,,0
+2020-01-13,IT,Italy,EUR,,0,,0
+2020-01-13,PF,French Polynesia,WPR,0,0,0,0
+2020-01-13,YT,Mayotte,AFR,,0,,0
+2020-01-13,NE,Niger,AFR,,0,,0
+2020-01-13,ID,Indonesia,WPR,0,0,0,0
+2020-01-13,SZ,Eswatini,AFR,,0,,0
+2020-01-13,MU,Mauritius,AFR,,0,,0
+2020-01-13,NL,Netherlands (Kingdom of the),EUR,,0,,0
+2020-01-13,IS,Iceland,EUR,,0,,0
+2020-01-13,GF,French Guiana,AMR,,0,,0
+2020-01-13,MH,Marshall Islands,WPR,0,0,0,0
+2020-01-13,NR,Nauru,WPR,0,0,0,0
+2020-01-13,HU,Hungary,EUR,,0,,0
+2020-01-13,FR,France,EUR,,0,,0
+2020-01-13,LY,Libya,EMR,,0,,0
+2020-01-13,MZ,Mozambique,AFR,,0,,0
+2020-01-13,VA,Holy See,EUR,,0,,0
+2020-01-13,DJ,Djibouti,EMR,,0,,0
+2020-01-13,LR,Liberia,AFR,,0,,0
+2020-01-13,MY,Malaysia,WPR,0,0,0,0
+2020-01-13,GY,Guyana,AMR,,0,,0
+2020-01-13,DK,Denmark,EUR,,0,,0
+2020-01-13,JM,Jamaica,AMR,,0,,0
+2020-01-13,MW,Malawi,AFR,,0,,0
+2020-01-13,GG,Guernsey,EUR,,0,,0
+2020-01-13,CD,Democratic Republic of the Congo,AFR,,0,,0
+2020-01-13,LA,Lao People's Democratic Republic,WPR,0,0,0,0
+2020-01-13,LU,Luxembourg,EUR,,0,,0
+2020-01-13,GI,Gibraltar,EUR,,0,,0
+2020-01-13,KP,Democratic People's Republic of Korea,SEAR,0,0,0,0
+2020-01-13,KI,Kiribati,WPR,0,0,0,0
+2020-01-13,LT,Lithuania,EUR,,0,,0
+2020-01-13,GH,Ghana,AFR,,0,,0
+2020-01-13,BI,Burundi,AFR,,0,,0
+2020-01-13,XK,Kosovo (in accordance with UN Security Council Resolution 1244 (1999)),EUR,,0,,0
+2020-01-13,LS,Lesotho,AFR,,0,,0
+2020-01-13,GM,Gambia,AFR,,0,,0
+2020-01-13,BG,Bulgaria,EUR,,0,,0
+2020-01-13,XH,International conveyance (Vanuatu),OTHER,,0,,0
+2020-01-13,LB,Lebanon,EMR,,0,,0
+2020-01-13,ER,Eritrea,AFR,,0,,0
+2020-01-13,KH,Cambodia,WPR,0,0,0,0
+2020-01-13,HT,Haiti,AMR,,0,,0
+2020-01-13,LV,Latvia,EUR,,0,,0
+2020-01-13,FI,Finland,EUR,,0,,0
+2020-01-13,TD,Chad,AFR,,0,,0
+2020-01-13,GN,Guinea,AFR,,0,,0
+2020-01-13,KG,Kyrgyzstan,EUR,,0,,0
+2020-01-13,SV,El Salvador,AMR,,0,,0
+2020-01-13,BF,Burkina Faso,AFR,,0,,0
+2020-01-13,FJ,Fiji,WPR,0,0,0,0
+2020-01-13,KZ,Kazakhstan,EUR,,0,,0
+2020-01-13,CZ,Czechia,EUR,,0,,0
+2020-01-13,BN,Brunei Darussalam,WPR,0,0,0,0
+2020-01-13,GE,Georgia,EUR,,0,,0
+2020-01-13,JO,Jordan,EMR,,0,,0
+2020-01-13,CY,Cyprus,EUR,,0,,0
+2020-01-13,BQ,"Bonaire, Sint Eustatius and Saba",AMR,,0,,0
+2020-01-13,GT,Guatemala,AMR,,0,,0
+2020-01-13,IM,Isle of Man,EUR,,0,,0
+2020-01-13,CG,Congo,AFR,,0,,0
+2020-01-13,BM,Bermuda,AMR,,0,,0
+2020-01-13,FO,Faroe Islands,EUR,,0,,0
+2020-01-13,IE,Ireland,EUR,,0,,0
+2020-01-13,AD,Andorra,EUR,,0,,0
+2020-01-13,BE,Belgium,EUR,,0,,0
+2020-01-13,EE,Estonia,EUR,,0,,0
+2020-01-13,IR,Iran (Islamic Republic of),EMR,,0,,0
+2020-01-13,CF,Central African Republic,AFR,,0,,0
+2020-01-13,AT,Austria,EUR,,0,,0
+2020-01-13,XF,International conveyance (American Samoa),OTHER,,0,,0
+2020-01-13,IQ,Iraq,EMR,,0,,0
+2020-01-13,BW,Botswana,AFR,,0,,0
+2020-01-13,AM,Armenia,EUR,,0,,0
+2020-01-13,GQ,Equatorial Guinea,AFR,,0,,0
+2020-01-13,IN,India,SEAR,0,0,0,0
+2020-01-13,CV,Cabo Verde,AFR,,0,,0
+2020-01-13,DZ,Algeria,AFR,,0,,0
+2020-01-13,EG,Egypt,EMR,,0,,0
+2020-01-13,XI,International conveyance (Kiribati),OTHER,,0,,0
+2020-01-13,BO,Bolivia (Plurinational State of),AMR,,0,,0
+2020-01-13,HN,Honduras,AMR,,0,,0
+2020-01-13,EC,Ecuador,AMR,,0,,0
+2020-01-13,GW,Guinea-Bissau,AFR,,0,,0
+2020-01-13,BJ,Benin,AFR,,0,,0
+2020-01-13,GL,Greenland,EUR,,0,,0
+2020-01-13,XJ,International conveyance (Diamond Princess),OTHER,,0,,0
+2020-01-13,GP,Guadeloupe,AMR,,0,,0
+2020-01-13,BZ,Belize,AMR,,0,,0
+2020-01-13,DE,Germany,EUR,,1,,3
+2020-01-13,CU,Cuba,AMR,,0,,0
+2020-01-13,GA,Gabon,AFR,,0,,0
+2020-01-13,BY,Belarus,EUR,,0,,0
+2020-01-13,FK,Falkland Islands (Malvinas),AMR,,0,,0
+2020-01-13,CN,China,WPR,0,45,0,1
+2020-01-13,ET,Ethiopia,AFR,,0,,0
+2020-01-13,AU,Australia,WPR,0,0,0,0
+2020-01-13,DO,Dominican Republic,AMR,,0,,0
+2020-01-13,CI,Côte d’Ivoire,AFR,,0,,0
+2020-01-13,HR,Croatia,EUR,,0,,0
+2020-01-13,AR,Argentina,AMR,,0,,0
+2020-01-13,CW,Cura�ao,AMR,,0,,0
+2020-01-13,CL,Chile,AMR,,0,,0
+2020-01-13,CR,Costa Rica,AMR,,0,,0
+2020-01-13,AO,Angola,AFR,,0,,0
+2020-01-13,CK,Cook Islands,WPR,0,0,0,0
+2020-01-13,XG,International conveyance (Solomon Islands),OTHER,,0,,0
+2020-01-13,KM,Comoros,AFR,,0,,0
+2020-01-13,AF,Afghanistan,EMR,,0,,0
+2020-01-13,CO,Colombia,AMR,,0,,0
+2020-01-13,CM,Cameroon,AFR,,0,,0
+2020-01-13,XL,International commercial vessel,OTHER,,0,,0
+2020-01-13,AS,American Samoa,WPR,0,0,0,0
+2020-01-13,CA,Canada,AMR,,0,,0
+2020-01-13,VG,British Virgin Islands,AMR,,0,,0
+2020-01-13,KY,Cayman Islands,AMR,,0,,0
+2020-01-13,BA,Bosnia and Herzegovina,EUR,,0,,0
+2020-01-13,BR,Brazil,AMR,,0,,0
+2020-01-13,BT,Bhutan,SEAR,0,0,0,0
+2020-01-13,BB,Barbados,AMR,,0,,0
+2020-01-13,AW,Aruba,AMR,,0,,0
+2020-01-13,BD,Bangladesh,SEAR,0,0,0,0
+2020-01-13,AL,Albania,EUR,,0,,0
+2020-01-13,BH,Bahrain,EMR,,0,,0
+2020-01-13,AG,Antigua and Barbuda,AMR,,0,,0
+2020-01-13,BS,Bahamas,AMR,,0,,0
+2020-01-13,AZ,Azerbaijan,EUR,,0,,0
+2020-01-13,AI,Anguilla,AMR,,0,,0
+2020-01-14,AS,American Samoa,WPR,0,0,0,0
+2020-01-14,DZ,Algeria,AFR,,0,,0
+2020-01-14,AG,Antigua and Barbuda,AMR,,0,,0
+2020-01-14,AI,Anguilla,AMR,,0,,0
+2020-01-14,AF,Afghanistan,EMR,,0,,0
+2020-01-14,AM,Armenia,EUR,,0,,0
+2020-01-14,AL,Albania,EUR,,0,,0
+2020-01-14,AZ,Azerbaijan,EUR,,0,,0
+2020-01-14,AO,Angola,AFR,,0,,0
+2020-01-14,AT,Austria,EUR,,0,,0
+2020-01-14,AW,Aruba,AMR,,0,,0
+2020-01-14,BS,Bahamas,AMR,,0,,0
+2020-01-14,AR,Argentina,AMR,,0,,0
+2020-01-14,BE,Belgium,EUR,,0,,0
+2020-01-14,BT,Bhutan,SEAR,0,0,0,0
+2020-01-14,BH,Bahrain,EMR,,0,,0
+2020-01-14,AU,Australia,WPR,0,0,0,0
+2020-01-14,BM,Bermuda,AMR,,0,,0
+2020-01-14,BA,Bosnia and Herzegovina,EUR,,0,,0
+2020-01-14,BD,Bangladesh,SEAR,0,0,0,0
+2020-01-14,BY,Belarus,EUR,,0,,0
+2020-01-14,BQ,"Bonaire, Sint Eustatius and Saba",AMR,,0,,0
+2020-01-14,VG,British Virgin Islands,AMR,,0,,0
+2020-01-14,BB,Barbados,AMR,,0,,0
+2020-01-14,BZ,Belize,AMR,,0,,0
+2020-01-14,BN,Brunei Darussalam,WPR,0,0,0,0
+2020-01-14,CM,Cameroon,AFR,,0,,0
+2020-01-14,BR,Brazil,AMR,,0,,0
+2020-01-14,BJ,Benin,AFR,,0,,0
+2020-01-14,BF,Burkina Faso,AFR,,0,,0
+2020-01-14,XG,International conveyance (Solomon Islands),OTHER,,0,,0
+2020-01-14,KY,Cayman Islands,AMR,,0,,0
+2020-01-14,BO,Bolivia (Plurinational State of),AMR,,0,,0
+2020-01-14,TD,Chad,AFR,,0,,0
+2020-01-14,CL,Chile,AMR,,0,,0
+2020-01-14,CA,Canada,AMR,,0,,0
+2020-01-14,CV,Cabo Verde,AFR,,0,,0
+2020-01-14,KH,Cambodia,WPR,0,0,0,0
+2020-01-14,CI,Côte d’Ivoire,AFR,,0,,0
+2020-01-14,XL,International commercial vessel,OTHER,,0,,0
+2020-01-14,BW,Botswana,AFR,,0,,0
+2020-01-14,BG,Bulgaria,EUR,,0,,0
+2020-01-14,CN,China,WPR,0,45,0,1
+2020-01-14,CO,Colombia,AMR,,0,,0
+2020-01-14,CF,Central African Republic,AFR,,0,,0
+2020-01-14,BI,Burundi,AFR,,0,,0
+2020-01-14,CU,Cuba,AMR,,0,,0
+2020-01-14,KM,Comoros,AFR,,0,,0
+2020-01-14,AD,Andorra,EUR,,0,,0
+2020-01-14,KP,Democratic People's Republic of Korea,SEAR,0,0,0,0
+2020-01-14,XJ,International conveyance (Diamond Princess),OTHER,,0,,0
+2020-01-14,CK,Cook Islands,WPR,0,0,0,0
+2020-01-14,CG,Congo,AFR,,0,,0
+2020-01-14,CD,Democratic Republic of the Congo,AFR,,0,,0
+2020-01-14,EC,Ecuador,AMR,,0,,0
+2020-01-14,CR,Costa Rica,AMR,,0,,0
+2020-01-14,CY,Cyprus,EUR,,0,,0
+2020-01-14,DK,Denmark,EUR,,0,,0
+2020-01-14,EG,Egypt,EMR,,0,,0
+2020-01-14,CW,Cura�ao,AMR,,0,,0
+2020-01-14,CZ,Czechia,EUR,,0,,0
+2020-01-14,DJ,Djibouti,EMR,,0,,0
+2020-01-14,GQ,Equatorial Guinea,AFR,,0,,0
+2020-01-14,HR,Croatia,EUR,,0,,0
+2020-01-14,SV,El Salvador,AMR,,0,,0
+2020-01-14,FR,France,EUR,,0,,0
+2020-01-14,XF,International conveyance (American Samoa),OTHER,,0,,0
+2020-01-14,DO,Dominican Republic,AMR,,0,,0
+2020-01-14,FI,Finland,EUR,,0,,0
+2020-01-14,GF,French Guiana,AMR,,0,,0
+2020-01-14,EE,Estonia,EUR,,0,,0
+2020-01-14,ET,Ethiopia,AFR,,0,,0
+2020-01-14,ER,Eritrea,AFR,,0,,0
+2020-01-14,SZ,Eswatini,AFR,,0,,0
+2020-01-14,FO,Faroe Islands,EUR,,0,,0
+2020-01-14,FK,Falkland Islands (Malvinas),AMR,,0,,0
+2020-01-14,GM,Gambia,AFR,,0,,0
+2020-01-14,PF,French Polynesia,WPR,0,0,0,0
+2020-01-14,GT,Guatemala,AMR,,0,,0
+2020-01-14,GA,Gabon,AFR,,0,,0
+2020-01-14,GH,Ghana,AFR,,0,,0
+2020-01-14,GR,Greece,EUR,,0,,0
+2020-01-14,GE,Georgia,EUR,,0,,0
+2020-01-14,DE,Germany,EUR,,1,,3
+2020-01-14,GI,Gibraltar,EUR,,0,,0
+2020-01-14,GD,Grenada,AMR,,0,,0
+2020-01-14,FJ,Fiji,WPR,0,0,0,0
+2020-01-14,GP,Guadeloupe,AMR,,0,,0
+2020-01-14,GG,Guernsey,EUR,,0,,0
+2020-01-14,GU,Guam,WPR,0,0,0,0
+2020-01-14,GN,Guinea,AFR,,0,,0
+2020-01-14,GL,Greenland,EUR,,0,,0
+2020-01-14,GY,Guyana,AMR,,0,,0
+2020-01-14,IL,Israel,EUR,,0,,0
+2020-01-14,HT,Haiti,AMR,,0,,0
+2020-01-14,GW,Guinea-Bissau,AFR,,0,,0
+2020-01-14,VA,Holy See,EUR,,0,,0
+2020-01-14,JP,Japan,WPR,1,1,0,0
+2020-01-14,XH,International conveyance (Vanuatu),OTHER,,0,,0
+2020-01-14,HN,Honduras,AMR,,0,,0
+2020-01-14,HU,Hungary,EUR,,0,,0
+2020-01-14,KW,Kuwait,EMR,,0,,0
+2020-01-14,XK,Kosovo (in accordance with UN Security Council Resolution 1244 (1999)),EUR,,0,,0
+2020-01-14,XI,International conveyance (Kiribati),OTHER,,0,,0
+2020-01-14,IS,Iceland,EUR,,0,,0
+2020-01-14,JE,Jersey,EUR,,0,,0
+2020-01-14,KI,Kiribati,WPR,0,0,0,0
+2020-01-14,IN,India,SEAR,0,0,0,0
+2020-01-14,ID,Indonesia,WPR,0,0,0,0
+2020-01-14,MG,Madagascar,AFR,,0,,0
+2020-01-14,LA,Lao People's Democratic Republic,WPR,0,0,0,0
+2020-01-14,IQ,Iraq,EMR,,0,,0
+2020-01-14,IT,Italy,EUR,,0,,0
+2020-01-14,MQ,Martinique,AMR,,0,,0
+2020-01-14,JM,Jamaica,AMR,,0,,0
+2020-01-14,IR,Iran (Islamic Republic of),EMR,,0,,0
+2020-01-14,KE,Kenya,AFR,,0,,0
+2020-01-14,FM,Micronesia (Federated States of),WPR,0,0,0,0
+2020-01-14,LR,Liberia,AFR,,0,,0
+2020-01-14,IE,Ireland,EUR,,0,,0
+2020-01-14,LI,Liechtenstein,EUR,,0,,0
+2020-01-14,MC,Monaco,EUR,,1,,0
+2020-01-14,LY,Libya,EMR,,0,,0
+2020-01-14,IM,Isle of Man,EUR,,0,,0
+2020-01-14,MV,Maldives,SEAR,0,0,0,0
+2020-01-14,MA,Morocco,EMR,,0,,0
+2020-01-14,MH,Marshall Islands,WPR,0,0,0,0
+2020-01-14,JO,Jordan,EMR,,0,,0
+2020-01-14,ML,Mali,AFR,,0,,0
+2020-01-14,NG,Nigeria,AFR,,0,,0
+2020-01-14,MU,Mauritius,AFR,,0,,0
+2020-01-14,KZ,Kazakhstan,EUR,,0,,0
+2020-01-14,MT,Malta,EUR,,0,,0
+2020-01-14,NZ,New Zealand,WPR,0,0,0,0
+2020-01-14,YT,Mayotte,AFR,,0,,0
+2020-01-14,KG,Kyrgyzstan,EUR,,0,,0
+2020-01-14,MR,Mauritania,AFR,,0,,0
+2020-01-14,PG,Papua New Guinea,WPR,0,0,0,0
+2020-01-14,MN,Mongolia,WPR,0,0,0,0
+2020-01-14,LV,Latvia,EUR,,0,,0
+2020-01-14,MX,Mexico,AMR,,0,,0
+2020-01-14,PE,Peru,AMR,,0,,0
+2020-01-14,MS,Montserrat,AMR,,0,,0
+2020-01-14,LB,Lebanon,EMR,,0,,0
+2020-01-14,ME,Montenegro,EUR,,0,,0
+2020-01-14,PL,Poland,EUR,,0,,0
+2020-01-14,NI,Nicaragua,AMR,,0,,0
+2020-01-14,LS,Lesotho,AFR,,0,,0
+2020-01-14,MM,Myanmar,SEAR,0,0,0,0
+2020-01-14,PT,Portugal,EUR,,0,,0
+2020-01-14,NP,Nepal,SEAR,0,0,0,0
+2020-01-14,LT,Lithuania,EUR,,0,,0
+2020-01-14,NC,New Caledonia,WPR,0,0,0,0
+2020-01-14,KR,Republic of Korea,WPR,0,0,0,0
+2020-01-14,NA,Namibia,AFR,,0,,0
+2020-01-14,LU,Luxembourg,EUR,,0,,0
+2020-01-14,MK,North Macedonia,EUR,,0,,0
+2020-01-14,RU,Russian Federation,EUR,,0,,0
+2020-01-14,NO,Norway,EUR,,0,,0
+2020-01-14,MW,Malawi,AFR,,0,,0
+2020-01-14,MP,Northern Mariana Islands,WPR,0,0,0,0
+2020-01-14,RE,R�union,AFR,,0,,0
+2020-01-14,PS,"occupied Palestinian territory, including east Jerusalem",EMR,,0,,0
+2020-01-14,MY,Malaysia,WPR,0,0,0,0
+2020-01-14,PA,Panama,AMR,,0,,0
+2020-01-14,SX,Sint Maarten (Dutch part),AMR,,0,,0
+2020-01-14,PK,Pakistan,EMR,,0,,0
+2020-01-14,MZ,Mozambique,AFR,,0,,0
+2020-01-14,PH,Philippines,WPR,0,0,0,0
+2020-01-14,SC,Seychelles,AFR,,0,,0
+2020-01-14,PW,Palau,WPR,0,0,0,0
+2020-01-14,NR,Nauru,WPR,0,0,0,0
+2020-01-14,LC,Saint Lucia,AMR,,0,,0
+2020-01-14,KN,Saint Kitts and Nevis,AMR,,0,,0
+2020-01-14,BL,Saint Barthelemy,AMR,,0,,0
+2020-01-14,NL,Netherlands (Kingdom of the),EUR,,0,,0
+2020-01-14,WS,Samoa,WPR,0,0,0,0
+2020-01-14,US,United States of America,AMR,,0,,0
+2020-01-14,SH,Saint Helena,AFR,,0,,0
+2020-01-14,NE,Niger,AFR,,0,,0
+2020-01-14,ST,Sao Tome and Principe,AFR,,0,,0
+2020-01-14,SS,South Sudan,AFR,,0,,0
+2020-01-14,SM,San Marino,EUR,,0,,0
+2020-01-14,OM,Oman,EMR,,0,,0
+2020-01-14,SO,Somalia,EMR,,0,,0
+2020-01-14,TL,Timor-Leste,SEAR,0,0,0,0
+2020-01-14,SL,Sierra Leone,AFR,,0,,0
+2020-01-14,NU,Niue,WPR,0,0,0,0
+2020-01-14,SD,Sudan,EMR,,0,,0
+2020-01-14,TV,Tuvalu,WPR,0,0,0,0
+2020-01-14,SK,Slovakia,EUR,,0,,0
+2020-01-14,PY,Paraguay,AMR,,0,,0
+2020-01-14,TT,Trinidad and Tobago,AMR,,0,,0
+2020-01-14,PN,Pitcairn,WPR,0,0,0,0
+2020-01-14,SI,Slovenia,EUR,,0,,0
+2020-01-14,PR,Puerto Rico,AMR,,0,,0
+2020-01-14,TO,Tonga,WPR,0,0,0,0
+2020-01-14,QA,Qatar,EMR,,0,,0
+2020-01-14,ZA,South Africa,AFR,,0,,0
+2020-01-14,MD,Republic of Moldova,EUR,,0,,0
+2020-01-14,TM,Turkmenistan,EUR,,0,,0
+2020-01-14,RW,Rwanda,AFR,,0,,0
+2020-01-14,CH,Switzerland,EUR,,0,,0
+2020-01-14,RO,Romania,EUR,,0,,0
+2020-01-14,TN,Tunisia,EMR,,0,,0
+2020-01-14,MF,Saint Martin (French part),AMR,,0,,0
+2020-01-14,SE,Sweden,EUR,,0,,0
+2020-01-14,VC,Saint Vincent and the Grenadines,AMR,,0,,0
+2020-01-14,UA,Ukraine,EUR,,0,,0
+2020-01-14,SA,Saudi Arabia,EMR,,0,,0
+2020-01-14,SR,Suriname,AMR,,0,,0
+2020-01-14,PM,Saint Pierre and Miquelon,AMR,,0,,0
+2020-01-14,VN,Viet Nam,WPR,0,0,0,0
+2020-01-14,SN,Senegal,AFR,,0,,0
+2020-01-14,TG,Togo,AFR,,0,,0
+2020-01-14,RS,Serbia,EUR,,0,,0
+2020-01-14,UY,Uruguay,AMR,,0,,0
+2020-01-14,SG,Singapore,WPR,0,0,0,0
+2020-01-14,TR,Türkiye,EUR,,0,,0
+2020-01-14,SB,Solomon Islands,WPR,0,0,0,0
+2020-01-14,YE,Yemen,EMR,,0,,0
+2020-01-14,LK,Sri Lanka,SEAR,0,0,0,0
+2020-01-14,TC,Turks and Caicos Islands,AMR,,0,,0
+2020-01-14,ES,Spain,EUR,,0,,0
+2020-01-14,ZW,Zimbabwe,AFR,,0,,0
+2020-01-14,SY,Syrian Arab Republic,EMR,,0,,0
+2020-01-14,UG,Uganda,AFR,,0,,0
+2020-01-14,TJ,Tajikistan,EUR,,0,,0
+2020-01-14,GB,United Kingdom of Great Britain and Northern Ireland,EUR,,0,,0
+2020-01-14,TH,Thailand,SEAR,4,5,0,0
+2020-01-14,UZ,Uzbekistan,EUR,,0,,0
+2020-01-14,TK,Tokelau,WPR,0,0,0,0
+2020-01-14,WF,Wallis and Futuna,WPR,0,0,0,0
+2020-01-14,TZ,United Republic of Tanzania,AFR,,0,,0
+2020-01-14,VU,Vanuatu,WPR,0,0,0,0
+2020-01-14,AE,United Arab Emirates,EMR,,0,,0
+2020-01-14,ZM,Zambia,AFR,,0,,0
+2020-01-14,VI,United States Virgin Islands,AMR,,0,,0
+2020-01-14,DM,Dominica,AMR,,0,,0
+2020-01-14,VE,Venezuela (Bolivarian Republic of),AMR,,0,,0
+2020-01-15,ZW,Zimbabwe,AFR,,0,,0
+2020-01-15,TV,Tuvalu,WPR,0,0,0,0
+2020-01-15,ZM,Zambia,AFR,,0,,0
+2020-01-15,VE,Venezuela (Bolivarian Republic of),AMR,,0,,0
+2020-01-15,YE,Yemen,EMR,,0,,0
+2020-01-15,TL,Timor-Leste,SEAR,0,0,0,0
+2020-01-15,VU,Vanuatu,WPR,0,0,0,0
+2020-01-15,DM,Dominica,AMR,,0,,0
+2020-01-15,UY,Uruguay,AMR,,0,,0
+2020-01-15,SS,South Sudan,AFR,,0,,0
+2020-01-15,WF,Wallis and Futuna,WPR,0,0,0,0
+2020-01-15,VI,United States Virgin Islands,AMR,,0,,0
+2020-01-15,VN,Viet Nam,WPR,0,0,0,0
+2020-01-15,US,United States of America,AMR,,0,,0
+2020-01-15,UZ,Uzbekistan,EUR,,0,,0
+2020-01-15,AE,United Arab Emirates,EMR,,0,,0
+2020-01-15,UA,Ukraine,EUR,,0,,0
+2020-01-15,KN,Saint Kitts and Nevis,AMR,,0,,0
+2020-01-15,GB,United Kingdom of Great Britain and Northern Ireland,EUR,,0,,0
+2020-01-15,TZ,United Republic of Tanzania,AFR,,0,,0
+2020-01-15,TN,Tunisia,EMR,,0,,0
+2020-01-15,SC,Seychelles,AFR,,0,,0
+2020-01-15,UG,Uganda,AFR,,0,,0
+2020-01-15,TK,Tokelau,WPR,0,0,0,0
+2020-01-15,TM,Turkmenistan,EUR,,0,,0
+2020-01-15,SX,Sint Maarten (Dutch part),AMR,,0,,0
+2020-01-15,TC,Turks and Caicos Islands,AMR,,0,,0
+2020-01-15,TH,Thailand,SEAR,0,5,0,0
+2020-01-15,TO,Tonga,WPR,0,0,0,0
+2020-01-15,RE,R�union,AFR,,0,,0
+2020-01-15,TR,Türkiye,EUR,,0,,0
+2020-01-15,TJ,Tajikistan,EUR,,0,,0
+2020-01-15,TT,Trinidad and Tobago,AMR,,0,,0
+2020-01-15,RU,Russian Federation,EUR,,0,,0
+2020-01-15,TG,Togo,AFR,,0,,0
+2020-01-15,SY,Syrian Arab Republic,EMR,,0,,0
+2020-01-15,SD,Sudan,EMR,,0,,0
+2020-01-15,KR,Republic of Korea,WPR,0,0,0,0
+2020-01-15,SR,Suriname,AMR,,0,,0
+2020-01-15,ES,Spain,EUR,,0,,0
+2020-01-15,SO,Somalia,EMR,,0,,0
+2020-01-15,PT,Portugal,EUR,,0,,0
+2020-01-15,SE,Sweden,EUR,,0,,0
+2020-01-15,LK,Sri Lanka,SEAR,0,0,0,0
+2020-01-15,ST,Sao Tome and Principe,AFR,,0,,0
+2020-01-15,PL,Poland,EUR,,0,,0
+2020-01-15,CH,Switzerland,EUR,,0,,0
+2020-01-15,SB,Solomon Islands,WPR,0,0,0,0
+2020-01-15,WS,Samoa,WPR,0,0,0,0
+2020-01-15,PE,Peru,AMR,,0,,0
+2020-01-15,ZA,South Africa,AFR,,0,,0
+2020-01-15,SG,Singapore,WPR,0,0,0,0
+2020-01-15,LC,Saint Lucia,AMR,,0,,0
+2020-01-15,PG,Papua New Guinea,WPR,0,0,0,0
+2020-01-15,SI,Slovenia,EUR,,0,,0
+2020-01-15,RS,Serbia,EUR,,0,,0
+2020-01-15,PH,Philippines,WPR,0,0,0,0
+2020-01-15,NZ,New Zealand,WPR,0,0,0,0
+2020-01-15,SK,Slovakia,EUR,,0,,0
+2020-01-15,SN,Senegal,AFR,,0,,0
+2020-01-15,PA,Panama,AMR,,0,,0
+2020-01-15,NG,Nigeria,AFR,,0,,0
+2020-01-15,SL,Sierra Leone,AFR,,0,,0
+2020-01-15,PM,Saint Pierre and Miquelon,AMR,,0,,0
+2020-01-15,MP,Northern Mariana Islands,WPR,0,0,0,0
+2020-01-15,MA,Morocco,EMR,,0,,0
+2020-01-15,SM,San Marino,EUR,,0,,0
+2020-01-15,SA,Saudi Arabia,EMR,,0,,0
+2020-01-15,MK,North Macedonia,EUR,,0,,0
+2020-01-15,MC,Monaco,EUR,,1,,0
+2020-01-15,SH,Saint Helena,AFR,,0,,0
+2020-01-15,VC,Saint Vincent and the Grenadines,AMR,,0,,0
+2020-01-15,NC,New Caledonia,WPR,0,0,0,0
+2020-01-15,FM,Micronesia (Federated States of),WPR,0,0,0,0
+2020-01-15,BL,Saint Barthelemy,AMR,,0,,0
+2020-01-15,MF,Saint Martin (French part),AMR,,0,,0
+2020-01-15,MM,Myanmar,SEAR,0,0,0,0
+2020-01-15,MQ,Martinique,AMR,,0,,0
+2020-01-15,PW,Palau,WPR,0,0,0,0
+2020-01-15,RO,Romania,EUR,,0,,0
+2020-01-15,ME,Montenegro,EUR,,0,,0
+2020-01-15,MG,Madagascar,AFR,,0,,0
+2020-01-15,PK,Pakistan,EMR,,0,,0
+2020-01-15,RW,Rwanda,AFR,,0,,0
+2020-01-15,MX,Mexico,AMR,,0,,0
+2020-01-15,JE,Jersey,EUR,,0,,0
+2020-01-15,PS,"occupied Palestinian territory, including east Jerusalem",EMR,,0,,0
+2020-01-15,MD,Republic of Moldova,EUR,,0,,0
+2020-01-15,MR,Mauritania,AFR,,0,,0
+2020-01-15,KW,Kuwait,EMR,,0,,0
+2020-01-15,NO,Norway,EUR,,0,,0
+2020-01-15,QA,Qatar,EMR,,0,,0
+2020-01-15,MT,Malta,EUR,,0,,0
+2020-01-15,JP,Japan,WPR,0,1,0,0
+2020-01-15,NA,Namibia,AFR,,0,,0
+2020-01-15,PR,Puerto Rico,AMR,,0,,0
+2020-01-15,ML,Mali,AFR,,0,,0
+2020-01-15,IL,Israel,EUR,,0,,0
+2020-01-15,NP,Nepal,SEAR,0,0,0,0
+2020-01-15,PN,Pitcairn,WPR,0,0,0,0
+2020-01-15,MV,Maldives,SEAR,0,0,0,0
+2020-01-15,GU,Guam,WPR,0,0,0,0
+2020-01-15,NI,Nicaragua,AMR,,0,,0
+2020-01-15,PY,Paraguay,AMR,,0,,0
+2020-01-15,LI,Liechtenstein,EUR,,0,,0
+2020-01-15,GD,Grenada,AMR,,0,,0
+2020-01-15,MS,Montserrat,AMR,,0,,0
+2020-01-15,NU,Niue,WPR,0,0,0,0
+2020-01-15,KE,Kenya,AFR,,0,,0
+2020-01-15,GR,Greece,EUR,,0,,0
+2020-01-15,MN,Mongolia,WPR,0,0,0,0
+2020-01-15,OM,Oman,EMR,,0,,0
+2020-01-15,IT,Italy,EUR,,0,,0
+2020-01-15,PF,French Polynesia,WPR,0,0,0,0
+2020-01-15,YT,Mayotte,AFR,,0,,0
+2020-01-15,NE,Niger,AFR,,0,,0
+2020-01-15,ID,Indonesia,WPR,0,0,0,0
+2020-01-15,SZ,Eswatini,AFR,,0,,0
+2020-01-15,MU,Mauritius,AFR,,0,,0
+2020-01-15,NL,Netherlands (Kingdom of the),EUR,,0,,0
+2020-01-15,IS,Iceland,EUR,,0,,0
+2020-01-15,GF,French Guiana,AMR,,0,,0
+2020-01-15,MH,Marshall Islands,WPR,0,0,0,0
+2020-01-15,NR,Nauru,WPR,0,0,0,0
+2020-01-15,HU,Hungary,EUR,,0,,0
+2020-01-15,FR,France,EUR,,0,,0
+2020-01-15,LY,Libya,EMR,,0,,0
+2020-01-15,MZ,Mozambique,AFR,,0,,0
+2020-01-15,VA,Holy See,EUR,,0,,0
+2020-01-15,DJ,Djibouti,EMR,,0,,0
+2020-01-15,LR,Liberia,AFR,,0,,0
+2020-01-15,MY,Malaysia,WPR,0,0,0,0
+2020-01-15,GY,Guyana,AMR,,0,,0
+2020-01-15,DK,Denmark,EUR,,0,,0
+2020-01-15,JM,Jamaica,AMR,,0,,0
+2020-01-15,MW,Malawi,AFR,,0,,0
+2020-01-15,GG,Guernsey,EUR,,0,,0
+2020-01-15,CD,Democratic Republic of the Congo,AFR,,0,,0
+2020-01-15,LA,Lao People's Democratic Republic,WPR,0,0,0,0
+2020-01-15,LU,Luxembourg,EUR,,0,,0
+2020-01-15,GI,Gibraltar,EUR,,0,,0
+2020-01-15,KP,Democratic People's Republic of Korea,SEAR,0,0,0,0
+2020-01-15,KI,Kiribati,WPR,0,0,0,0
+2020-01-15,LT,Lithuania,EUR,,0,,0
+2020-01-15,GH,Ghana,AFR,,0,,0
+2020-01-15,BI,Burundi,AFR,,0,,0
+2020-01-15,XK,Kosovo (in accordance with UN Security Council Resolution 1244 (1999)),EUR,,0,,0
+2020-01-15,LS,Lesotho,AFR,,0,,0
+2020-01-15,GM,Gambia,AFR,,0,,0
+2020-01-15,BG,Bulgaria,EUR,,0,,0
+2020-01-15,XH,International conveyance (Vanuatu),OTHER,,0,,0
+2020-01-15,LB,Lebanon,EMR,,0,,0
+2020-01-15,ER,Eritrea,AFR,,0,,0
+2020-01-15,KH,Cambodia,WPR,0,0,0,0
+2020-01-15,HT,Haiti,AMR,,0,,0
+2020-01-15,LV,Latvia,EUR,,0,,0
+2020-01-15,FI,Finland,EUR,,0,,0
+2020-01-15,TD,Chad,AFR,,0,,0
+2020-01-15,GN,Guinea,AFR,,0,,0
+2020-01-15,KG,Kyrgyzstan,EUR,,0,,0
+2020-01-15,SV,El Salvador,AMR,,0,,0
+2020-01-15,BF,Burkina Faso,AFR,,0,,0
+2020-01-15,FJ,Fiji,WPR,0,0,0,0
+2020-01-15,KZ,Kazakhstan,EUR,,0,,0
+2020-01-15,CZ,Czechia,EUR,,0,,0
+2020-01-15,BN,Brunei Darussalam,WPR,0,0,0,0
+2020-01-15,GE,Georgia,EUR,,0,,0
+2020-01-15,JO,Jordan,EMR,,0,,0
+2020-01-15,CY,Cyprus,EUR,,0,,0
+2020-01-15,BQ,"Bonaire, Sint Eustatius and Saba",AMR,,0,,0
+2020-01-15,GT,Guatemala,AMR,,0,,0
+2020-01-15,IM,Isle of Man,EUR,,0,,0
+2020-01-15,CG,Congo,AFR,,0,,0
+2020-01-15,BM,Bermuda,AMR,,0,,0
+2020-01-15,FO,Faroe Islands,EUR,,0,,0
+2020-01-15,IE,Ireland,EUR,,0,,0
+2020-01-15,AD,Andorra,EUR,,0,,0
+2020-01-15,BE,Belgium,EUR,,0,,0
+2020-01-15,EE,Estonia,EUR,,0,,0
+2020-01-15,IR,Iran (Islamic Republic of),EMR,,0,,0
+2020-01-15,CF,Central African Republic,AFR,,0,,0
+2020-01-15,AT,Austria,EUR,,0,,0
+2020-01-15,XF,International conveyance (American Samoa),OTHER,,0,,0
+2020-01-15,IQ,Iraq,EMR,,0,,0
+2020-01-15,BW,Botswana,AFR,,0,,0
+2020-01-15,AM,Armenia,EUR,,0,,0
+2020-01-15,GQ,Equatorial Guinea,AFR,,0,,0
+2020-01-15,IN,India,SEAR,0,0,0,0
+2020-01-15,CV,Cabo Verde,AFR,,0,,0
+2020-01-15,DZ,Algeria,AFR,,0,,0
+2020-01-15,EG,Egypt,EMR,,0,,0
+2020-01-15,XI,International conveyance (Kiribati),OTHER,,0,,0
+2020-01-15,BO,Bolivia (Plurinational State of),AMR,,0,,0
+2020-01-15,HN,Honduras,AMR,,0,,0
+2020-01-15,EC,Ecuador,AMR,,0,,0
+2020-01-15,GW,Guinea-Bissau,AFR,,0,,0
+2020-01-15,BJ,Benin,AFR,,0,,0
+2020-01-15,GL,Greenland,EUR,,0,,0
+2020-01-15,XJ,International conveyance (Diamond Princess),OTHER,,0,,0
+2020-01-15,GP,Guadeloupe,AMR,,0,,0
+2020-01-15,BZ,Belize,AMR,,0,,0
+2020-01-15,DE,Germany,EUR,,1,,3
+2020-01-15,CU,Cuba,AMR,,0,,0
+2020-01-15,GA,Gabon,AFR,,0,,0
+2020-01-15,BY,Belarus,EUR,,0,,0
+2020-01-15,FK,Falkland Islands (Malvinas),AMR,,0,,0
+2020-01-15,CN,China,WPR,0,45,0,1
+2020-01-15,ET,Ethiopia,AFR,,0,,0
+2020-01-15,AU,Australia,WPR,0,0,0,0
+2020-01-15,DO,Dominican Republic,AMR,,0,,0
+2020-01-15,CI,Côte d’Ivoire,AFR,,0,,0
+2020-01-15,HR,Croatia,EUR,,0,,0
+2020-01-15,AR,Argentina,AMR,,0,,0
+2020-01-15,CW,Cura�ao,AMR,,0,,0
+2020-01-15,CL,Chile,AMR,,0,,0
+2020-01-15,CR,Costa Rica,AMR,,0,,0
+2020-01-15,AO,Angola,AFR,,0,,0
+2020-01-15,CK,Cook Islands,WPR,0,0,0,0
+2020-01-15,XG,International conveyance (Solomon Islands),OTHER,,0,,0
+2020-01-15,KM,Comoros,AFR,,0,,0
+2020-01-15,AF,Afghanistan,EMR,,0,,0
+2020-01-15,CO,Colombia,AMR,,0,,0
+2020-01-15,CM,Cameroon,AFR,,0,,0
+2020-01-15,XL,International commercial vessel,OTHER,,0,,0
+2020-01-15,AS,American Samoa,WPR,0,0,0,0
+2020-01-15,CA,Canada,AMR,,0,,0
+2020-01-15,VG,British Virgin Islands,AMR,,0,,0
+2020-01-15,KY,Cayman Islands,AMR,,0,,0
+2020-01-15,BA,Bosnia and Herzegovina,EUR,,0,,0
+2020-01-15,BR,Brazil,AMR,,0,,0
+2020-01-15,BT,Bhutan,SEAR,0,0,0,0
+2020-01-15,BB,Barbados,AMR,,0,,0
+2020-01-15,AW,Aruba,AMR,,0,,0
+2020-01-15,BD,Bangladesh,SEAR,0,0,0,0
+2020-01-15,AL,Albania,EUR,,0,,0
+2020-01-15,BH,Bahrain,EMR,,0,,0
+2020-01-15,AG,Antigua and Barbuda,AMR,,0,,0
+2020-01-15,BS,Bahamas,AMR,,0,,0
+2020-01-15,AZ,Azerbaijan,EUR,,0,,0
+2020-01-15,AI,Anguilla,AMR,,0,,0
+2020-01-16,AS,American Samoa,WPR,0,0,0,0
+2020-01-16,DZ,Algeria,AFR,,0,,0
+2020-01-16,AG,Antigua and Barbuda,AMR,,0,,0
+2020-01-16,AI,Anguilla,AMR,,0,,0
+2020-01-16,AF,Afghanistan,EMR,,0,,0
+2020-01-16,AM,Armenia,EUR,,0,,0
+2020-01-16,AL,Albania,EUR,,0,,0
+2020-01-16,AZ,Azerbaijan,EUR,,0,,0
+2020-01-16,AO,Angola,AFR,,0,,0
+2020-01-16,AT,Austria,EUR,,0,,0
+2020-01-16,AW,Aruba,AMR,,0,,0
+2020-01-16,BS,Bahamas,AMR,,0,,0
+2020-01-16,AR,Argentina,AMR,,0,,0
+2020-01-16,BE,Belgium,EUR,,0,,0
+2020-01-16,BT,Bhutan,SEAR,0,0,0,0
+2020-01-16,BH,Bahrain,EMR,,0,,0
+2020-01-16,AU,Australia,WPR,0,0,0,0
+2020-01-16,BM,Bermuda,AMR,,0,,0
+2020-01-16,BA,Bosnia and Herzegovina,EUR,,0,,0
+2020-01-16,BD,Bangladesh,SEAR,0,0,0,0
+2020-01-16,BY,Belarus,EUR,,0,,0
+2020-01-16,BQ,"Bonaire, Sint Eustatius and Saba",AMR,,0,,0
+2020-01-16,VG,British Virgin Islands,AMR,,0,,0
+2020-01-16,BB,Barbados,AMR,,0,,0
+2020-01-16,BZ,Belize,AMR,,0,,0
+2020-01-16,BN,Brunei Darussalam,WPR,0,0,0,0
+2020-01-16,CM,Cameroon,AFR,,0,,0
+2020-01-16,BR,Brazil,AMR,,0,,0
+2020-01-16,BJ,Benin,AFR,,0,,0
+2020-01-16,BF,Burkina Faso,AFR,,0,,0
+2020-01-16,XG,International conveyance (Solomon Islands),OTHER,,0,,0
+2020-01-16,KY,Cayman Islands,AMR,,0,,0
+2020-01-16,BO,Bolivia (Plurinational State of),AMR,,0,,0
+2020-01-16,TD,Chad,AFR,,0,,0
+2020-01-16,CL,Chile,AMR,,0,,0
+2020-01-16,CA,Canada,AMR,,0,,0
+2020-01-16,CV,Cabo Verde,AFR,,0,,0
+2020-01-16,KH,Cambodia,WPR,0,0,0,0
+2020-01-16,CI,Côte d’Ivoire,AFR,,0,,0
+2020-01-16,XL,International commercial vessel,OTHER,,0,,0
+2020-01-16,BW,Botswana,AFR,,0,,0
+2020-01-16,BG,Bulgaria,EUR,,0,,0
+2020-01-16,CN,China,WPR,0,45,0,1
+2020-01-16,CO,Colombia,AMR,,0,,0
+2020-01-16,CF,Central African Republic,AFR,,0,,0
+2020-01-16,BI,Burundi,AFR,,0,,0
+2020-01-16,CU,Cuba,AMR,,0,,0
+2020-01-16,KM,Comoros,AFR,,0,,0
+2020-01-16,AD,Andorra,EUR,,0,,0
+2020-01-16,KP,Democratic People's Republic of Korea,SEAR,0,0,0,0
+2020-01-16,XJ,International conveyance (Diamond Princess),OTHER,,0,,0
+2020-01-16,CK,Cook Islands,WPR,0,0,0,0
+2020-01-16,CG,Congo,AFR,,0,,0
+2020-01-16,CD,Democratic Republic of the Congo,AFR,,0,,0
+2020-01-16,EC,Ecuador,AMR,,0,,0
+2020-01-16,CR,Costa Rica,AMR,,0,,0
+2020-01-16,CY,Cyprus,EUR,,0,,0
+2020-01-16,DK,Denmark,EUR,,0,,0
+2020-01-16,EG,Egypt,EMR,,0,,0
+2020-01-16,CW,Cura�ao,AMR,,0,,0
+2020-01-16,CZ,Czechia,EUR,,0,,0
+2020-01-16,DJ,Djibouti,EMR,,0,,0
+2020-01-16,GQ,Equatorial Guinea,AFR,,0,,0
+2020-01-16,HR,Croatia,EUR,,0,,0
+2020-01-16,SV,El Salvador,AMR,,0,,0
+2020-01-16,FR,France,EUR,,0,,0
+2020-01-16,XF,International conveyance (American Samoa),OTHER,,0,,0
+2020-01-16,DO,Dominican Republic,AMR,,0,,0
+2020-01-16,FI,Finland,EUR,,0,,0
+2020-01-16,GF,French Guiana,AMR,,0,,0
+2020-01-16,EE,Estonia,EUR,,0,,0
+2020-01-16,DM,Dominica,AMR,,0,,0
+2020-01-16,ER,Eritrea,AFR,,0,,0
+2020-01-16,SZ,Eswatini,AFR,,0,,0
+2020-01-16,FO,Faroe Islands,EUR,,0,,0
+2020-01-16,ET,Ethiopia,AFR,,0,,0
+2020-01-16,GM,Gambia,AFR,,0,,0
+2020-01-16,PF,French Polynesia,WPR,0,0,0,0
+2020-01-16,GT,Guatemala,AMR,,0,,0
+2020-01-16,FK,Falkland Islands (Malvinas),AMR,,0,,0
+2020-01-16,GH,Ghana,AFR,,0,,0
+2020-01-16,GR,Greece,EUR,,0,,0
+2020-01-16,GE,Georgia,EUR,,0,,0
+2020-01-16,GA,Gabon,AFR,,0,,0
+2020-01-16,GI,Gibraltar,EUR,,0,,0
+2020-01-16,GD,Grenada,AMR,,0,,0
+2020-01-16,FJ,Fiji,WPR,0,0,0,0
+2020-01-16,DE,Germany,EUR,,1,,3
+2020-01-16,GG,Guernsey,EUR,,0,,0
+2020-01-16,GU,Guam,WPR,0,0,0,0
+2020-01-16,GN,Guinea,AFR,,0,,0
+2020-01-16,GP,Guadeloupe,AMR,,0,,0
+2020-01-16,GY,Guyana,AMR,,0,,0
+2020-01-16,IL,Israel,EUR,,0,,0
+2020-01-16,HT,Haiti,AMR,,0,,0
+2020-01-16,GL,Greenland,EUR,,0,,0
+2020-01-16,VA,Holy See,EUR,,0,,0
+2020-01-16,JP,Japan,WPR,0,1,0,0
+2020-01-16,XH,International conveyance (Vanuatu),OTHER,,0,,0
+2020-01-16,GW,Guinea-Bissau,AFR,,0,,0
+2020-01-16,HU,Hungary,EUR,,0,,0
+2020-01-16,KW,Kuwait,EMR,,0,,0
+2020-01-16,XK,Kosovo (in accordance with UN Security Council Resolution 1244 (1999)),EUR,,0,,0
+2020-01-16,HN,Honduras,AMR,,0,,0
+2020-01-16,IS,Iceland,EUR,,0,,0
+2020-01-16,JE,Jersey,EUR,,0,,0
+2020-01-16,KI,Kiribati,WPR,0,0,0,0
+2
